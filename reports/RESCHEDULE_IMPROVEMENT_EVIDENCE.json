@@ -1,0 +1,44 @@
+{
+  "scenario": "Synthetic appointment rescheduling enhancement",
+  "executed_at": "2026-12-11T12:59:04.349256+05:30",
+  "database": "temporary synthetic SQLite; deleted after run",
+  "tools": [
+    "get_appointments",
+    "reschedule_appointment"
+  ],
+  "provider_calls": 0,
+  "provider_tokens": 0,
+  "elapsed_ms": 78.646,
+  "confirmation_http_status": 200,
+  "checks": {
+    "appointment_id_was_retrieved_before_proposal": true,
+    "proposal_did_not_change_appointment": true,
+    "confirmation_succeeded": true,
+    "one_appointment_remains": true,
+    "appointment_date_updated": true,
+    "appointment_time_updated": true,
+    "appointment_remains_booked": true,
+    "same_appointment_record_updated": true,
+    "tool_result_succeeded": true
+  },
+  "before": {
+    "appointment_count": 1,
+    "date": "2026-12-23",
+    "time": "10:00 AM",
+    "status": "Booked"
+  },
+  "before_confirmation": {
+    "appointment_count": 1,
+    "date": "2026-12-23",
+    "time": "10:00 AM",
+    "status": "Booked"
+  },
+  "after_confirmation": {
+    "appointment_count": 1,
+    "date": "2026-12-24",
+    "time": "02:00 PM",
+    "status": "Booked"
+  },
+  "status": "PASS",
+  "ownership_note": "This verifies an implemented enhancement; it does not establish which team member authored it."
+}

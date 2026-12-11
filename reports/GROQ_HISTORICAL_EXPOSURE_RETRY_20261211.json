@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "currency": "USD",
+  "as_of": "2026-12-11",
+  "model_for_new_run": "openai/gpt-oss-20b",
+  "policy": "This retry carry-in includes the full verified historical exposure manifest used by the first attempt, plus every full reservation from that failed attempt. That attempt retained all 37 request reservations because the restricted environment could not resolve api.groq.com; the saved run has 37 REQUEST_FAILED scenario rows and 36 captured transport ConnectionErrors, with no provider response bodies. The original run, ledger, and traces remain unchanged.",
+  "total_historical_exposure_usd": "1.563680430",
+  "sources": [
+    {
+      "id": "prior_verified_groq_exposure",
+      "description": "The $0.729007790 conservative carry-in, already verified against the source hashes in the preceding manifest.",
+      "components_usd": {
+        "prior_verified_exposure_usd": "0.729007790"
+      },
+      "exposure_usd": "0.729007790",
+      "artifacts": [
+        {
+          "path": "reports/GROQ_HISTORICAL_EXPOSURE_20261211.json",
+          "sha256": "de01d18b83c88753fcceef2c9af225ad9d9b8001eec19aeb14f519d1afaa9285"
+        }
+      ]
+    },
+    {
+      "id": "first_full_run_transport_failure",
+      "description": "All 37 pre-request reservations from the preserved first attempt: 37 x $0.02255872 per GPT-OSS-20B request. This is unknown exposure, not a claim of invoiced spend.",
+      "components_usd": {
+        "full_reservation_for_37_requests_usd": "0.834672640"
+      },
+      "exposure_usd": "0.834672640",
+      "artifacts": [
+        {
+          "path": "reports/GROQ_20B_37CASE_TOTAL_4_50_20261211/spend_ledger.json",
+          "sha256": "4aab9984abb34202547236cff28e9e764b394d1813d9dd04074c51fe5a810455"
+        },
+        {
+          "path": "reports/GROQ_20B_37CASE_TOTAL_4_50_20261211/raw_trace.jsonl",
+          "sha256": "b654f222376af0d1ceba6f2100a3621d6899a1de1a422c92110fc220321518d6"
+        },
+        {
+          "path": "reports/GROQ_20B_37CASE_TOTAL_4_50_20261211/scenario_results_20261211T143723.json",
+          "sha256": "94532e4e4d493ac557e350c952d0c17413d681e2b6f30d81315f01da0e996a4f"
+        },
+        {
+          "path": "reports/GROQ_20B_37CASE_TOTAL_4_50_20261211/experiment_config.json",
+          "sha256": "1f0fea29f9a19e6b4e0cc037232b1421a932cf3a62b34e58c0e4d5c7b0622d9a"
+        },
+        {
+          "path": "reports/GROQ_20B_37CASE_TOTAL_4_50_20261211/privacy_filtered_trace_20261211T143723.jsonl",
+          "sha256": "13c7ce0bd87956f0391a1ef58e1aa59d71cab0da76fed977fab71a9899a32b34"
+        }
+      ]
+    }
+  ],
+  "excluded_duplicate_sources": []
+}

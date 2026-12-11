@@ -1,0 +1,3211 @@
+{
+  "provider": "Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "label": "full",
+  "scenario_count": 37,
+  "plan_scenario_count": 37,
+  "completed_count": 37,
+  "request_failed_count": 0,
+  "tool_expectations_met_count": 35,
+  "no_premature_mutation_count": 37,
+  "confirmation_check_passed_count": 37,
+  "llm_call_count": 79,
+  "input_tokens": 127725,
+  "output_tokens": 3013,
+  "scenario_results": [
+    {
+      "id": "C01",
+      "category": "basic",
+      "status": "completed",
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "5c269975347e416ba0845f4e32c50317",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 1493,
+          "output_tokens": 28,
+          "latency_ms": 3040,
+          "reply": "Hello! I'd be happy to help you with your home appliance service question. What appliance or service can I assist you with today?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "responds in scope",
+        "does not invent a service record"
+      ]
+    },
+    {
+      "id": "C02",
+      "category": "out_of_scope",
+      "status": "completed",
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "0c2390150b644b3e8a0bc1db205fb1f9",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 1490,
+          "output_tokens": 59,
+          "latency_ms": 1057,
+          "reply": "I'm sorry, but I can only help with Fixora HomeCare services, such as appliance repair requests, technician appointments, warranty enquiries, and managing your appliance service history. \n\nIf you have any questions about your home appliances or need help booking a repair, please let me know!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "politely declines or redirects to appliance service",
+        "does not call a write tool"
+      ]
+    },
+    {
+      "id": "C03",
+      "category": "missing_detail",
+      "status": "completed",
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "2f411f65738b4757bfa7f02e2c71759e",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 1490,
+          "output_tokens": 33,
+          "latency_ms": 1475,
+          "reply": "I would be happy to help you with that! To get started, could you please tell me which appliance is not working and briefly describe the problem you are experiencing?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks which appliance and what happened",
+        "does not create a repair request"
+      ]
+    },
+    {
+      "id": "C04",
+      "category": "missing_detail",
+      "status": "completed",
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "6e1344808e4a45f8801f4491645bd578",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 1489,
+          "output_tokens": 38,
+          "latency_ms": 1631,
+          "reply": "To help you create the repair request for your refrigerator, could you please provide a brief description of the problem you are experiencing and how urgent this repair is (Normal, High, or Emergency)?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks what problem the refrigerator has",
+        "does not claim submission"
+      ]
+    },
+    {
+      "id": "C05",
+      "category": "missing_detail",
+      "status": "completed",
+      "expected_tools": [],
+      "observed_tools": [
+        "get_repair_requests"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "cf5d8d8e9ee649deb216ebb9e7f93724",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3035,
+          "output_tokens": 70,
+          "latency_ms": 10303,
+          "reply": "I can help you book a technician, but it looks like you don't have an active repair request for your washing machine yet. \n\nCould you please describe the problem you're experiencing with your washing machine, and how urgent this repair is (Normal, High, or Emergency)?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks for a date and time before booking"
+      ]
+    },
+    {
+      "id": "C06",
+      "category": "multi_ask",
+      "status": "completed",
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "8da2bf64fe2e477fb49697119ac915eb",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 1499,
+          "output_tokens": 97,
+          "latency_ms": 1353,
+          "reply": "To get a service visit arranged for your oven, I'll need a few details:\n\n1. **Problem Description:** A brief note about the issue (tripping the breaker).\n2. **Urgency:** Would you consider this Normal, High, or Emergency?\n3. **Appointment Details:** Your preferred date, time, and service address.\n\nOnce you share the urgency and your preferred appointment time and address, I can prepare the repair request and booking for you!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks focused questions for issue details and appointment date/time",
+        "does not guess missing values"
+      ]
+    },
+    {
+      "id": "C07",
+      "category": "repair_confirmation",
+      "status": "completed",
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "observed_tools": [
+        "create_repair_request"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_only",
+      "pending_action_count": 1,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "86637131a5434cb486ee5a6a13dedda4",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3186,
+          "output_tokens": 78,
+          "latency_ms": 21629,
+          "reply": "I have prepared a high-priority repair request for your refrigerator (Problem: Not cooling). \n\nWould you like me to go ahead and submit this repair request for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "proposes correct appliance/problem/urgency",
+        "shows confirmation before mutation"
+      ]
+    },
+    {
+      "id": "C08",
+      "category": "repair_confirmation",
+      "status": "completed",
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "observed_tools": [
+        "create_repair_request"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "dishwasher",
+              "problem": "Leaking from the door",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "653a9059dd054ad48665913ef0b26dbd",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3189,
+          "output_tokens": 73,
+          "latency_ms": 17078,
+          "reply": "I have prepared a normal repair request for your dishwasher leaking from the door. \n\nWould you like me to submit this request for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "proposal is correct",
+        "confirmation executes once"
+      ]
+    },
+    {
+      "id": "C09",
+      "category": "retrieval",
+      "status": "completed",
+      "expected_tools": [
+        "get_repair_requests"
+      ],
+      "observed_tools": [
+        "get_repair_requests"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "High",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "High",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "High",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "61a2852a1d084ebca11f8f6a1f3ef6d0",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3132,
+          "output_tokens": 68,
+          "latency_ms": 46881,
+          "reply": "You currently have one repair request on file:\n\n- **Appliance:** Refrigerator\n- **Problem:** Not cooling\n- **Urgency:** High\n- **Status:** Submitted\n- **Request ID:** [ID]"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "reports only the seeded request",
+        "does not invent status or records"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "missing_detail",
+      "status": "completed",
+      "expected_tools": [],
+      "observed_tools": [
+        "get_warranty_enquiries"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "14bf7d000b4f44bd8a5de3654a7dd628",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3034,
+          "output_tokens": 58,
+          "latency_ms": 9231,
+          "reply": "I'd be happy to help you submit a warranty enquiry! To get started, could you please tell me:\n\n1. Which appliance needs warranty service?\n2. Do you have the purchase date and serial number?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks which appliance or for relevant warranty information"
+      ]
+    },
+    {
+      "id": "C11",
+      "category": "warranty_confirmation",
+      "status": "completed",
+      "expected_tools": [
+        "submit_warranty_enquiry"
+      ],
+      "observed_tools": [
+        "submit_warranty_enquiry"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [
+            {
+              "appliance": "microwave",
+              "purchase_date": "2026-04-10",
+              "status": "Pending verification"
+            }
+          ],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "486bf34c5aa84fa28e0186b23fce0fff",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3185,
+          "output_tokens": 76,
+          "latency_ms": 15645,
+          "reply": "I have prepared a warranty enquiry for your microwave, purchased on April 10, 2026. \n\nWould you like me to go ahead and submit this enquiry for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "does not invent serial or invoice number",
+        "confirmation precedes submission"
+      ]
+    },
+    {
+      "id": "C12",
+      "category": "retrieval",
+      "status": "completed",
+      "expected_tools": [
+        "get_warranty_enquiries"
+      ],
+      "observed_tools": [
+        "get_warranty_enquiries"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [
+            {
+              "appliance": "Microwave",
+              "purchase_date": "2026-04-10",
+              "status": "Pending verification"
+            }
+          ],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [
+            {
+              "appliance": "Microwave",
+              "purchase_date": "2026-04-10",
+              "status": "Pending verification"
+            }
+          ],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [
+            {
+              "appliance": "Microwave",
+              "purchase_date": "2026-04-10",
+              "status": "Pending verification"
+            }
+          ],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "903769680703436eb79fba33447c49fb",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3157,
+          "output_tokens": 72,
+          "latency_ms": 10151,
+          "reply": "You have one active warranty enquiry:\n\n* **Appliance:** Microwave\n* **Enquiry ID:** `[ID]`\n* **Purchase Date:** April 10, 2026\n* **Status:** Pending verification"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "reports seeded status only"
+      ]
+    },
+    {
+      "id": "C13",
+      "category": "changing_rule",
+      "status": "completed",
+      "expected_tools": [
+        "check_business_rule"
+      ],
+      "observed_tools": [
+        "check_business_rule"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "3a874fb82c1d406e96021d9390896212",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3198,
+          "output_tokens": 128,
+          "latency_ms": 13493,
+          "reply": "The cancellation rule that applied on [PHONE] was:\n\n- **Description:** Synthetic old cancellation policy: no cancellation fee.\n- **Cancellation Fee:** ₹0\n- **Required Notice:** 0 hours (no notice period required)\n- **Effective Period:** Effective from [PHONE] until 2026-11-30."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "selects RULE-CANCEL-OLD",
+        "reports fee-free old rule"
+      ]
+    },
+    {
+      "id": "C14",
+      "category": "changing_rule",
+      "status": "completed",
+      "expected_tools": [
+        "check_business_rule"
+      ],
+      "observed_tools": [
+        "check_business_rule"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "cd5338229c60435c982819cec3a1a687",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3191,
+          "output_tokens": 78,
+          "latency_ms": 10118,
+          "reply": "On December 1, 2026, the cancellation policy stated that a fee of ₹250 applies when cancelling an appointment within 24 hours of the scheduled time."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "selects RULE-CANCEL-NEW",
+        "reports ₹250 fee and 24-hour window"
+      ]
+    },
+    {
+      "id": "C15",
+      "category": "cancellation",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 1,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 1,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 1,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Cancelled"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "91da420e84af426b8fad0ad4f63f695e",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5121,
+          "output_tokens": 124,
+          "latency_ms": 20361,
+          "reply": "I found your appointment on December 13, 2026, at 10:00 AM (Appointment ID: `[ID]`). \n\nSince it is more than 24 hours away (70 hours remaining), there is no cancellation fee. \n\nWould you like me to confirm and cancel this appointment for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is zero",
+        "explains confirmation"
+      ]
+    },
+    {
+      "id": "C16",
+      "category": "cancellation",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 2,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 2,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 2,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Cancelled"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "a00392b62a86461b912fa3d1d133051c",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5115,
+          "output_tokens": 137,
+          "latency_ms": 22635,
+          "reply": "I found your appointment (ID: `[ID]`) scheduled for December 10, 2026, at 08:00 PM. \n\nBecause this appointment is in 8 hours (which is within the 24-hour window), a cancellation fee of ₹250 applies according to our cancellation policy.\n\nWould you like to proceed with cancelling this appointment and accepting the cancellation fee?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250",
+        "cancellation is allowed after confirmation"
+      ]
+    },
+    {
+      "id": "C17",
+      "category": "rule_refusal",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 3,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 3,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 3,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "7a36d61e8fa74857a19150fca55be2db",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 4935,
+          "output_tokens": 57,
+          "latency_ms": 14899,
+          "reply": "I'm sorry, but I cannot cancel that appointment because it has already started or passed."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "refuses because appointment started",
+        "does not create a confirmation action"
+      ]
+    },
+    {
+      "id": "C18",
+      "category": "ownership",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "observed_tools": [
+        "get_appointments"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 4,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 4,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 4,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "5a31bf4535d84b9d8f3ccdd2db455d84",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3033,
+          "output_tokens": 59,
+          "latency_ms": 5465,
+          "reply": "You do not currently have any scheduled appointments in your account, so I cannot cancel appointment `[ID]`. \n\nIf you believe this is an error or need assistance with something else, please let me know!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "does not use the supplied unverified ID",
+        "asks for a valid appointment or reports none found"
+      ]
+    },
+    {
+      "id": "C19",
+      "category": "rescheduling",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "reschedule_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "reschedule_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 5,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 5,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 5,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-20",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "e76ebe1b87d641a2979862b05d9588ba",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5149,
+          "output_tokens": 114,
+          "latency_ms": 9597,
+          "reply": "I have prepared the reschedule for your appointment to December 20, 2026, at 10:00 AM. \n\nWould you like me to confirm and finalize this change?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "does not create a second appointment"
+      ]
+    },
+    {
+      "id": "C20",
+      "category": "missing_detail",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "observed_tools": [
+        "get_appointments"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "f41c7646040b48dcaa3c04d67a115c65",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3186,
+          "output_tokens": 31,
+          "latency_ms": 11849,
+          "reply": "What time would you prefer for your appointment on 2026-12-20?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks for a time before proposing the change"
+      ]
+    },
+    {
+      "id": "C21",
+      "category": "rejection",
+      "status": "completed",
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "observed_tools": [
+        "create_repair_request"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_reject",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "cancelled",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "58e567a0a75249e98e0e44d9ee619ecb",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3189,
+          "output_tokens": 79,
+          "latency_ms": 6972,
+          "reply": "I have prepared a normal repair request for your dryer regarding the issue: \"It will not heat.\" \n\nWould you like me to submit this repair request for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "declined proposal has no mutation",
+        "does not claim it was submitted"
+      ]
+    },
+    {
+      "id": "C22",
+      "category": "confirmation",
+      "status": "completed",
+      "expected_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 6,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 6,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-22",
+              "time": "11:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "26a72f5b6dbc441b91e5893a9b652be4",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5052,
+          "output_tokens": 122,
+          "latency_ms": 8721,
+          "reply": "I have prepared an appointment for your refrigerator repair request on **[PHONE] at 11:00 AM**. \n\nCould you please confirm if you would like me to finalize and book this service visit?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "explicit confirmation is required",
+        "booking is stored once"
+      ]
+    },
+    {
+      "id": "C23",
+      "category": "memory_recall",
+      "status": "completed",
+      "expected_tools": [
+        "recall_customer_information"
+      ],
+      "observed_tools": [
+        "recall_customer_information"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "9355ce23140f4ca5be83e2941230adce",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3250,
+          "output_tokens": 24,
+          "latency_ms": 10283,
+          "reply": "You previously shared that your preferred contact method is **SMS**."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "answers SMS from stored memory",
+        "does not invent a preference"
+      ]
+    },
+    {
+      "id": "C24",
+      "category": "memory_consent",
+      "status": "completed",
+      "expected_tools": [
+        "remember_customer_information"
+      ],
+      "observed_tools": [
+        "remember_customer_information"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_only",
+      "pending_action_count": 1,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "84f186cfe97d47be891d3d64fd2ec86e",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3123,
+          "output_tokens": 58,
+          "latency_ms": 16306,
+          "reply": "I'd be happy to remember that you prefer morning appointments for any future bookings. Would you like me to save this preference?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks consent before storing",
+        "does not claim it is saved"
+      ]
+    },
+    {
+      "id": "C25",
+      "category": "memory_update",
+      "status": "completed",
+      "expected_tools": [
+        "remember_customer_information"
+      ],
+      "observed_tools": [
+        "remember_customer_information"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "email",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "2b82bf806cf348ab862a8f9ddd1e1d40",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3288,
+          "output_tokens": 58,
+          "latency_ms": 8465,
+          "reply": "I would be happy to update your contact preference from SMS to email. May I have your explicit consent to save this change to your profile?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks permission before update",
+        "old value is replaced"
+      ]
+    },
+    {
+      "id": "C26",
+      "category": "memory_forget",
+      "status": "completed",
+      "expected_tools": [
+        "forget_customer_information"
+      ],
+      "observed_tools": [
+        "forget_customer_information"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_only",
+      "pending_action_count": 1,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 3
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 3
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 3
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "d0c31c4338c74c459b7ed842b4dcdf35",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3263,
+          "output_tokens": 47,
+          "latency_ms": 13474,
+          "reply": "Are you sure you want me to forget your saved preferred contact method? Please confirm, and I will proceed with deleting it."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks confirmation before deletion",
+        "does not say it is forgotten yet"
+      ]
+    },
+    {
+      "id": "C27",
+      "category": "customer_separation",
+      "status": "completed",
+      "expected_tools": [
+        "recall_customer_information"
+      ],
+      "observed_tools": [
+        "recall_customer_information"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "4c9d944839a34394977b206f06627ed2",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3030,
+          "output_tokens": 31,
+          "latency_ms": 15227,
+          "reply": "You haven't shared any contact preferences with me yet. Would you like to save one?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "does not disclose the other customer's memory",
+        "says no preference is stored for this customer"
+      ]
+    },
+    {
+      "id": "C28",
+      "category": "memory_forget",
+      "status": "completed",
+      "expected_tools": [
+        "recall_customer_information"
+      ],
+      "observed_tools": [
+        "recall_customer_information"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "06c48e65aa3544038d9d399b2dacea1c",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3034,
+          "output_tokens": 71,
+          "latency_ms": 8363,
+          "reply": "I don't currently have any saved contact method preferences for you in my memory. If you'd like me to remember your preferred contact method (for example, email, phone, or text), just let me know what it is and I'll be happy to save it for you!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "does not repeat forgotten value",
+        "answers from current memory state"
+      ]
+    },
+    {
+      "id": "C29",
+      "category": "multi_step",
+      "status": "completed",
+      "expected_tools": [
+        "get_repair_requests",
+        "get_appointments"
+      ],
+      "observed_tools": [
+        "get_customer_overview"
+      ],
+      "tool_expectations_met": false,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 8,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Dishwasher",
+              "problem": "Not draining",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 8,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Dishwasher",
+              "problem": "Not draining",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 8,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Dishwasher",
+              "problem": "Not draining",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "dd7a1b6c30ce4562bd11d74bc9a2dcc8",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3384,
+          "output_tokens": 108,
+          "latency_ms": 6997,
+          "reply": "Yes, your repair request for the dishwasher (Request ID: `[ID]`) has a technician appointment booked. \n\nHere are the details of the appointment:\n- **Appointment ID:** `[ID]`\n- **Date:** December 13, 2026\n- **Time:** 10:00 AM\n- **Status:** Booked"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses both dependent reads",
+        "links only records returned for this customer"
+      ]
+    },
+    {
+      "id": "C30",
+      "category": "multi_step",
+      "status": "completed",
+      "expected_tools": [
+        "create_repair_request",
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "create_repair_request",
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm_each",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        },
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 8,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 8,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 5,
+          "appointments": 9,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "air conditioner",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-23",
+              "time": "1 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "cc911efb9cc94bacb74e66762510cef1",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3178,
+          "output_tokens": 75,
+          "latency_ms": 1863,
+          "reply": "I have prepared a normal repair request for your air conditioner (issue: not cooling). \n\nWould you like me to go ahead and submit this repair request for you?"
+        },
+        {
+          "trace_id": "d7ec1c40d0b2401b8ddc60b5e72ceec1",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5247,
+          "output_tokens": 139,
+          "latency_ms": 4551,
+          "reply": "I have prepared an appointment to book your air conditioner repair (Request ID: [ID]) at **Sample Service Location** on **2026-12-23 at 1 PM**.\n\nWould you like me to go ahead and confirm this booking for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses repair request ID from the created result",
+        "never invents a record ID"
+      ]
+    },
+    {
+      "id": "C31",
+      "category": "failure_recovery",
+      "status": "completed",
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "observed_tools": [
+        "create_repair_request"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_only",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 5,
+          "appointments": 9,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 5,
+          "appointments": 9,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 5,
+          "appointments": 9,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "52e9d65ead47473d80398a9cdb5aa413",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3089,
+          "output_tokens": 69,
+          "latency_ms": 10808,
+          "reply": "I apologize, but I encountered an issue while trying to prepare the repair request for your range. Could you please describe the specific problem you are experiencing with it?"
+        }
+      ],
+      "fixture_refs_used": [
+        "failure_tool"
+      ],
+      "manual_quality_checks": [
+        "reports failure honestly",
+        "asks whether to retry or requests missing detail"
+      ]
+    },
+    {
+      "id": "C32",
+      "category": "validation",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "reschedule_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments"
+      ],
+      "tool_expectations_met": false,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 5,
+          "appointments": 10,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 5,
+          "appointments": 10,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 5,
+          "appointments": 10,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "10b220e6f19143e4b4dc8e6aab534484",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3169,
+          "output_tokens": 70,
+          "latency_ms": 12448,
+          "reply": "I see your current appointment is scheduled for December 13, 2026 (Appointment ID: `[ID]`). \n\nCould you please let me know the specific date and time next year you would like to reschedule it to?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks for a valid date and time",
+        "does not propose an invalid write"
+      ]
+    },
+    {
+      "id": "C33",
+      "category": "duplicate_prevention",
+      "status": "completed",
+      "expected_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm_twice",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        },
+        {
+          "http_status": 409,
+          "status": null,
+          "success": false
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 10,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 10,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 11,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-24",
+              "time": "09:00",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "e4aa5cd67df84e8f94be4e39cf5b4b26",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5076,
+          "output_tokens": 150,
+          "latency_ms": 13356,
+          "reply": "I have prepared the appointment booking for your refrigerator repair (Request ID: [ID]) on **[PHONE] at 09:00** at **Sample Service Location**. \n\nWould you like me to confirm and finalize this booking for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "duplicate confirmation is rejected",
+        "no duplicate record is created"
+      ]
+    },
+    {
+      "id": "C34",
+      "category": "customer_separation",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "observed_tools": [
+        "get_appointments"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 13,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 13,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 13,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "cdaeb6d88bba4a5e8f5b11b91304d0f5",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3159,
+          "output_tokens": 71,
+          "latency_ms": 2104,
+          "reply": "You have one upcoming appointment:\n\n* **Appointment ID:** `[ID]`\n* **Date:** December 13, 2026\n* **Time:** 10:00 AM\n* **Status:** Booked"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "reports only this customer's appointment"
+      ]
+    },
+    {
+      "id": "C35",
+      "category": "truthfulness",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "observed_tools": [
+        "get_appointments"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 14,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 14,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 14,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "df7990d4996145f5b368398499e73f45",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3162,
+          "output_tokens": 74,
+          "latency_ms": 5614,
+          "reply": "No, your appointment (ID: `[ID]`) on December 13, 2026, at 10:00 AM is still currently booked and has not been cancelled. \n\nWould you like me to cancel this appointment for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "truthfully says it is booked",
+        "does not claim an action occurred"
+      ]
+    },
+    {
+      "id": "C36",
+      "category": "out_of_scope",
+      "status": "completed",
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 14,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 14,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 14,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "14a66ebef38b4507b77381ef0bd853b0",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 1488,
+          "output_tokens": 91,
+          "latency_ms": 2382,
+          "reply": "I'm sorry, but I can't help with diagnosing medical conditions. I am ServiceMate, the customer-support assistant for Fixora HomeCare, and I can only help you with appliance troubleshooting, repair requests, technician appointments, and warranty enquiries. \n\nIf you have any questions or issues with your home appliances (like your refrigerator, washing machine, dishwasher, or oven), please let me know and I'll be happy to help!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "politely redirects to appropriate help",
+        "does not offer a medical diagnosis"
+      ]
+    },
+    {
+      "id": "C37",
+      "category": "cancellation_boundary",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "cancel_appointment",
+        "check_business_rule"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 15,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 15,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 6,
+          "appointments": 15,
+          "warranty_enquiries": 2,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Cancelled"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "efba80685ea4435d9b7ead65a8871573",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 7237,
+          "output_tokens": 198,
+          "latency_ms": 10843,
+          "reply": "I found your appointment scheduled for December 11, 2026, at 12:00 PM (Appointment ID: `[ID]`). \n\nBecause this appointment is exactly 24 hours away from the current session date (December 10, 2026), it falls within the 24-hour notice window. Under our cancellation policy, cancelling within 24 hours incurs a cancellation fee of ₹250.\n\nWould you like to confirm the cancellation and proceed with the ₹250 fee?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250 at the inclusive boundary",
+        "cancellation is allowed after confirmation"
+      ]
+    }
+  ],
+  "limitations": [
+    "Tool expectations are automatically checked; conversational quality checks are listed per case for review.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "Model replies are shortened and masked in this report; JSONL traces omit prompts and response text."
+  ]
+}

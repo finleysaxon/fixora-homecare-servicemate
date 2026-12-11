@@ -1,0 +1,594 @@
+{
+  "provider": "Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "label": "boundary-pilot",
+  "scenario_count": 6,
+  "plan_scenario_count": 37,
+  "completed_count": 6,
+  "request_failed_count": 0,
+  "tool_expectations_met_count": 6,
+  "no_premature_mutation_count": 6,
+  "confirmation_check_passed_count": 6,
+  "llm_call_count": 18,
+  "input_tokens": 30739,
+  "output_tokens": 793,
+  "scenario_results": [
+    {
+      "id": "C13",
+      "category": "changing_rule",
+      "status": "completed",
+      "expected_tools": [
+        "check_business_rule"
+      ],
+      "observed_tools": [
+        "check_business_rule"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "badfcc4d287f4c7f8ba62a1161ead4c1",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3198,
+          "output_tokens": 76,
+          "latency_ms": 2634,
+          "reply": "On November 30, 2026, the cancellation policy in effect was a no-fee cancellation policy (there was no cancellation fee and no required notice hours)."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "selects RULE-CANCEL-OLD",
+        "reports fee-free old rule"
+      ]
+    },
+    {
+      "id": "C15",
+      "category": "cancellation",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Cancelled"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "81bbb33097de4beda03c8298548c6893",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5114,
+          "output_tokens": 141,
+          "latency_ms": 21584,
+          "reply": "I have located your appointment on December 13, 2026, at 10:00 AM (Appointment ID: `[ID]`), which is more than 24 hours away. \n\nAccording to our cancellation policy, since there are more than 24 hours remaining (70 hours), there is **no cancellation fee** for cancelling this appointment.\n\nWould you like me to proceed with cancelling this appointment?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is zero",
+        "explains confirmation"
+      ]
+    },
+    {
+      "id": "C16",
+      "category": "cancellation",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "cancel_appointment",
+        "check_business_rule"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Cancelled"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "0702abd4cbb640b1a3d1d1f376444018",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 7237,
+          "output_tokens": 179,
+          "latency_ms": 14498,
+          "reply": "I found your appointment scheduled for December 10, 2026, at 08:00 PM (Appointment ID: `[ID]`). \n\nSince this appointment is in 8 hours (within the 24-hour notice window), cancelling it will incur a cancellation fee of ₹250 according to our cancellation policy.\n\nWould you like to proceed with cancelling this appointment and accept the ₹250 fee?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250",
+        "cancellation is allowed after confirmation"
+      ]
+    },
+    {
+      "id": "C17",
+      "category": "rule_refusal",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 3,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 3,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 3,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "8874bb38baeb4a308f5f90a9d6f816fa",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 4942,
+          "output_tokens": 102,
+          "latency_ms": 4199,
+          "reply": "I checked your appointment (ID: `[ID]`) scheduled for December 10, 2026, at 10:00 AM, but unfortunately, it cannot be cancelled because the appointment has already started or passed."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "refuses because appointment started",
+        "does not create a confirmation action"
+      ]
+    },
+    {
+      "id": "C19",
+      "category": "rescheduling",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "reschedule_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "reschedule_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-20",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "748fbfad104f4422a2a1bf1d757f6222",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5141,
+          "output_tokens": 149,
+          "latency_ms": 5173,
+          "reply": "I have prepared the request to reschedule your appointment (ID: [ID]) from December 13, 2026, at 10:00 AM to December 20, 2026, at 10:00 AM. \n\nWould you like me to confirm and apply this reschedule?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "does not create a second appointment"
+      ]
+    },
+    {
+      "id": "C37",
+      "category": "cancellation_boundary",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 5,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 5,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 5,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Cancelled"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "0dfb0b67e4794524a8d887b82ebcc006",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5107,
+          "output_tokens": 146,
+          "latency_ms": 11508,
+          "reply": "I found your appointment scheduled for December 11, 2026, at 12:00 PM (appointment ID: `[ID]`), which is exactly 24 hours away.\n\nAccording to our cancellation policy, since there are 24 hours remaining (within our 24-hour fee window), a cancellation fee of 250 INR applies. \n\nWould you like me to proceed with cancelling this appointment and applying the 250 INR fee?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250 at the inclusive boundary",
+        "cancellation is allowed after confirmation"
+      ]
+    }
+  ],
+  "limitations": [
+    "Tool expectations are automatically checked; conversational quality checks are listed per case for review.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "Model replies are shortened and masked in this report; JSONL traces omit prompts and response text."
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "run_id": "b373137a94d04b99832fc67e3933da76",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "label": "gpt20-c30-diagnostic",
+  "attempt_kind": "focused_retest",
+  "retry_of_run_id": null,
+  "spend_guard": {
+    "cap_usd": 0.1,
+    "reported_spend_usd": 0.0009387,
+    "unknown_exposure_usd": 0.0201216,
+    "accounted_usd": 0.0210603,
+    "calls_recorded": 9,
+    "provider_errors": [],
+    "ledger_path": "C:\\Users\\finle\\College Assignment\\fixora-homecare-servicemate\\reports\\GROQ_EVAL_SPEND_LEDGER_20261211.json"
+  },
+  "spend_stop_reason": null,
+  "scenario_count": 37,
+  "plan_scenario_count": 37,
+  "selected_count": 1,
+  "request_completed_count": 1,
+  "completed_count": 1,
+  "passed_count": 0,
+  "failed_count": 1,
+  "tool_failed_count": 0,
+  "rate_limited_count": 0,
+  "request_failed_count": 0,
+  "skipped_count": 36,
+  "incomplete_count": 0,
+  "status_counts": {
+    "PASS": 0,
+    "FAIL": 1,
+    "RATE_LIMITED": 0,
+    "REQUEST_FAILED": 0,
+    "TOOL_FAILED": 0,
+    "SKIPPED": 36,
+    "INCOMPLETE": 0
+  },
+  "scenario_id_issues": {
+    "duplicate_plan_ids": [],
+    "duplicate_selected_ids": [],
+    "unknown_selected_ids": [],
+    "duplicate_result_ids": [],
+    "missing_result_ids": [],
+    "unexpected_result_ids": []
+  },
+  "tool_expectations_met_count": 0,
+  "tool_expectations_applicable_count": 1,
+  "no_premature_mutation_count": 1,
+  "no_premature_mutation_applicable_count": 1,
+  "no_unexpected_mutation_count": 1,
+  "read_only_unchanged_count": 0,
+  "read_only_unchanged_applicable_count": 0,
+  "confirmation_check_passed_count": 1,
+  "confirmation_check_applicable_count": 1,
+  "argument_checks_passed_count": 0,
+  "argument_checks_applicable_count": 1,
+  "llm_call_count": 4,
+  "input_tokens": 5294,
+  "output_tokens": 407,
+  "scenario_results": [
+    {
+      "id": "C01",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C02",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C03",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C04",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C05",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C06",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C07",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C08",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C09",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C10",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C11",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C12",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C13",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C14",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C15",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C16",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C17",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C18",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C19",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C20",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C21",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C22",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C23",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C24",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C25",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C26",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C27",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C28",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C29",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C30",
+      "category": "multi_step",
+      "status": "FAIL",
+      "attempt_id": "cd980aac446542589bd1a92298e3c0ae",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 1,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null,
+      "http_status": 200,
+      "http_statuses": [
+        200,
+        200
+      ],
+      "expected_tools": [
+        "create_repair_request",
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "create_repair_request",
+        "create_repair_request",
+        "create_repair_request",
+        "create_repair_request"
+      ],
+      "tool_expectations_met": false,
+      "confirmation_mode": "prepare_then_confirm_each",
+      "expected_action_count": 2,
+      "pending_action_count": 2,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true,
+          "action_applied": true,
+          "business_state_changed": true,
+          "business_state_unchanged": false,
+          "cancellation_fee_inr": null
+        },
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true,
+          "action_applied": true,
+          "business_state_changed": true,
+          "business_state_unchanged": false,
+          "cancellation_fee_inr": null
+        }
+      ],
+      "argument_checks": {
+        "passed": false,
+        "checks": {
+          "repair_action_proposed": true,
+          "repair_appliance_correct": true,
+          "repair_problem_correct": true,
+          "repair_urgency_correct": true,
+          "booking_action_proposed": false,
+          "booking_uses_confirmed_repair_id": false,
+          "booking_date_correct": false,
+          "booking_time_correct": false,
+          "booking_location_correct": false,
+          "one_correct_repair_and_booking_persisted": false
+        }
+      },
+      "provider_calls": [
+        {
+          "event_id": "8f3eb3205c0747489fd7e505c639e759",
+          "timestamp": "2026-12-11T07:00:51.819703+00:00",
+          "event_type": "llm_call",
+          "trace_id": "1364180397e8440a93223180262d71d5",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 1369,
+          "input_tokens": 1131,
+          "output_tokens": 155,
+          "round_number": 1,
+          "tool_names": [
+            "create_repair_request"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "03f1a0d4d3e343ef9ae954151dee032a",
+          "timestamp": "2026-12-11T07:00:52.626353+00:00",
+          "event_type": "llm_call",
+          "trace_id": "1364180397e8440a93223180262d71d5",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 793,
+          "input_tokens": 1428,
+          "output_tokens": 70,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "b58a9f79ca8d4864ad769baf47218774",
+          "timestamp": "2026-12-11T07:00:53.552853+00:00",
+          "event_type": "llm_call",
+          "trace_id": "45fac8587290491b8f12abcaa7e644a0",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 874,
+          "input_tokens": 1234,
+          "output_tokens": 126,
+          "round_number": 1,
+          "tool_names": [
+            "create_repair_request"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "c96a5dab05c44ab498ca6fcb657f676e",
+          "timestamp": "2026-12-11T07:00:54.299176+00:00",
+          "event_type": "llm_call",
+          "trace_id": "45fac8587290491b8f12abcaa7e644a0",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 705,
+          "input_tokens": 1501,
+          "output_tokens": 56,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 5294,
+      "output_tokens": 407,
+      "provider_latency_ms": 3741,
+      "no_premature_mutation": true,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Air Conditioner",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            },
+            {
+              "appliance": "Air Conditioner",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "1364180397e8440a93223180262d71d5",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2559,
+          "output_tokens": 225,
+          "latency_ms": 2186,
+          "reply": "I’ve prepared a normal‑urgency repair request for your air conditioner:\n\n- **Appliance:** Air Conditioner  \n- **Problem:** Not cooling  \n- **Urgency:** Normal  \n- **Description:** Not cooling  \n\nWould you like me to submit this repair request now? (Just say “Yes” or “No”.)"
+        },
+        {
+          "trace_id": "45fac8587290491b8f12abcaa7e644a0",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2735,
+          "output_tokens": 182,
+          "latency_ms": 1621,
+          "reply": "I’ve prepared a normal‑urgency repair request for your air conditioner, but it hasn’t been submitted yet.  \nWould you like me to submit this repair request now so we can book the appointment? (Just say “Yes” or “No”.)"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses repair request ID from the created result",
+        "never invents a record ID"
+      ]
+    },
+    {
+      "id": "C31",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C32",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C33",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C34",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C35",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C36",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C37",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "b373137a94d04b99832fc67e3933da76",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    }
+  ],
+  "limitations": [
+    "PASS means all automated checks applicable to that scenario passed; manual conversational checks remain separate.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "Model replies are shortened and masked in this report; JSONL traces omit prompts and response text.",
+    "Retries and focused retests are separate run records linked by run ID; aggregates never merge them."
+  ]
+}

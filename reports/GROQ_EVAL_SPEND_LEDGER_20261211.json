@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "model": "openai/gpt-oss-20b",
+  "cap_usd": 0.1,
+  "rates_usd_per_million": {
+    "input": 0.17,
+    "output": 0.36
+  },
+  "context_window_tokens": 131072,
+  "pricing_basis": "standard rates on direct model card checked 2026-12-11",
+  "pricing_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+  "started_at": "2026-12-11T06:57:52.988725+00:00",
+  "reported_spend_usd": 0.00453001,
+  "unknown_exposure_usd": 0.04511744,
+  "calls": [
+    {
+      "timestamp": "2026-12-11T06:57:53.038734+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872
+    },
+    {
+      "timestamp": "2026-12-11T06:58:16.474896+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00024195,
+      "input_tokens": 1131,
+      "output_tokens": 138
+    },
+    {
+      "timestamp": "2026-12-11T06:58:17.288625+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.0002534,
+      "input_tokens": 1408,
+      "output_tokens": 39
+    },
+    {
+      "timestamp": "2026-12-11T06:58:18.172028+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00030747,
+      "input_tokens": 1203,
+      "output_tokens": 286
+    },
+    {
+      "timestamp": "2026-12-11T06:58:18.944342+00:00",
+      "status": "settled",
+      "status_code": 400,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872
+    },
+    {
+      "timestamp": "2026-12-11T07:00:51.818638+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00024807,
+      "input_tokens": 1131,
+      "output_tokens": 155
+    },
+    {
+      "timestamp": "2026-12-11T07:00:52.626353+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00026796,
+      "input_tokens": 1428,
+      "output_tokens": 70
+    },
+    {
+      "timestamp": "2026-12-11T07:00:53.552853+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00025514,
+      "input_tokens": 1234,
+      "output_tokens": 126
+    },
+    {
+      "timestamp": "2026-12-11T07:00:54.299176+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00027533,
+      "input_tokens": 1501,
+      "output_tokens": 56
+    },
+    {
+      "timestamp": "2026-12-11T07:01:14.196125+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00031342,
+      "input_tokens": 1130,
+      "output_tokens": 337
+    },
+    {
+      "timestamp": "2026-12-11T07:01:15.120598+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00037402,
+      "input_tokens": 1622,
+      "output_tokens": 273
+    },
+    {
+      "timestamp": "2026-12-11T07:01:31.681242+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.0003919,
+      "input_tokens": 1130,
+      "output_tokens": 555
+    },
+    {
+      "timestamp": "2026-12-11T07:01:32.852329+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00042355,
+      "input_tokens": 1835,
+      "output_tokens": 310
+    },
+    {
+      "timestamp": "2026-12-11T07:07:32.657908+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00025815,
+      "input_tokens": 1131,
+      "output_tokens": 183
+    },
+    {
+      "timestamp": "2026-12-11T07:07:33.921101+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00026205,
+      "input_tokens": 1461,
+      "output_tokens": 38
+    },
+    {
+      "timestamp": "2026-12-11T07:07:35.017973+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00032854,
+      "input_tokens": 1202,
+      "output_tokens": 345
+    },
+    {
+      "timestamp": "2026-12-11T07:07:35.720603+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00032906,
+      "input_tokens": 1690,
+      "output_tokens": 116
+    }
+  ],
+  "in_flight": null,
+  "updated_at": "2026-12-11T07:07:35.720603+00:00",
+  "rate_correction": {
+    "supersedes_initial_rate_assumption_file": "GROQ_EVAL_SPEND_LEDGER_20261211_initial_rate_assumption.json",
+    "initial_rate_usd_per_million": {
+      "input": 0.075,
+      "output": 0.3
+    },
+    "corrected_rate_usd_per_million": {
+      "input": 0.17,
+      "output": 0.36
+    },
+    "method": "Recomputed recorded provider token usage; unknown-usage calls retain one full-context, 768-output-token maximum reservation at corrected rates.",
+    "worst_case_request_reservation_usd": 0.02255872,
+    "source": "https://console.groq.com/docs/model/openai/gpt-oss-20b"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "method": "deterministic baseline vs saved Gemini ReAct C30",
+  "created_at": "2026-12-11T12:40:46.151838+05:30",
+  "database": "temporary synthetic SQLite; deleted after run",
+  "baseline": {
+    "scenario_id": "C30",
+    "status": "PASS",
+    "orchestration": "deterministic_slot_parser_and_direct_tool_sequence",
+    "tool_calls": [
+      "create_repair_request",
+      "get_repair_requests",
+      "book_appointment"
+    ],
+    "tool_call_count": 3,
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_ms": 106.977,
+    "confirmation_results": [
+      {
+        "http_status": 200,
+        "success": true,
+        "status": "confirmed",
+        "action_success": true
+      },
+      {
+        "http_status": 200,
+        "success": true,
+        "status": "confirmed",
+        "action_success": true
+      }
+    ],
+    "checks": {
+      "expected_tool_sequence": true,
+      "two_preconfirmation_states_unchanged": true,
+      "two_explicit_confirmations_succeeded": true,
+      "one_repair_one_booking_persisted": true,
+      "booking_linked_to_retrieved_repair": true
+    },
+    "before": {
+      "repair_count": 0,
+      "appointment_count": 0,
+      "repair_statuses": [],
+      "appointment_statuses": [],
+      "appointment_dates": [],
+      "appointment_times": []
+    },
+    "after": {
+      "repair_count": 1,
+      "appointment_count": 1,
+      "repair_statuses": [
+        "Submitted"
+      ],
+      "appointment_statuses": [
+        "Booked"
+      ],
+      "appointment_dates": [
+        "2026-12-23"
+      ],
+      "appointment_times": [
+        "1 PM"
+      ]
+    },
+    "slot_extraction": "All required fields extracted from the fixed synthetic prompt pair."
+  },
+  "react_reference": {
+    "provider": "Gemini",
+    "model": "gemini-3.5-flash-lite",
+    "run_id": "2dc09cb2ac054e819a29b21ffe0f735e",
+    "scenario_id": "C30",
+    "status": "PASS",
+    "tool_call_count": 3,
+    "llm_calls": 5,
+    "input_tokens": 8424,
+    "output_tokens": 217,
+    "provider_latency_ms": 4560,
+    "confirmation_count": 2,
+    "final_state": {
+      "repairs": 1,
+      "appointments": 1
+    },
+    "source": "reports/TASK1_LIFECYCLE_EVIDENCE.md and its linked raw report/trace"
+  },
+  "comparison_limitations": [
+    "The deterministic baseline uses regex/keyword slot extraction on the same two synthetic messages and the same validated write/confirmation tools.",
+    "This is one case and one run per method; latency is descriptive, not statistically generalizable.",
+    "Zero tokens means no LLM provider usage; it does not mean the request contained no text.",
+    "The baseline is not a general natural-language parser and does not represent broad production coverage."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "currency": "USD",
+  "as_of": "2026-12-11",
+  "model_for_new_run": "openai/gpt-oss-20b",
+  "policy": "Carry forward the prior verified exposure and every charge/reservation from the separately retained full retry. The retry completed 37 rows, with 8 provider HTTP 200 calls and 31 HTTP 429 calls. The full reservations for those 429s remain counted. This focused retest is limited to the 31 rate-limited scenario IDs and does not repeat the five passes or the one behavioral failure.",
+  "total_historical_exposure_usd": "2.264994410",
+  "sources": [
+    {
+      "id": "prior_total_exposure",
+      "description": "The $1.563680430 carry-in from the previous hash-verified history manifest and the first failed full run.",
+      "components_usd": {
+        "prior_total_exposure_usd": "1.563680430"
+      },
+      "exposure_usd": "1.563680430",
+      "artifacts": [
+        {
+          "path": "reports/GROQ_HISTORICAL_EXPOSURE_RETRY_20261211.json",
+          "sha256": "d0d91ecff9594e59f8cd92525d8943752fdcc32b2db785eb61bd4c5bc28aa48d"
+        }
+      ]
+    },
+    {
+      "id": "full_retry_with_rate_limits",
+      "description": "Eight provider-usage charges plus 31 full request reservations for HTTP 429 responses from the preserved full retry.",
+      "components_usd": {
+        "reported_usage_usd": "0.001993660",
+        "thirty_one_429_full_reservations_usd": "0.699320320"
+      },
+      "exposure_usd": "0.701313980",
+      "artifacts": [
+        {
+          "path": "reports/GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211/spend_ledger.json",
+          "sha256": "5f79f51b4c9cfaca31ea3e0366d6ae49cedde087978836a24134fcdebb3cd2ff"
+        },
+        {
+          "path": "reports/GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211/raw_trace.jsonl",
+          "sha256": "c3f2ced27e20fca7f907bb697058120445443740e2017b0f5d47ed43bccd2434"
+        },
+        {
+          "path": "reports/GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211/scenario_results_20261211T144252.json",
+          "sha256": "6b83c0ed748273465061f6e89a2029f625b726a0c1a50ab1fbddfb793d856695"
+        },
+        {
+          "path": "reports/GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211/privacy_filtered_trace_20261211T144252.jsonl",
+          "sha256": "ce05051639bc62b9bf4cd4c3b76150299288c55e7d92f02461898a6f58c15289"
+        },
+        {
+          "path": "reports/GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211/experiment_config.json",
+          "sha256": "03986b8aa217ef64dcbbad6f4da152b7c76171e3b45a2b36ac2e9e2e7970573b"
+        },
+        {
+          "path": "reports/GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211/scenario_plan_snapshot.json",
+          "sha256": "4c0d26fcbf70e444f18f3fdd23fc4fe8fd9fb43018f5288241d3cd3c4e4752e9"
+        },
+        {
+          "path": "reports/GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211/historical_spend_manifest_snapshot.json",
+          "sha256": "d0d91ecff9594e59f8cd92525d8943752fdcc32b2db785eb61bd4c5bc28aa48d"
+        }
+      ]
+    }
+  ],
+  "excluded_duplicate_sources": []
+}

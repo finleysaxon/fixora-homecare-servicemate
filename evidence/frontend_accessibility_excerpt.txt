@@ -1,0 +1,19 @@
+Synthetic frontend verification — accessibility text observed in Edge InPrivate
+
+Welcome, Synthetic Frontend Customer
+Service requests: 1
+Appointments: 0
+Warranty enquiries: 0
+
+After reload and re-entry of the same synthetic customer ID:
+New Conversation
+Action confirmation
+Appointment booking
+Refrigerator
+2026-12-22
+Confirmation required:
+Please confirm only if these details are correct. Rejecting this proposal will make no changes.
+Confirm
+Reject
+
+No confirmation control was activated in this UI pass. The pending action was seeded in a disposable SQLite database and restored after re-login.

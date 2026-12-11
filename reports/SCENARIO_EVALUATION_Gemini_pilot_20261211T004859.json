@@ -1,0 +1,136 @@
+{
+  "provider": "Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "label": "pilot",
+  "scenario_count": 3,
+  "plan_scenario_count": 37,
+  "completed_count": 0,
+  "request_failed_count": 3,
+  "tool_expectations_met_count": 0,
+  "no_premature_mutation_count": 0,
+  "confirmation_check_passed_count": 0,
+  "llm_call_count": 3,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "scenario_results": [
+    {
+      "id": "C01",
+      "category": "basic",
+      "status": "request_failed",
+      "http_status": 502,
+      "observed_tools": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C03",
+      "category": "missing_detail",
+      "status": "request_failed",
+      "http_status": 502,
+      "observed_tools": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C07",
+      "category": "repair_confirmation",
+      "status": "request_failed",
+      "http_status": 502,
+      "observed_tools": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Tool expectations are automatically checked; conversational quality checks are listed per case for review.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "Model replies are shortened and masked in this report; JSONL traces omit prompts and response text."
+  ]
+}

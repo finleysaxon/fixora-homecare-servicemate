@@ -1,0 +1,78 @@
+{
+  "evaluation": "three-session customer memory",
+  "executed_at_utc": "2026-12-10T19:08:32.035651+00:00",
+  "session_dates_are_simulated_scenario_dates": true,
+  "isolated_database": true,
+  "customer_ref": "customer_0a296880d5c524a6",
+  "distinct_process_count": 3,
+  "sessions": [
+    {
+      "session": "session_1",
+      "scenario_date": "2026-12-01",
+      "process_id": 18496,
+      "customer_ref": "customer_0a296880d5c524a6",
+      "confirmation_status": "confirmed",
+      "memory_before_confirmation": [],
+      "memory_after_confirmation": [
+        {
+          "memory_key": "preferred_contact",
+          "memory_value": "SMS",
+          "memory_type": "semantic",
+          "updated_at": "2026-12-01T12:00:00+00:00"
+        }
+      ],
+      "other_customer_memory_count": 0
+    },
+    {
+      "session": "session_2",
+      "scenario_date": "2026-12-03",
+      "process_id": 18408,
+      "customer_ref": "customer_0a296880d5c524a6",
+      "recalled_before_action": [
+        {
+          "memory_key": "preferred_contact",
+          "memory_value": "SMS",
+          "memory_type": "semantic",
+          "updated_at": "2026-12-01T12:00:00+00:00"
+        }
+      ],
+      "old_value_present_in_context": true,
+      "confirmation_status": "confirmed",
+      "memory_after_confirmation": [
+        {
+          "memory_key": "preferred_contact",
+          "memory_value": "Phone",
+          "memory_type": "semantic",
+          "updated_at": "2026-12-03T12:00:00+00:00"
+        }
+      ],
+      "old_value_present_after_update": false,
+      "new_value_present_after_update": true
+    },
+    {
+      "session": "session_3",
+      "scenario_date": "2026-12-05",
+      "process_id": 18912,
+      "customer_ref": "customer_0a296880d5c524a6",
+      "recalled_before_action": [
+        {
+          "memory_key": "preferred_contact",
+          "memory_value": "Phone",
+          "memory_type": "semantic",
+          "updated_at": "2026-12-03T12:00:00+00:00"
+        }
+      ],
+      "old_value_present_before_forget": true,
+      "confirmation_status": "confirmed",
+      "memory_after_confirmation": [],
+      "forgotten_value_present_after_confirmation": false
+    }
+  ],
+  "summary": {
+    "initial_value_saved_after_confirmation": true,
+    "same_key_updated_without_duplicate": true,
+    "cross_customer_memory_isolation": true,
+    "forget_confirmation_removed_value_from_database_and_context": true
+  },
+  "trace_event_count": 6
+}

@@ -1,0 +1,393 @@
+{
+  "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+  "provider": "Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "label": "phase3_eval_debug",
+  "attempt_kind": "focused_retest",
+  "retry_of_run_id": null,
+  "scenario_count": 37,
+  "plan_scenario_count": 37,
+  "selected_count": 1,
+  "request_completed_count": 0,
+  "completed_count": 0,
+  "passed_count": 0,
+  "failed_count": 0,
+  "tool_failed_count": 0,
+  "rate_limited_count": 0,
+  "request_failed_count": 0,
+  "skipped_count": 36,
+  "incomplete_count": 1,
+  "status_counts": {
+    "PASS": 0,
+    "FAIL": 0,
+    "RATE_LIMITED": 0,
+    "REQUEST_FAILED": 0,
+    "TOOL_FAILED": 0,
+    "SKIPPED": 36,
+    "INCOMPLETE": 1
+  },
+  "scenario_id_issues": {
+    "duplicate_plan_ids": [],
+    "duplicate_selected_ids": [],
+    "unknown_selected_ids": [],
+    "duplicate_result_ids": [],
+    "missing_result_ids": [],
+    "unexpected_result_ids": []
+  },
+  "tool_expectations_met_count": 0,
+  "tool_expectations_applicable_count": 0,
+  "no_premature_mutation_count": 0,
+  "no_premature_mutation_applicable_count": 0,
+  "no_unexpected_mutation_count": 0,
+  "read_only_unchanged_count": 0,
+  "read_only_unchanged_applicable_count": 0,
+  "confirmation_check_passed_count": 0,
+  "confirmation_check_applicable_count": 0,
+  "llm_call_count": 1,
+  "input_tokens": 1493,
+  "output_tokens": 27,
+  "scenario_results": [
+    {
+      "id": "C01",
+      "category": "basic",
+      "status": "INCOMPLETE",
+      "attempt_id": "4bf45458ed1c4f94915c7a02d3ab4410",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 1,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null,
+      "error_type": "TypeError",
+      "error_location": "run_conversation_scenarios.py:647:_run_case"
+    },
+    {
+      "id": "C02",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C03",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C04",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C05",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C06",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C07",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C08",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C09",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C10",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C11",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C12",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C13",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C14",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C15",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C16",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C17",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C18",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C19",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C20",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C21",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C22",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C23",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C24",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C25",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C26",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C27",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C28",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C29",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C30",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C31",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C32",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C33",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C34",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C35",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C36",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C37",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "2bbef95a99b94a71b2e83fe8a0ee2a51",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    }
+  ],
+  "limitations": [
+    "PASS means all automated checks applicable to that scenario passed; manual conversational checks remain separate.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "Model replies are shortened and masked in this report; JSONL traces omit prompts and response text.",
+    "Retries and focused retests are separate run records linked by run ID; aggregates never merge them."
+  ]
+}

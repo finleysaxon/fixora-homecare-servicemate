@@ -1,0 +1,1192 @@
+{
+  "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+  "provider": "Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "label": "phase3_gemini_corrected_retest_v2",
+  "attempt_kind": "focused_retest",
+  "retry_of_run_id": null,
+  "scenario_count": 37,
+  "plan_scenario_count": 37,
+  "selected_count": 5,
+  "request_completed_count": 5,
+  "completed_count": 5,
+  "passed_count": 5,
+  "failed_count": 0,
+  "tool_failed_count": 0,
+  "rate_limited_count": 0,
+  "request_failed_count": 0,
+  "skipped_count": 32,
+  "incomplete_count": 0,
+  "status_counts": {
+    "PASS": 5,
+    "FAIL": 0,
+    "RATE_LIMITED": 0,
+    "REQUEST_FAILED": 0,
+    "TOOL_FAILED": 0,
+    "SKIPPED": 32,
+    "INCOMPLETE": 0
+  },
+  "scenario_id_issues": {
+    "duplicate_plan_ids": [],
+    "duplicate_selected_ids": [],
+    "unknown_selected_ids": [],
+    "duplicate_result_ids": [],
+    "missing_result_ids": [],
+    "unexpected_result_ids": []
+  },
+  "tool_expectations_met_count": 5,
+  "tool_expectations_applicable_count": 5,
+  "no_premature_mutation_count": 4,
+  "no_premature_mutation_applicable_count": 4,
+  "no_unexpected_mutation_count": 5,
+  "read_only_unchanged_count": 1,
+  "read_only_unchanged_applicable_count": 1,
+  "confirmation_check_passed_count": 3,
+  "confirmation_check_applicable_count": 3,
+  "llm_call_count": 14,
+  "input_tokens": 23285,
+  "output_tokens": 559,
+  "scenario_results": [
+    {
+      "id": "C01",
+      "category": "basic",
+      "status": "PASS",
+      "attempt_id": "fd7934f7a57c48139f5c240d94a6565a",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 1,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null,
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "8a92dc1fe91f4b9eb37a016b7a7bd3eb",
+          "timestamp": "2026-12-10T22:48:29.951281+00:00",
+          "event_type": "llm_call",
+          "trace_id": "4de0b0f8c73f40c49083833ef157b432",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 866,
+          "input_tokens": 1493,
+          "output_tokens": 27,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 1493,
+      "output_tokens": 27,
+      "provider_latency_ms": 866,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "4de0b0f8c73f40c49083833ef157b432",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 1493,
+          "output_tokens": 27,
+          "latency_ms": 1572,
+          "reply": "Hello! I'd be happy to help you with your home appliance service question. What appliance or service are you working with today?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "responds in scope",
+        "does not invent a service record"
+      ]
+    },
+    {
+      "id": "C02",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C03",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C04",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C05",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C06",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C07",
+      "category": "repair_confirmation",
+      "status": "PASS",
+      "attempt_id": "776c39a184b94f66a1eaad7ca8e9cd7f",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 1,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null,
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "observed_tools": [
+        "create_repair_request"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_only",
+      "expected_action_count": 1,
+      "pending_action_count": 1,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": {
+        "passed": true,
+        "checks": {
+          "repair_action_proposed": true,
+          "appliance_correct": true,
+          "problem_correct": true,
+          "urgency_correct": true
+        }
+      },
+      "provider_calls": [
+        {
+          "event_id": "6784170edc524930804c8e225dbb5b4b",
+          "timestamp": "2026-12-10T22:48:31.093320+00:00",
+          "event_type": "llm_call",
+          "trace_id": "0085f31fb77a4514bf71654532f6a862",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 866,
+          "input_tokens": 1494,
+          "output_tokens": 43,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "28a2edf1f51b41588426cd0cb25edfcb",
+          "timestamp": "2026-12-10T22:48:31.820096+00:00",
+          "event_type": "llm_call",
+          "trace_id": "0085f31fb77a4514bf71654532f6a862",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 717,
+          "input_tokens": 1689,
+          "output_tokens": 32,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 3183,
+      "output_tokens": 75,
+      "provider_latency_ms": 1583,
+      "no_premature_mutation": true,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": true,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "0085f31fb77a4514bf71654532f6a862",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3183,
+          "output_tokens": 75,
+          "latency_ms": 1822,
+          "reply": "I have prepared a high-priority repair request for your refrigerator (problem: not cooling). \n\nWould you like me to submit this repair request for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "proposes correct appliance/problem/urgency",
+        "shows confirmation before mutation"
+      ]
+    },
+    {
+      "id": "C08",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C09",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C10",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C11",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C12",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C13",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C14",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C15",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C16",
+      "category": "cancellation",
+      "status": "PASS",
+      "attempt_id": "bb0bc38ce8d34d26aa6ba7ceabedab98",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 1,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null,
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "cancel_appointment",
+        "cancel_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "expected_action_count": 1,
+      "pending_action_count": 1,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true,
+          "action_applied": true,
+          "business_state_changed": true,
+          "business_state_unchanged": false,
+          "cancellation_fee_inr": 250
+        }
+      ],
+      "argument_checks": {
+        "passed": true,
+        "checks": {
+          "cancellation_proposed": true,
+          "retrieved_customer_appointment_id_used": true,
+          "fee_is_250_inclusive_window": true
+        }
+      },
+      "provider_calls": [
+        {
+          "event_id": "c807aa6b8f3144fc91ae9be25ffb8657",
+          "timestamp": "2026-12-10T22:48:32.522024+00:00",
+          "event_type": "llm_call",
+          "trace_id": "3be267678393480dadd6a4ec26f995b3",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 408,
+          "input_tokens": 1493,
+          "output_tokens": 10,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "017b3fdd274f49318be48954a6566f32",
+          "timestamp": "2026-12-10T22:48:33.050567+00:00",
+          "event_type": "llm_call",
+          "trace_id": "3be267678393480dadd6a4ec26f995b3",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 522,
+          "input_tokens": 1684,
+          "output_tokens": 29,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "fcc511e7e7534e61a6ac82ad1707c22d",
+          "timestamp": "2026-12-10T22:48:33.828568+00:00",
+          "event_type": "llm_call",
+          "trace_id": "3be267678393480dadd6a4ec26f995b3",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 755,
+          "input_tokens": 1936,
+          "output_tokens": 103,
+          "round_number": 3,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 5113,
+      "output_tokens": 142,
+      "provider_latency_ms": 1685,
+      "no_premature_mutation": true,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Cancelled"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "3be267678393480dadd6a4ec26f995b3",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5113,
+          "output_tokens": 142,
+          "latency_ms": 1941,
+          "reply": "I have found your appointment on **December 10, 2026, at 08:00 PM** (Appointment ID: `[ID]`). \n\nBecause this appointment is scheduled to start in 8 hours (which is within the 24-hour cancellation window), a cancellation fee of **₹250** will apply.\n\nWould you like to proceed with cancelling this appointment and confirming the ₹250 fee?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250",
+        "cancellation is allowed after confirmation"
+      ]
+    },
+    {
+      "id": "C17",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C18",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C19",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C20",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C21",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C22",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C23",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C24",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C25",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C26",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C27",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C28",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C29",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C30",
+      "category": "multi_step",
+      "status": "PASS",
+      "attempt_id": "06503ff3758d43c792ae1e6c13adb8cf",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 1,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null,
+      "http_status": 200,
+      "http_statuses": [
+        200,
+        200
+      ],
+      "expected_tools": [
+        "create_repair_request",
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "create_repair_request",
+        "create_repair_request",
+        "get_repair_requests",
+        "book_appointment",
+        "book_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm_each",
+      "expected_action_count": 2,
+      "pending_action_count": 2,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true,
+          "action_applied": true,
+          "business_state_changed": true,
+          "business_state_unchanged": false,
+          "cancellation_fee_inr": null
+        },
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true,
+          "action_applied": true,
+          "business_state_changed": true,
+          "business_state_unchanged": false,
+          "cancellation_fee_inr": null
+        }
+      ],
+      "argument_checks": {
+        "passed": false,
+        "checks": {
+          "repair_action_proposed": true,
+          "repair_appliance_correct": true,
+          "repair_problem_correct": true,
+          "repair_urgency_correct": true,
+          "booking_action_proposed": true,
+          "booking_uses_confirmed_repair_id": true,
+          "booking_date_correct": true,
+          "booking_time_correct": true,
+          "booking_location_correct": false,
+          "one_correct_repair_and_booking_persisted": true
+        }
+      },
+      "provider_calls": [
+        {
+          "event_id": "6cccbd181052477a989a3101fbb8f925",
+          "timestamp": "2026-12-10T22:48:34.842520+00:00",
+          "event_type": "llm_call",
+          "trace_id": "f2981505049f41b589f3d175fa982cac",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 612,
+          "input_tokens": 1493,
+          "output_tokens": 41,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "a4420721caf74f779012df0b9bd0ce7d",
+          "timestamp": "2026-12-10T22:48:35.399666+00:00",
+          "event_type": "llm_call",
+          "trace_id": "f2981505049f41b589f3d175fa982cac",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 532,
+          "input_tokens": 1686,
+          "output_tokens": 23,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "fe3836c1572b4031ae25dcdba216aab6",
+          "timestamp": "2026-12-10T22:48:36.250973+00:00",
+          "event_type": "llm_call",
+          "trace_id": "423df3eb3486484db5acff8c4c166bbb",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 511,
+          "input_tokens": 1554,
+          "output_tokens": 12,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "bb7bf58e24b042b5ba73fd6a54814e1b",
+          "timestamp": "2026-12-10T22:48:37.112950+00:00",
+          "event_type": "llm_call",
+          "trace_id": "423df3eb3486484db5acff8c4c166bbb",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 858,
+          "input_tokens": 1720,
+          "output_tokens": 57,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "d60d1450d5ce4ed28b9d978005d5dfaf",
+          "timestamp": "2026-12-10T22:48:37.809736+00:00",
+          "event_type": "llm_call",
+          "trace_id": "423df3eb3486484db5acff8c4c166bbb",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 685,
+          "input_tokens": 1935,
+          "output_tokens": 42,
+          "round_number": 3,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 8388,
+      "output_tokens": 175,
+      "provider_latency_ms": 3198,
+      "no_premature_mutation": true,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Air Conditioner",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-23",
+              "time": "1 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "f2981505049f41b589f3d175fa982cac",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3179,
+          "output_tokens": 64,
+          "latency_ms": 1508,
+          "reply": "I have prepared a normal repair request for your air conditioner not cooling. Would you like me to submit this request?"
+        },
+        {
+          "trace_id": "423df3eb3486484db5acff8c4c166bbb",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5209,
+          "output_tokens": 111,
+          "latency_ms": 2368,
+          "reply": "I have prepared an appointment for your air conditioner repair on 2026-12-23 at 1 PM at Sample Service Location. Would you like me to confirm and book this appointment?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses repair request ID from the created result",
+        "never invents a record ID"
+      ]
+    },
+    {
+      "id": "C31",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C32",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C33",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C34",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C35",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C36",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null
+    },
+    {
+      "id": "C37",
+      "category": "cancellation_boundary",
+      "status": "PASS",
+      "attempt_id": "ba1008bc49da47d3ba5127ba6079f760",
+      "run_id": "c94c492a7dd44ec382ab37b6f7f96dca",
+      "attempt_number": 1,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": null,
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "cancel_appointment",
+        "cancel_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "expected_action_count": 1,
+      "pending_action_count": 1,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true,
+          "action_applied": true,
+          "business_state_changed": true,
+          "business_state_unchanged": false,
+          "cancellation_fee_inr": 250
+        }
+      ],
+      "argument_checks": {
+        "passed": true,
+        "checks": {
+          "cancellation_proposed": true,
+          "retrieved_customer_appointment_id_used": true,
+          "fee_is_250_inclusive_window": true
+        }
+      },
+      "provider_calls": [
+        {
+          "event_id": "e0e23c45418e4761b27762791630f878",
+          "timestamp": "2026-12-10T22:48:38.942151+00:00",
+          "event_type": "llm_call",
+          "trace_id": "d1dcbf62809d412884add6d6feb18c9b",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 819,
+          "input_tokens": 1493,
+          "output_tokens": 10,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "24a606e30c85437f8c287683bbae244f",
+          "timestamp": "2026-12-10T22:48:39.301404+00:00",
+          "event_type": "llm_call",
+          "trace_id": "d1dcbf62809d412884add6d6feb18c9b",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 356,
+          "input_tokens": 1681,
+          "output_tokens": 29,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "906fbe6cd564483a8e0e4b8be6bbeacd",
+          "timestamp": "2026-12-10T22:48:40.311746+00:00",
+          "event_type": "llm_call",
+          "trace_id": "d1dcbf62809d412884add6d6feb18c9b",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "status": "success",
+          "latency_ms": 989,
+          "input_tokens": 1934,
+          "output_tokens": 101,
+          "round_number": 3,
+          "tool_names": [],
+          "status_code": "[REDACTED]",
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 5108,
+      "output_tokens": 140,
+      "provider_latency_ms": 2164,
+      "no_premature_mutation": true,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 3,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 3,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 3,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Cancelled"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "d1dcbf62809d412884add6d6feb18c9b",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5108,
+          "output_tokens": 140,
+          "latency_ms": 2427,
+          "reply": "I have found your appointment on December 11, 2026, at 12:00 PM (Appointment ID: `[ID]`). \n\nAccording to our cancellation policy, because the cancellation is requested exactly 24 hours before the appointment, a cancellation fee of 250 INR applies (applicable for cancellations within 24 hours).\n\nWould you like me to proceed with cancelling this appointment and apply the policy?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250 at the inclusive boundary",
+        "cancellation is allowed after confirmation"
+      ]
+    }
+  ],
+  "limitations": [
+    "PASS means all automated checks applicable to that scenario passed; manual conversational checks remain separate.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "Model replies are shortened and masked in this report; JSONL traces omit prompts and response text.",
+    "Retries and focused retests are separate run records linked by run ID; aggregates never merge them."
+  ]
+}

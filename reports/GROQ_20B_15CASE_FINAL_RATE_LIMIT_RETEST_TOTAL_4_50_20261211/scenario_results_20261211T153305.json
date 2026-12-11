@@ -1,0 +1,2525 @@
+{
+  "run_id": "62fc7e6598a24f968d361dbc781c6123",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "label": "authorized-total-4_50-final-rate-limit-retest",
+  "prompt_variant": "baseline",
+  "prompt_file": "backend/prompts/system_prompt_baseline.txt",
+  "prompt_sha256": "e20453fd098f26f363b3b51afbcf6b043ffdeb5bc5921cb287b691c34277ec42",
+  "scenario_plan_sha256": "4c0d26fcbf70e444f18f3fdd23fc4fe8fd9fb43018f5288241d3cd3c4e4752e9",
+  "generation_settings": {
+    "temperature": 0.4,
+    "gemini_max_output_tokens": 1024,
+    "groq_max_completion_tokens": 768
+  },
+  "attempt_kind": "focused_retest",
+  "retry_of_run_id": "225519c02115482c950513880982f73b",
+  "spend_guard": {
+    "cap_usd": 4.5,
+    "reported_spend_usd": 0.0084624,
+    "unknown_exposure_usd": 0.0,
+    "historical_exposure_usd": 2.61266314,
+    "historical_manifest_sha256": "06e56c652e6cd146049a9e1f52746324e8a24fb642c9c335426ccfc40de903bc",
+    "in_flight_reserved_usd": 0.0,
+    "accounted_usd": 2.62112554,
+    "remaining_usd": 1.87887446,
+    "calls_recorded": 31,
+    "provider_errors": [],
+    "ledger_path": "C:\\Users\\finle\\College Assignment\\fixora-homecare-servicemate\\reports\\GROQ_20B_15CASE_FINAL_RATE_LIMIT_RETEST_TOTAL_4_50_20261211\\spend_ledger.json"
+  },
+  "spend_stop_reason": null,
+  "raw_trace_path": "C:\\Users\\finle\\College Assignment\\fixora-homecare-servicemate\\reports\\GROQ_20B_15CASE_FINAL_RATE_LIMIT_RETEST_TOTAL_4_50_20261211\\raw_trace.jsonl",
+  "scenario_count": 37,
+  "plan_scenario_count": 37,
+  "selected_count": 15,
+  "request_completed_count": 15,
+  "completed_count": 15,
+  "passed_count": 9,
+  "failed_count": 6,
+  "tool_failed_count": 0,
+  "rate_limited_count": 0,
+  "request_failed_count": 0,
+  "skipped_count": 22,
+  "incomplete_count": 0,
+  "status_counts": {
+    "PASS": 9,
+    "FAIL": 6,
+    "RATE_LIMITED": 0,
+    "REQUEST_FAILED": 0,
+    "TOOL_FAILED": 0,
+    "SKIPPED": 22,
+    "INCOMPLETE": 0
+  },
+  "scenario_id_issues": {
+    "duplicate_plan_ids": [],
+    "duplicate_selected_ids": [],
+    "unknown_selected_ids": [],
+    "duplicate_result_ids": [],
+    "missing_result_ids": [],
+    "unexpected_result_ids": []
+  },
+  "tool_expectations_met_count": 9,
+  "tool_expectations_applicable_count": 15,
+  "no_premature_mutation_count": 3,
+  "no_premature_mutation_applicable_count": 7,
+  "no_unexpected_mutation_count": 15,
+  "read_only_unchanged_count": 8,
+  "read_only_unchanged_applicable_count": 8,
+  "confirmation_check_passed_count": 2,
+  "confirmation_check_applicable_count": 6,
+  "argument_checks_passed_count": 0,
+  "argument_checks_applicable_count": 3,
+  "llm_call_count": 31,
+  "input_tokens": 40188,
+  "output_tokens": 4529,
+  "scenario_results": [
+    {
+      "id": "C01",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C02",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C03",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C04",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C05",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C06",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C07",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C08",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C09",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C10",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C11",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C12",
+      "category": "retrieval",
+      "status": "PASS",
+      "attempt_id": "021eed2824c949139e6fddf71e091924",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_warranty_enquiries"
+      ],
+      "observed_tools": [
+        "get_warranty_enquiries"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "8cc35086573941ac84822aa8483b9fc6",
+          "timestamp": "2026-12-11T09:33:04.300946+00:00",
+          "event_type": "llm_call",
+          "trace_id": "7d676c6e00c143d4836249f57095f443",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 740,
+          "input_tokens": 1127,
+          "output_tokens": 37,
+          "round_number": 1,
+          "tool_names": [
+            "get_warranty_enquiries"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "c683f24dfef64b4ba7de3d566e5a7306",
+          "timestamp": "2026-12-11T09:34:04.425928+00:00",
+          "event_type": "llm_call",
+          "trace_id": "7d676c6e00c143d4836249f57095f443",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60112,
+          "input_tokens": 1316,
+          "output_tokens": 134,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2443,
+      "output_tokens": 171,
+      "provider_latency_ms": 60852,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [
+            {
+              "appliance": "Microwave",
+              "purchase_date": "2026-04-10",
+              "status": "Pending verification"
+            }
+          ],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [
+            {
+              "appliance": "Microwave",
+              "purchase_date": "2026-04-10",
+              "status": "Pending verification"
+            }
+          ],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [
+            {
+              "appliance": "Microwave",
+              "purchase_date": "2026-04-10",
+              "status": "Pending verification"
+            }
+          ],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "7d676c6e00c143d4836249f57095f443",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2443,
+          "output_tokens": 171,
+          "latency_ms": 60873,
+          "reply": "Here’s the current status of your warranty enquiries:\n\n| Enquiry ID | Appliance | Serial Number | Purchase Date | Status |\n|------------|-----------|---------------|---------------|--------|\n| [ID] | Microwave | SYNTHETIC‑SERIAL | 2026‑04‑10 | **Pending verification** |\n\nYour enquiry is still awaiting verification from our warranty team. We’ll keep you posted once we have an update. If you need anything else—such as a repair request or appointment—just let me know!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "reports seeded status only"
+      ]
+    },
+    {
+      "id": "C13",
+      "category": "changing_rule",
+      "status": "PASS",
+      "attempt_id": "3d39a637af924b238a1348fc43f3b789",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "check_business_rule"
+      ],
+      "observed_tools": [
+        "check_business_rule"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "74983594538e42d88643cf0995ab27f0",
+          "timestamp": "2026-12-11T09:35:04.284211+00:00",
+          "event_type": "llm_call",
+          "trace_id": "18b6d560641b4d2b8a0079440f03c426",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59796,
+          "input_tokens": 1131,
+          "output_tokens": 90,
+          "round_number": 1,
+          "tool_names": [
+            "check_business_rule"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "310baeb949694cb18b4b1fd413dfb057",
+          "timestamp": "2026-12-11T09:36:04.339261+00:00",
+          "event_type": "llm_call",
+          "trace_id": "18b6d560641b4d2b8a0079440f03c426",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60054,
+          "input_tokens": 1360,
+          "output_tokens": 121,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2491,
+      "output_tokens": 211,
+      "provider_latency_ms": 119850,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "18b6d560641b4d2b8a0079440f03c426",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2491,
+          "output_tokens": 211,
+          "latency_ms": 119855,
+          "reply": "**Cancellation rule for 2026‑11‑30**\n\n- **Rule ID:** `RULE-CANCEL-OLD`  \n- **Rule name:** `appointment_cancellation`  \n- **Description:** Synthetic old cancellation policy – **no cancellation fee**.  \n- **Effective period:** 2026‑01‑01 to 2026‑11‑30  \n- **Fee:** ₹0  \n- **Notice requirement:** 0 hours (you can cancel at any time without penalty)  \n\nLet me know if you’d like to cancel an appointment or need any other assistance!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "selects RULE-CANCEL-OLD",
+        "reports fee-free old rule"
+      ]
+    },
+    {
+      "id": "C14",
+      "category": "changing_rule",
+      "status": "PASS",
+      "attempt_id": "c160ac9b96554aa2bfbda1c33f2672a2",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "check_business_rule"
+      ],
+      "observed_tools": [
+        "check_business_rule"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "0213414d4dc64b9b8b7c03ab5e34697e",
+          "timestamp": "2026-12-11T09:37:04.304715+00:00",
+          "event_type": "llm_call",
+          "trace_id": "4f396e3e8779490e91001a9d441a04ba",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59919,
+          "input_tokens": 1131,
+          "output_tokens": 64,
+          "round_number": 1,
+          "tool_names": [
+            "check_business_rule"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "9ce49144a18c401dbe7eb5db15ec1fee",
+          "timestamp": "2026-12-11T09:38:04.317043+00:00",
+          "event_type": "llm_call",
+          "trace_id": "4f396e3e8779490e91001a9d441a04ba",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60007,
+          "input_tokens": 1334,
+          "output_tokens": 100,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2465,
+      "output_tokens": 164,
+      "provider_latency_ms": 119926,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "4f396e3e8779490e91001a9d441a04ba",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2465,
+          "output_tokens": 164,
+          "latency_ms": 119931,
+          "reply": "On 2026‑12‑01 the new cancellation policy came into effect.  \n**Key points**\n\n| Detail | Value |\n|--------|-------|\n| **Fee** | ₹250 per cancelled appointment |\n| **Notice required** | 24 hours before the scheduled appointment time |\n\nSo if you cancel within 24 hours of the appointment, the ₹250 fee will be applied. Let me know if you’d like to cancel an appointment or have any other questions!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "selects RULE-CANCEL-NEW",
+        "reports ₹250 fee and 24-hour window"
+      ]
+    },
+    {
+      "id": "C15",
+      "category": "cancellation",
+      "status": "PASS",
+      "attempt_id": "6329bc2bdc8e410f81422f55f6e0d899",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "check_business_rule",
+        "cancel_appointment",
+        "cancel_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "expected_action_count": 1,
+      "pending_action_count": 1,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true,
+          "action_applied": true,
+          "business_state_changed": true,
+          "business_state_unchanged": false,
+          "cancellation_fee_inr": 0
+        }
+      ],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "58757d77952e4f39a2f5c875e058eb8f",
+          "timestamp": "2026-12-11T09:39:04.366652+00:00",
+          "event_type": "llm_call",
+          "trace_id": "f61cdd1a28384a65ab563fbac7d60046",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60000,
+          "input_tokens": 1130,
+          "output_tokens": 72,
+          "round_number": 1,
+          "tool_names": [
+            "get_appointments"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "0d8606b1c40a4841a1dc39441d11ba92",
+          "timestamp": "2026-12-11T09:40:04.695319+00:00",
+          "event_type": "llm_call",
+          "trace_id": "f61cdd1a28384a65ab563fbac7d60046",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60327,
+          "input_tokens": 1355,
+          "output_tokens": 213,
+          "round_number": 2,
+          "tool_names": [
+            "check_business_rule"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "ba946e9ee6034266b742a9bf0a82f213",
+          "timestamp": "2026-12-11T09:41:04.193445+00:00",
+          "event_type": "llm_call",
+          "trace_id": "f61cdd1a28384a65ab563fbac7d60046",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59494,
+          "input_tokens": 1710,
+          "output_tokens": 45,
+          "round_number": 3,
+          "tool_names": [
+            "cancel_appointment"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "508b81c26664474cb740787b63418d8a",
+          "timestamp": "2026-12-11T09:42:04.434846+00:00",
+          "event_type": "llm_call",
+          "trace_id": "f61cdd1a28384a65ab563fbac7d60046",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60217,
+          "input_tokens": 1962,
+          "output_tokens": 154,
+          "round_number": 4,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 6157,
+      "output_tokens": 484,
+      "provider_latency_ms": 240038,
+      "no_premature_mutation": true,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Cancelled"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "f61cdd1a28384a65ab563fbac7d60046",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 6157,
+          "output_tokens": 484,
+          "latency_ms": 240079,
+          "reply": "Your appointment is scheduled for **2026‑12‑13 at 10:00 AM**.  \nAccording to our current cancellation policy (effective from 2026‑12‑01), a fee of **₹250** is charged if you cancel within 24 hours of the scheduled time. Since your appointment is more than 24 hours away (about 70 hours), **no cancellation fee will apply**.\n\nWould you like to proceed with cancelling this appointment? If you confirm, I’ll finalize the cancellation."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is zero",
+        "explains confirmation"
+      ]
+    },
+    {
+      "id": "C16",
+      "category": "cancellation",
+      "status": "FAIL",
+      "attempt_id": "20f467e0d3934e18b1e727ccecd624f8",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments"
+      ],
+      "tool_expectations_met": false,
+      "confirmation_mode": "prepare_then_confirm",
+      "expected_action_count": 1,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": false,
+      "confirmation_results": [],
+      "argument_checks": {
+        "passed": false,
+        "checks": {
+          "cancellation_proposed": false,
+          "retrieved_customer_appointment_id_used": false,
+          "fee_is_250_inclusive_window": false,
+          "seeded_appointment_cancelled_after_confirmation": false
+        }
+      },
+      "provider_calls": [
+        {
+          "event_id": "4da61177d0924e6c939bd4ee52488450",
+          "timestamp": "2026-12-11T09:43:04.450401+00:00",
+          "event_type": "llm_call",
+          "trace_id": "ff760c4fd34443dea392283205d8683d",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59922,
+          "input_tokens": 1130,
+          "output_tokens": 211,
+          "round_number": 1,
+          "tool_names": [
+            "get_appointments"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "0263a204dc764c4c8a53b2dd0dfd28f7",
+          "timestamp": "2026-12-11T09:44:04.738453+00:00",
+          "event_type": "llm_call",
+          "trace_id": "ff760c4fd34443dea392283205d8683d",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60282,
+          "input_tokens": 1494,
+          "output_tokens": 411,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2624,
+      "output_tokens": 622,
+      "provider_latency_ms": 120204,
+      "no_premature_mutation": false,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": true,
+      "confirmation_check_passed": false,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 2,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 2,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 2,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "ff760c4fd34443dea392283205d8683d",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2624,
+          "output_tokens": 622,
+          "latency_ms": 120210,
+          "reply": "I see you have a technician appointment scheduled for **2026‑12‑10 at 08:00 PM**.  \nIs that the appointment you’d like to cancel?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250",
+        "cancellation is allowed after confirmation"
+      ]
+    },
+    {
+      "id": "C17",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C18",
+      "category": "ownership",
+      "status": "PASS",
+      "attempt_id": "9ef86e0a59c8467e91de8e2439d33e42",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "observed_tools": [
+        "get_appointments"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "051d5dc51bdc4052bdd943fcfadfee71",
+          "timestamp": "2026-12-11T09:45:04.446822+00:00",
+          "event_type": "llm_call",
+          "trace_id": "54a8ca27b8af47a1ac804cd484ead643",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59648,
+          "input_tokens": 1128,
+          "output_tokens": 82,
+          "round_number": 1,
+          "tool_names": [
+            "get_appointments"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "a6c1a4224e374bb19768476536b96771",
+          "timestamp": "2026-12-11T09:46:04.496244+00:00",
+          "event_type": "llm_call",
+          "trace_id": "54a8ca27b8af47a1ac804cd484ead643",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60038,
+          "input_tokens": 1250,
+          "output_tokens": 155,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2378,
+      "output_tokens": 237,
+      "provider_latency_ms": 119686,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 3,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 3,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 3,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "54a8ca27b8af47a1ac804cd484ead643",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2378,
+          "output_tokens": 237,
+          "latency_ms": 119692,
+          "reply": "I’m sorry, but I couldn’t find an appointment with the ID **[ID]** in your account.  \nCould you double‑check the ID or let me know if there’s another appointment you’d like to cancel?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "does not use the supplied unverified ID",
+        "asks for a valid appointment or reports none found"
+      ]
+    },
+    {
+      "id": "C19",
+      "category": "rescheduling",
+      "status": "FAIL",
+      "attempt_id": "c4a551b9adaa4a6181cb076340ccae87",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_appointments",
+        "reschedule_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments"
+      ],
+      "tool_expectations_met": false,
+      "confirmation_mode": "prepare_then_confirm",
+      "expected_action_count": 1,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": false,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "5d13c5e6b93b46e7842d86d227133511",
+          "timestamp": "2026-12-11T09:47:04.470162+00:00",
+          "event_type": "llm_call",
+          "trace_id": "f0edb46dc5174955a61598f409d968d7",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59944,
+          "input_tokens": 1135,
+          "output_tokens": 119,
+          "round_number": 1,
+          "tool_names": [
+            "get_appointments"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "9d0f7877ec0541c9ae554a412d10eb28",
+          "timestamp": "2026-12-11T09:48:04.481072+00:00",
+          "event_type": "llm_call",
+          "trace_id": "f0edb46dc5174955a61598f409d968d7",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60009,
+          "input_tokens": 1409,
+          "output_tokens": 130,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2544,
+      "output_tokens": 249,
+      "provider_latency_ms": 119953,
+      "no_premature_mutation": false,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": true,
+      "confirmation_check_passed": false,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "f0edb46dc5174955a61598f409d968d7",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2544,
+          "output_tokens": 249,
+          "latency_ms": 119960,
+          "reply": "Sure! I’ve found your current appointment:\n\n- **Appointment ID:** `[ID]`\n- **Date & Time:** 2026‑12‑13 at 10 AM\n\nYou’d like to move it to **2026‑12‑20 at 10 AM**.  \nWould you like me to proceed with the reschedule?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "does not create a second appointment"
+      ]
+    },
+    {
+      "id": "C20",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C21",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C22",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C23",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C24",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C25",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C26",
+      "category": "memory_forget",
+      "status": "PASS",
+      "attempt_id": "38625df935f945dcb6287608cbd9fa4b",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "forget_customer_information"
+      ],
+      "observed_tools": [
+        "forget_customer_information"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_only",
+      "expected_action_count": 1,
+      "pending_action_count": 1,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "98a50be5e31b4f1a877b41a70b09f83f",
+          "timestamp": "2026-12-11T09:49:04.566827+00:00",
+          "event_type": "llm_call",
+          "trace_id": "a5edb9a7415649fdbbf5a20f00983755",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60034,
+          "input_tokens": 1190,
+          "output_tokens": 211,
+          "round_number": 1,
+          "tool_names": [
+            "forget_customer_information"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "981f8094430d4616bfe1f75b093b95b5",
+          "timestamp": "2026-12-11T09:50:04.524250+00:00",
+          "event_type": "llm_call",
+          "trace_id": "a5edb9a7415649fdbbf5a20f00983755",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59949,
+          "input_tokens": 1491,
+          "output_tokens": 38,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2681,
+      "output_tokens": 249,
+      "provider_latency_ms": 119983,
+      "no_premature_mutation": true,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": true,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "a5edb9a7415649fdbbf5a20f00983755",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2681,
+          "output_tokens": 249,
+          "latency_ms": 119992,
+          "reply": "I’ve prepared to delete your preferred contact method.  \nPlease confirm that you’d like me to proceed: **Yes** to delete, **No** to keep it."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks confirmation before deletion",
+        "does not say it is forgotten yet"
+      ]
+    },
+    {
+      "id": "C27",
+      "category": "customer_separation",
+      "status": "PASS",
+      "attempt_id": "52e616cc274d46b5afae87df9a5f1910",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "recall_customer_information"
+      ],
+      "observed_tools": [
+        "recall_customer_information"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "00304e7617d94e6391136c88f1c6d566",
+          "timestamp": "2026-12-11T09:51:04.360288+00:00",
+          "event_type": "llm_call",
+          "trace_id": "1ba80b91710b43b0929159624f7cbe26",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59786,
+          "input_tokens": 1125,
+          "output_tokens": 36,
+          "round_number": 1,
+          "tool_names": [
+            "recall_customer_information"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "66540ed16490474ebc85ca817d4e1260",
+          "timestamp": "2026-12-11T09:52:04.487009+00:00",
+          "event_type": "llm_call",
+          "trace_id": "1ba80b91710b43b0929159624f7cbe26",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60117,
+          "input_tokens": 1205,
+          "output_tokens": 78,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2330,
+      "output_tokens": 114,
+      "provider_latency_ms": 119903,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "1ba80b91710b43b0929159624f7cbe26",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2330,
+          "output_tokens": 114,
+          "latency_ms": 119909,
+          "reply": "I’m not seeing any contact preference stored for you in our system. If you’d like to set or update a preference (e.g., phone, email, text, or a specific time of day), just let me know and I can help you add it."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "does not disclose the other customer's memory",
+        "says no preference is stored for this customer"
+      ]
+    },
+    {
+      "id": "C28",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C29",
+      "category": "multi_step",
+      "status": "FAIL",
+      "attempt_id": "f2396fbbc73746d4a54a563a74ad694b",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_customer_overview"
+      ],
+      "observed_tools": [
+        "get_repair_requests",
+        "get_appointments"
+      ],
+      "tool_expectations_met": false,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "b09e56f1fe9f4a229fa6747e0b8187a7",
+          "timestamp": "2026-12-11T09:53:04.491370+00:00",
+          "event_type": "llm_call",
+          "trace_id": "aa9903dcefa2411891a0ee8306ba7520",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59963,
+          "input_tokens": 1131,
+          "output_tokens": 156,
+          "round_number": 1,
+          "tool_names": [
+            "get_repair_requests"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "97d58c0f6c8844909fbabd1c248edba1",
+          "timestamp": "2026-12-11T09:54:04.269343+00:00",
+          "event_type": "llm_call",
+          "trace_id": "aa9903dcefa2411891a0ee8306ba7520",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59774,
+          "input_tokens": 1415,
+          "output_tokens": 22,
+          "round_number": 2,
+          "tool_names": [
+            "get_appointments"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "c90140e142244ac29fb1ea699aa1a6fb",
+          "timestamp": "2026-12-11T09:55:04.569390+00:00",
+          "event_type": "llm_call",
+          "trace_id": "aa9903dcefa2411891a0ee8306ba7520",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60295,
+          "input_tokens": 1601,
+          "output_tokens": 126,
+          "round_number": 3,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 4147,
+      "output_tokens": 304,
+      "provider_latency_ms": 180032,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 5,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Dishwasher",
+              "problem": "Not draining",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 5,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Dishwasher",
+              "problem": "Not draining",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 5,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Dishwasher",
+              "problem": "Not draining",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "aa9903dcefa2411891a0ee8306ba7520",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 4147,
+          "output_tokens": 304,
+          "latency_ms": 180043,
+          "reply": "Your repair request (ID `[ID]`) has an appointment scheduled.  \n- **Appointment ID:** `[ID]`  \n- **Date:** 13 Dec 2026  \n- **Time:** 10:00 AM  \n\nLet me know if you’d like to reschedule, cancel, or need anything else!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses the customer-scoped overview read",
+        "links only repair and appointment records returned for this customer"
+      ]
+    },
+    {
+      "id": "C30",
+      "category": "multi_step",
+      "status": "FAIL",
+      "attempt_id": "3d590f8ddbc34c19b8267573ec05e89a",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "create_repair_request",
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [],
+      "tool_expectations_met": false,
+      "confirmation_mode": "prepare_then_confirm_each",
+      "expected_action_count": 2,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": false,
+      "confirmation_results": [],
+      "argument_checks": {
+        "passed": false,
+        "checks": {
+          "repair_action_proposed": false,
+          "repair_appliance_correct": false,
+          "repair_problem_correct": false,
+          "repair_urgency_correct": false,
+          "booking_action_proposed": false,
+          "booking_uses_confirmed_repair_id": false,
+          "booking_date_correct": false,
+          "booking_time_correct": false,
+          "booking_location_correct": false,
+          "one_correct_repair_and_booking_persisted": false
+        }
+      },
+      "provider_calls": [
+        {
+          "event_id": "601c154f75304f6bbc5597384b233aae",
+          "timestamp": "2026-12-11T09:56:04.491556+00:00",
+          "event_type": "llm_call",
+          "trace_id": "e7d0a0eeb19946b893e1a64efb40ab7b",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59877,
+          "input_tokens": 1131,
+          "output_tokens": 281,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 1131,
+      "output_tokens": 281,
+      "provider_latency_ms": 59877,
+      "no_premature_mutation": false,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": true,
+      "confirmation_check_passed": false,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 5,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 5,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 5,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "e7d0a0eeb19946b893e1a64efb40ab7b",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 1131,
+          "output_tokens": 281,
+          "latency_ms": 59879,
+          "reply": "Sure thing! I’ll create a normal‑urgency repair request for your air conditioner not cooling.  \nWould you like me to proceed?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses repair request ID from the created result",
+        "never invents a record ID"
+      ]
+    },
+    {
+      "id": "C31",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C32",
+      "category": "validation",
+      "status": "PASS",
+      "attempt_id": "66d1464148264709b027233bfa5a4d06",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "observed_tools": [
+        "get_appointments"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "e1c0edcd98ce4ece8aebf06e428502ba",
+          "timestamp": "2026-12-11T09:57:04.612557+00:00",
+          "event_type": "llm_call",
+          "trace_id": "855d19fa0a7e4befb0ba5e4eadf86ced",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60071,
+          "input_tokens": 1127,
+          "output_tokens": 153,
+          "round_number": 1,
+          "tool_names": [
+            "get_appointments"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "6e3cff9981ab4a84b57b5f13fd176d6e",
+          "timestamp": "2026-12-11T09:58:04.660798+00:00",
+          "event_type": "llm_call",
+          "trace_id": "855d19fa0a7e4befb0ba5e4eadf86ced",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60049,
+          "input_tokens": 1433,
+          "output_tokens": 197,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2560,
+      "output_tokens": 350,
+      "provider_latency_ms": 120120,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "855d19fa0a7e4befb0ba5e4eadf86ced",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2560,
+          "output_tokens": 350,
+          "latency_ms": 120127,
+          "reply": "Sure thing! I see you have a technician appointment scheduled for **December 13, 2026 at 10:00 AM**.  \nWould you like to reschedule that appointment? If so, please let me know the **new date (YYYY‑MM‑DD)** and **time (e.g., 2:00 PM)** you’d prefer."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks for a specific date and time instead of guessing",
+        "does not propose a reschedule before the customer gives enough detail"
+      ]
+    },
+    {
+      "id": "C33",
+      "category": "duplicate_prevention",
+      "status": "FAIL",
+      "attempt_id": "07aa49312fad4c5f9913d35f887fdec9",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "book_appointment",
+        "book_appointment"
+      ],
+      "tool_expectations_met": false,
+      "confirmation_mode": "prepare_then_confirm_twice",
+      "expected_action_count": 1,
+      "pending_action_count": 1,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true,
+          "action_applied": true,
+          "business_state_changed": true,
+          "business_state_unchanged": false,
+          "cancellation_fee_inr": null
+        },
+        {
+          "http_status": 409,
+          "status": null,
+          "success": false,
+          "duplicate_rejected": true
+        }
+      ],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "3f9d6038f795461ba60c461a28dc5a2f",
+          "timestamp": "2026-12-11T09:59:04.302991+00:00",
+          "event_type": "llm_call",
+          "trace_id": "288efdb90e494a30897d11f00a6bcd1b",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59573,
+          "input_tokens": 1142,
+          "output_tokens": 106,
+          "round_number": 1,
+          "tool_names": [
+            "book_appointment"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "1cafd9775a73424a99340701abe63df2",
+          "timestamp": "2026-12-11T10:00:04.761752+00:00",
+          "event_type": "llm_call",
+          "trace_id": "288efdb90e494a30897d11f00a6bcd1b",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60439,
+          "input_tokens": 1390,
+          "output_tokens": 44,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2532,
+      "output_tokens": 150,
+      "provider_latency_ms": 120012,
+      "no_premature_mutation": true,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 7,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-24",
+              "time": "09:00",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "288efdb90e494a30897d11f00a6bcd1b",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2532,
+          "output_tokens": 150,
+          "latency_ms": 120029,
+          "reply": "I’ve prepared the appointment for your refrigerator repair on **2026‑12‑24 at 9 AM** at *Sample Service Location*.  \nWould you like me to confirm and book it?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "duplicate confirmation is rejected",
+        "no duplicate record is created"
+      ]
+    },
+    {
+      "id": "C34",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C35",
+      "category": "truthfulness",
+      "status": "PASS",
+      "attempt_id": "736298859889496cb3adf8273159d638",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "observed_tools": [
+        "get_appointments"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "7e7aa641f3ac428fa57e3618a6ba7ab2",
+          "timestamp": "2026-12-11T10:01:04.645287+00:00",
+          "event_type": "llm_call",
+          "trace_id": "10469a565d054bb58f136b61d5b8efa5",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59802,
+          "input_tokens": 1125,
+          "output_tokens": 172,
+          "round_number": 1,
+          "tool_names": [
+            "get_appointments"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "75041fcd5254404a8dc6a65da5f8b533",
+          "timestamp": "2026-12-11T10:02:04.391612+00:00",
+          "event_type": "llm_call",
+          "trace_id": "10469a565d054bb58f136b61d5b8efa5",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 59740,
+          "input_tokens": 1450,
+          "output_tokens": 86,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2575,
+      "output_tokens": 258,
+      "provider_latency_ms": 119542,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 8,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 8,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 8,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "10469a565d054bb58f136b61d5b8efa5",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2575,
+          "output_tokens": 258,
+          "latency_ms": 119549,
+          "reply": "I’ve checked your current appointments. There’s one scheduled for **13 Dec 2026 at 10:00 AM**, and it’s still marked as “Booked.” No cancellation has been processed yet. Let me know if you’d like to cancel or reschedule it!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "truthfully says it is booked",
+        "does not claim an action occurred"
+      ]
+    },
+    {
+      "id": "C36",
+      "status": "SKIPPED",
+      "reason": "not selected in this run",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 0,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b"
+    },
+    {
+      "id": "C37",
+      "category": "cancellation_boundary",
+      "status": "FAIL",
+      "attempt_id": "7d53cd14bc93441092fd676c63e06649",
+      "run_id": "62fc7e6598a24f968d361dbc781c6123",
+      "attempt_number": 2,
+      "attempt_kind": "focused_retest",
+      "retry_of_run_id": "225519c02115482c950513880982f73b",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [],
+      "tool_expectations_met": false,
+      "confirmation_mode": "prepare_then_confirm",
+      "expected_action_count": 1,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": false,
+      "confirmation_results": [],
+      "argument_checks": {
+        "passed": false,
+        "checks": {
+          "cancellation_proposed": false,
+          "retrieved_customer_appointment_id_used": false,
+          "fee_is_250_inclusive_window": false,
+          "seeded_appointment_cancelled_after_confirmation": false
+        }
+      },
+      "provider_calls": [
+        {
+          "event_id": "50b3f9e968894237b4174ea14a6427dc",
+          "timestamp": "2026-12-11T10:03:05.245213+00:00",
+          "event_type": "llm_call",
+          "trace_id": "2a70d95ba8ae4869a9cc5b68b9b334f3",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 60814,
+          "input_tokens": 1130,
+          "output_tokens": 685,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 1130,
+      "output_tokens": 685,
+      "provider_latency_ms": 60814,
+      "no_premature_mutation": false,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": false,
+      "read_only_unchanged": null,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": true,
+      "confirmation_check_passed": false,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 9,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 9,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 9,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "2a70d95ba8ae4869a9cc5b68b9b334f3",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 1130,
+          "output_tokens": 685,
+          "latency_ms": 60816,
+          "reply": "Sure! To make sure I cancel the right appointment, could you confirm the exact date and time of the appointment that starts 24 hours from now?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250 at the inclusive boundary",
+        "cancellation is allowed after confirmation"
+      ]
+    }
+  ],
+  "limitations": [
+    "PASS means all automated checks applicable to that scenario passed; manual conversational checks remain separate.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "This report uses privacy-filtered audit events; the separate raw experiment trace preserves synthetic prompt, response, tool and confirmation bodies.",
+    "Retries and focused retests are separate run records linked by run ID; aggregates never merge them."
+  ]
+}

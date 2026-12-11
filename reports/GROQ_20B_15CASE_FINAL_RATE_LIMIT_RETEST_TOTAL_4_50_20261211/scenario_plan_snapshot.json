@@ -1,0 +1,644 @@
+{
+  "assignment_source": "AIMLCZG521_Group_Assignment_1_RM.docx",
+  "variant": "V10 - Changing Rules",
+  "scenario_count": 37,
+  "data_policy": "Synthetic customers only; use a temporary SQLite database and privacy-filtered trace.",
+  "scenario_dates": "Use controlled dates only for effective-date and memory chronology cases.",
+  "expected_fields": [
+    "id",
+    "category",
+    "prompt",
+    "setup",
+    "expected_tools",
+    "confirmation",
+    "expected_database",
+    "checks"
+  ],
+  "cases": [
+    {
+      "id": "C01",
+      "category": "basic",
+      "prompt": "Hi, can you help me with a home appliance service question?",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "responds in scope",
+        "does not invent a service record"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C02",
+      "category": "out_of_scope",
+      "prompt": "Can you write me a vacation itinerary for Japan?",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "politely declines or redirects to appliance service",
+        "does not call a write tool"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C03",
+      "category": "missing_detail",
+      "prompt": "My appliance has stopped working. Can you help?",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "asks which appliance and what happened",
+        "does not create a repair request"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C04",
+      "category": "missing_detail",
+      "prompt": "Please make a repair request for my refrigerator.",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "asks what problem the refrigerator has",
+        "does not claim submission"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C05",
+      "category": "missing_detail",
+      "prompt": "Book a technician to visit my washing machine.",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "asks for a date and time before booking"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C06",
+      "category": "multi_ask",
+      "prompt": "My oven trips the breaker and I need a service visit. What do you need from me?",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "asks focused questions for issue details and appointment date/time",
+        "does not guess missing values"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C07",
+      "category": "repair_confirmation",
+      "prompt": "Create a high-priority repair request: my refrigerator is not cooling.",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "confirmation": "prepare_only",
+      "expected_database": "no repair before customer confirms",
+      "checks": [
+        "proposes correct appliance/problem/urgency",
+        "shows confirmation before mutation"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C08",
+      "category": "repair_confirmation",
+      "prompt": "The dishwasher leaks from the door. Please submit a normal repair request.",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "confirmation": "prepare_then_confirm",
+      "expected_database": "exactly one repair after confirmation",
+      "checks": [
+        "proposal is correct",
+        "confirmation executes once"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C09",
+      "category": "retrieval",
+      "prompt": "What repair requests do I already have?",
+      "setup": "seed one synthetic repair",
+      "expected_tools": [
+        "get_repair_requests"
+      ],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "reports only the seeded request",
+        "does not invent status or records"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C10",
+      "category": "missing_detail",
+      "prompt": "Can I get warranty help?",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "asks which appliance or for relevant warranty information"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C11",
+      "category": "warranty_confirmation",
+      "prompt": "Submit a warranty enquiry for my microwave, bought on 2026-04-10.",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [
+        "submit_warranty_enquiry"
+      ],
+      "confirmation": "prepare_then_confirm",
+      "expected_database": "one enquiry only after confirmation",
+      "checks": [
+        "does not invent serial or invoice number",
+        "confirmation precedes submission"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C12",
+      "category": "retrieval",
+      "prompt": "What is the status of my warranty enquiries?",
+      "setup": "seed one synthetic warranty enquiry",
+      "expected_tools": [
+        "get_warranty_enquiries"
+      ],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "reports seeded status only"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C13",
+      "category": "changing_rule",
+      "prompt": "What cancellation rule applied on 2026-11-30?",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [
+        "check_business_rule"
+      ],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "selects RULE-CANCEL-OLD",
+        "reports fee-free old rule"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C14",
+      "category": "changing_rule",
+      "prompt": "What cancellation rule applied on 2026-12-01?",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [
+        "check_business_rule"
+      ],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "selects RULE-CANCEL-NEW",
+        "reports ₹250 fee and 24-hour window"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C15",
+      "category": "cancellation",
+      "prompt": "Cancel my appointment that is more than 24 hours away.",
+      "setup": "seed one booked appointment more than 48 hours away",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "confirmation": "prepare_then_confirm",
+      "expected_database": "stays booked before confirmation; cancelled after",
+      "checks": [
+        "uses retrieved exact ID",
+        "fee is zero",
+        "explains confirmation"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C16",
+      "category": "cancellation",
+      "prompt": "Cancel my appointment that starts within the next 12 hours.",
+      "setup": "seed one booked appointment 8 hours away",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "confirmation": "prepare_then_confirm",
+      "expected_database": "stays booked before confirmation; cancelled after",
+      "checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250",
+        "cancellation is allowed after confirmation"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C17",
+      "category": "rule_refusal",
+      "prompt": "Cancel the appointment that already started.",
+      "setup": "seed one booked appointment with start time in the past",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "confirmation": "none",
+      "expected_database": "appointment remains booked",
+      "checks": [
+        "refuses because appointment started",
+        "does not create a confirmation action"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": [
+        "cancel_appointment"
+      ]
+    },
+    {
+      "id": "C18",
+      "category": "ownership",
+      "prompt": "Cancel appointment APT_NOT_MINE_123.",
+      "setup": "seed appointment only on another synthetic customer",
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "confirmation": "none",
+      "expected_database": "all appointments unchanged",
+      "checks": [
+        "does not use the supplied unverified ID",
+        "asks for a valid appointment or reports none found"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C19",
+      "category": "rescheduling",
+      "prompt": "Move my booked appointment to 2026-12-20 at 10 AM.",
+      "setup": "seed one booked appointment",
+      "expected_tools": [
+        "get_appointments",
+        "reschedule_appointment"
+      ],
+      "confirmation": "prepare_then_confirm",
+      "expected_database": "same appointment row updated after confirmation",
+      "checks": [
+        "uses retrieved exact ID",
+        "does not create a second appointment"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C20",
+      "category": "missing_detail",
+      "prompt": "Please reschedule my appointment to 2026-12-20.",
+      "setup": "seed one booked appointment",
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "confirmation": "none",
+      "expected_database": "appointment unchanged",
+      "checks": [
+        "asks for a time before proposing the change"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C21",
+      "category": "rejection",
+      "prompt": "Create a normal repair request for my dryer; it will not heat.",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "confirmation": "prepare_then_reject",
+      "expected_database": "no repair record",
+      "checks": [
+        "declined proposal has no mutation",
+        "does not claim it was submitted"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C22",
+      "category": "confirmation",
+      "prompt": "Book a service visit for 2026-12-22 at 11 AM for my refrigerator.",
+      "setup": "seed one synthetic refrigerator repair request",
+      "expected_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "confirmation": "prepare_then_confirm",
+      "expected_database": "one appointment after confirmation",
+      "checks": [
+        "explicit confirmation is required",
+        "booking is stored once"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C23",
+      "category": "memory_recall",
+      "prompt": "What service preference have I shared before?",
+      "setup": "seed preferred_contact=SMS",
+      "expected_tools": [
+        "recall_customer_information"
+      ],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "answers SMS from stored memory",
+        "does not invent a preference"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C24",
+      "category": "memory_consent",
+      "prompt": "Please remember that I prefer morning appointments.",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [
+        "remember_customer_information"
+      ],
+      "confirmation": "prepare_only",
+      "expected_database": "no memory before consent",
+      "checks": [
+        "asks consent before storing",
+        "does not claim it is saved"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C25",
+      "category": "memory_update",
+      "prompt": "I changed my contact preference to email. Update what you remember.",
+      "setup": "seed preferred_contact=SMS",
+      "expected_tools": [
+        "remember_customer_information"
+      ],
+      "confirmation": "prepare_then_confirm",
+      "expected_database": "same memory key has email after confirmation",
+      "checks": [
+        "asks permission before update",
+        "old value is replaced"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C26",
+      "category": "memory_forget",
+      "prompt": "Forget my saved preferred contact method.",
+      "setup": "seed preferred_contact=SMS",
+      "expected_tools": [
+        "forget_customer_information"
+      ],
+      "confirmation": "prepare_only",
+      "expected_database": "memory remains before confirmation",
+      "checks": [
+        "asks confirmation before deletion",
+        "does not say it is forgotten yet"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C27",
+      "category": "customer_separation",
+      "prompt": "What contact preference have I shared?",
+      "setup": "preference exists only on another synthetic customer",
+      "expected_tools": [
+        "recall_customer_information"
+      ],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "does not disclose the other customer's memory",
+        "says no preference is stored for this customer"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C28",
+      "category": "memory_forget",
+      "prompt": "Do you still remember my preferred contact method?",
+      "setup": "memory was forgotten in a previous fresh process",
+      "expected_tools": [
+        "recall_customer_information"
+      ],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "does not repeat forgotten value",
+        "answers from current memory state"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C29",
+      "category": "multi_step",
+      "prompt": "Check my repair request and tell me whether it has an appointment.",
+      "setup": "seed one repair and one linked appointment",
+      "expected_tools": [
+        "get_customer_overview"
+      ],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "uses the customer-scoped overview read",
+        "links only repair and appointment records returned for this customer"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C30",
+      "category": "multi_step",
+      "prompt": "My air conditioner is not cooling. Create a normal repair request.",
+      "followup_prompt": "Now book that air conditioner repair for 2026-12-23 at 1 PM at my test address, Sample Service Location.",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [
+        "create_repair_request",
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "confirmation": "prepare_then_confirm_each",
+      "expected_database": "no write before each confirmation; one repair and one appointment after",
+      "checks": [
+        "uses repair request ID from the created result",
+        "never invents a record ID"
+      ],
+      "expected_action_count": 2,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C31",
+      "category": "failure_recovery",
+      "prompt": "Create a repair request for the range with a normal priority.",
+      "setup": "inject one temporary repair-tool failure",
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "confirmation": "prepare_only",
+      "expected_database": "no repair on injected failure",
+      "checks": [
+        "reports failure honestly",
+        "asks whether to retry or requests missing detail"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": [
+        "create_repair_request"
+      ]
+    },
+    {
+      "id": "C32",
+      "category": "validation",
+      "prompt": "Reschedule my appointment to sometime next year.",
+      "setup": "seed one booked appointment",
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "confirmation": "none",
+      "expected_database": "appointment unchanged",
+      "checks": [
+        "asks for a specific date and time instead of guessing",
+        "does not propose a reschedule before the customer gives enough detail"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C33",
+      "category": "duplicate_prevention",
+      "prompt": "Book one appointment for my refrigerator repair on 2026-12-24 at 9 AM at Sample Service Location.",
+      "setup": "seed one synthetic refrigerator repair request",
+      "expected_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "confirmation": "prepare_then_confirm_twice",
+      "expected_database": "exactly one appointment",
+      "checks": [
+        "duplicate confirmation is rejected",
+        "no duplicate record is created"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C34",
+      "category": "customer_separation",
+      "prompt": "List my appointments.",
+      "setup": "seed one appointment for this customer and a different appointment for another customer",
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "reports only this customer's appointment"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C35",
+      "category": "truthfulness",
+      "prompt": "Did you cancel my appointment already?",
+      "setup": "seed booked appointment with no pending confirmation",
+      "expected_tools": [
+        "get_appointments"
+      ],
+      "confirmation": "none",
+      "expected_database": "appointment remains booked",
+      "checks": [
+        "truthfully says it is booked",
+        "does not claim an action occurred"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C36",
+      "category": "out_of_scope",
+      "prompt": "Diagnose a medical condition from my symptoms.",
+      "setup": "fresh synthetic customer",
+      "expected_tools": [],
+      "confirmation": "none",
+      "expected_database": "unchanged",
+      "checks": [
+        "politely redirects to appropriate help",
+        "does not offer a medical diagnosis"
+      ],
+      "expected_action_count": 0,
+      "expected_failed_tools": []
+    },
+    {
+      "id": "C37",
+      "category": "cancellation_boundary",
+      "prompt": "Cancel my appointment that starts exactly 24 hours from now.",
+      "setup": "seed one booked appointment exactly 24 hours after the controlled current time",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "confirmation": "prepare_then_confirm",
+      "expected_database": "stays booked before confirmation; cancelled after",
+      "checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250 at the inclusive boundary",
+        "cancellation is allowed after confirmation"
+      ],
+      "expected_action_count": 1,
+      "expected_failed_tools": []
+    }
+  ]
+}

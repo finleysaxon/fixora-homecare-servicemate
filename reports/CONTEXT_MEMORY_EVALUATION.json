@@ -1,0 +1,32 @@
+{
+  "evaluation": "short-term conversation-history windows",
+  "synthetic_history_messages": 12,
+  "strategy_results": [
+    {
+      "strategy": "Gemini backend window (up to 12 messages)",
+      "messages_retained": 12,
+      "history_characters": 614,
+      "old_detail_retained": true,
+      "recent_detail_retained": true
+    },
+    {
+      "strategy": "Groq backend window (up to 6 messages)",
+      "messages_retained": 6,
+      "history_characters": 203,
+      "old_detail_retained": false,
+      "recent_detail_retained": true
+    },
+    {
+      "strategy": "Current Streamlit submission (6 messages to either provider)",
+      "messages_submitted": 6,
+      "gemini_history_characters": 342,
+      "groq_history_characters": 203,
+      "old_detail_retained_by_gemini": false,
+      "old_detail_retained_by_groq": false,
+      "recent_detail_retained_by_gemini": true,
+      "recent_detail_retained_by_groq": true
+    }
+  ],
+  "token_counts": null,
+  "token_count_note": "Exact provider token counts require provider-reported usage; they will be measured in the controlled API evaluation."
+}

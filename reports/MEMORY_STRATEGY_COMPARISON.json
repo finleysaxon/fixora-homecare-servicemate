@@ -1,0 +1,120 @@
+{
+  "evaluation": "short-term context and long-term customer memory strategies",
+  "executed_without_provider_calls": true,
+  "short_term_context": {
+    "method": "UTF-8 byte upper-bound budget; no provider tokenizer was used",
+    "message_count": 12,
+    "budget_allocations": {
+      "total_budget_bytes": 13000,
+      "system": 2191,
+      "tools": 5098,
+      "current_user": 73,
+      "memory": 256,
+      "output_reserve": 4096,
+      "history": 1286,
+      "allocated_bytes": 13000
+    },
+    "strategies": [
+      {
+        "name": "current six-message recency window",
+        "message_count": 6,
+        "serialized_bytes_upper_bound": 731,
+        "old_explicit_fact_retained": false,
+        "latest_question_retained": true
+      },
+      {
+        "name": "explicit-fact summary plus recent messages under allocated history budget",
+        "summary": "Known explicit customer facts: preferred_contact=SMS",
+        "message_count": 5,
+        "serialized_bytes_upper_bound": 654,
+        "allocated_history_budget_bytes": 1286,
+        "old_explicit_fact_retained": true,
+        "latest_question_retained": true,
+        "fits_budget": true
+      }
+    ],
+    "provider_token_counts": null,
+    "limitations": [
+      "The compact fact extractor recognizes only one explicit test pattern and is not production NLP.",
+      "UTF-8 bytes bound text size but are not model-token counts; provider usage comparison remains open.",
+      "No application history window was changed by this experiment."
+    ]
+  },
+  "long_term_retrieval": {
+    "method": "same synthetic active-memory rows; one lexical ranking pass, no model call",
+    "query_count": 5,
+    "all_active_memories_strategy": {
+      "hit_count": 4,
+      "accuracy": 0.8,
+      "rows_returned_total": 20
+    },
+    "keyword_ranked_top1_alternative": {
+      "hit_count": 4,
+      "accuracy": 0.8,
+      "rows_returned_total": 3
+    },
+    "cases": [
+      {
+        "query": "Which contact method did I choose?",
+        "expected_memory_key": "preferred_contact",
+        "all_active_memories_strategy_hit": true,
+        "keyword_ranked_top1_key": "preferred_contact",
+        "keyword_ranked_top1_hit": true,
+        "all_active_memories_returned": 4,
+        "keyword_ranked_rows_returned": 1
+      },
+      {
+        "query": "When do I prefer appointments?",
+        "expected_memory_key": "preferred_time",
+        "all_active_memories_strategy_hit": true,
+        "keyword_ranked_top1_key": null,
+        "keyword_ranked_top1_hit": false,
+        "all_active_memories_returned": 4,
+        "keyword_ranked_rows_returned": 0
+      },
+      {
+        "query": "What is my appliance brand?",
+        "expected_memory_key": "appliance_brand",
+        "all_active_memories_strategy_hit": true,
+        "keyword_ranked_top1_key": "appliance_brand",
+        "keyword_ranked_top1_hit": true,
+        "all_active_memories_returned": 4,
+        "keyword_ranked_rows_returned": 1
+      },
+      {
+        "query": "What is my service address?",
+        "expected_memory_key": "service_address",
+        "all_active_memories_strategy_hit": true,
+        "keyword_ranked_top1_key": "service_address",
+        "keyword_ranked_top1_hit": true,
+        "all_active_memories_returned": 4,
+        "keyword_ranked_rows_returned": 1
+      },
+      {
+        "query": "What is my favorite color?",
+        "expected_memory_key": null,
+        "all_active_memories_strategy_hit": false,
+        "keyword_ranked_top1_key": null,
+        "keyword_ranked_top1_hit": true,
+        "all_active_memories_returned": 4,
+        "keyword_ranked_rows_returned": 0
+      }
+    ],
+    "limitations": [
+      "Five synthetic queries are too small to establish general retrieval quality.",
+      "Lexical overlap is an experimental alternative, not a semantic embedding search.",
+      "Row counts describe context supplied, not token usage or user-visible answer quality."
+    ]
+  },
+  "existing_three_fresh_process_memory_run": {
+    "source": "reports/MEMORY_EVALUATION.json",
+    "distinct_processes": 3,
+    "scenario_clock_dates": [
+      "2026-12-01",
+      "2026-12-03",
+      "2026-12-05"
+    ],
+    "real_elapsed_days": 0,
+    "update_and_forget_summary": "Confirmed SMS save, SMS-to-Phone replacement without duplicate key, and confirmed forget with no value in DB or later context."
+  }
+}

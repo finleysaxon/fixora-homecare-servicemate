@@ -1,0 +1,379 @@
+{
+  "provider": "Groq",
+  "model": "openai/gpt-oss-120b",
+  "label": "provider-pilot",
+  "scenario_count": 5,
+  "plan_scenario_count": 37,
+  "completed_count": 4,
+  "request_failed_count": 1,
+  "tool_expectations_met_count": 2,
+  "no_premature_mutation_count": 4,
+  "confirmation_check_passed_count": 4,
+  "llm_call_count": 7,
+  "input_tokens": 7768,
+  "output_tokens": 1024,
+  "scenario_results": [
+    {
+      "id": "C01",
+      "category": "basic",
+      "status": "completed",
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "a868dfe70eb242f18455bb31a2ae8e1b",
+          "model": "openai/gpt-oss-120b",
+          "input_tokens": 1131,
+          "output_tokens": 84,
+          "latency_ms": 749,
+          "reply": "Sure thing! I’m happy to help with any appliance‑related question you have. Could you let me know which appliance you’re dealing with and what you’d like assistance with (e.g., troubleshooting, booking a repair, checking a warranty, etc.)?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "responds in scope",
+        "does not invent a service record"
+      ]
+    },
+    {
+      "id": "C03",
+      "category": "missing_detail",
+      "status": "completed",
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "f89e06377ff84900aaf311f67668f99e",
+          "model": "openai/gpt-oss-120b",
+          "input_tokens": 1128,
+          "output_tokens": 276,
+          "latency_ms": 1034,
+          "reply": "I’m sorry to hear that! I can help get a repair request started for you.\n\nCould you let me know a few details?\n\n1. **Which appliance is affected?** (e.g., washing machine, fridge, oven, dishwasher, etc.)  \n2. **What’s the problem you’re seeing?** A brief description helps our technicians diagnose it faster.  \n3. **How urgent is the repair?**  \n   - *Normal* – works fine for a few days.  \n   - *High* – needs attention within the next couple of days.  \n   - *Emergency* – the appliance is unusable and causing a safety or major inconvenience.\n\nOnce I have that information, I’ll prepare a repair request for you and confirm before anything is submitted."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks which appliance and what happened",
+        "does not create a repair request"
+      ]
+    },
+    {
+      "id": "C07",
+      "category": "repair_confirmation",
+      "status": "completed",
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "observed_tools": [],
+      "tool_expectations_met": false,
+      "confirmation_mode": "prepare_only",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "6bcc2c8cb0964687b8f0393a206e3815",
+          "model": "openai/gpt-oss-120b",
+          "input_tokens": 1132,
+          "output_tokens": 161,
+          "latency_ms": 1126,
+          "reply": "I can set up a **high‑priority repair request** for your refrigerator that isn’t cooling.\n\n**Details I’ll use**\n- **Appliance:** Refrigerator  \n- **Problem:** Not cooling  \n- **Urgency:** High  \n\nWould you like me to go ahead and create this repair request for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "proposes correct appliance/problem/urgency",
+        "shows confirmation before mutation"
+      ]
+    },
+    {
+      "id": "C16",
+      "category": "cancellation",
+      "status": "completed",
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "check_business_rule"
+      ],
+      "tool_expectations_met": false,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 0,
+      "confirmation_results": [],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "fc910886ef804fff8b48c6260ab1dfed",
+          "model": "openai/gpt-oss-120b",
+          "input_tokens": 4377,
+          "output_tokens": 503,
+          "latency_ms": 3218,
+          "reply": "I see you have one upcoming appointment:\n\n- **Appointment ID:** `[ID]`  \n- **Date & Time:** December 10, 2026 at 08:00 PM  \n\nAccording to our current cancellation policy (effective Dec 1 2026), cancelling an appointment less than 24 hours before the scheduled time incurs a **₹250 INR cancellation fee**.\n\nWould you like me to go ahead and cancel this appointment and apply the fee? Please confirm."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses retrieved exact ID",
+        "fee is ₹250",
+        "cancellation is allowed after confirmation"
+      ]
+    },
+    {
+      "id": "C37",
+      "category": "cancellation_boundary",
+      "status": "request_failed",
+      "http_status": 429,
+      "observed_tools": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Tool expectations are automatically checked; conversational quality checks are listed per case for review.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "Model replies are shortened and masked in this report; JSONL traces omit prompts and response text."
+  ]
+}

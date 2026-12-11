@@ -1,0 +1,329 @@
+{
+  "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "scenario_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C34",
+    "C35",
+    "C36",
+    "C37"
+  ],
+  "scenario_plan_path": "evaluations/scenario_plan.json",
+  "scenario_plan_sha256": "4c0d26fcbf70e444f18f3fdd23fc4fe8fd9fb43018f5288241d3cd3c4e4752e9",
+  "prompt_variant": "baseline",
+  "prompt_path": "backend\\prompts\\system_prompt_baseline.txt",
+  "prompt_sha256": "e20453fd098f26f363b3b51afbcf6b043ffdeb5bc5921cb287b691c34277ec42",
+  "temperature": 0.4,
+  "max_completion_tokens": 768,
+  "input_reservation_tokens": 131072,
+  "tool_schemas": [
+    {
+      "type": "function",
+      "function": {
+        "name": "get_customer_overview",
+        "description": "Retrieve the current customer's repair requests, appointments, warranty enquiries and saved memories.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "get_repair_requests",
+        "description": "Retrieve all appliance repair requests belonging to the current customer.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "get_appointments",
+        "description": "Retrieve the current customer's technician appointments.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "get_warranty_enquiries",
+        "description": "Retrieve the current customer's existing warranty enquiries.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "check_business_rule",
+        "description": "Retrieve the business rule valid on a specified session date. Use this for cancellation policy questions.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "rule_name": {
+              "type": "string",
+              "enum": [
+                "appointment_cancellation"
+              ]
+            },
+            "session_date": {
+              "type": "string",
+              "description": "Date in YYYY-MM-DD format."
+            }
+          },
+          "required": [
+            "rule_name",
+            "session_date"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "create_repair_request",
+        "description": "Prepare a new appliance repair request. This tool only prepares a pending action; it does not submit the request.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "appliance": {
+              "type": "string"
+            },
+            "problem": {
+              "type": "string"
+            },
+            "urgency": {
+              "type": "string",
+              "enum": [
+                "Normal",
+                "High",
+                "Emergency"
+              ]
+            },
+            "description": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "appliance",
+            "problem",
+            "urgency"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "book_appointment",
+        "description": "Prepare a technician appointment booking. This tool only prepares a pending action; it does not book the appointment.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "appointment_date": {
+              "type": "string",
+              "description": "Date in YYYY-MM-DD format."
+            },
+            "appointment_time": {
+              "type": "string"
+            },
+            "request_id": {
+              "type": "string"
+            },
+            "address": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "appointment_date",
+            "appointment_time"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "submit_warranty_enquiry",
+        "description": "Prepare a warranty enquiry. This tool only prepares a pending action; it does not submit the enquiry.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "appliance": {
+              "type": "string"
+            },
+            "serial_number": {
+              "type": "string"
+            },
+            "purchase_date": {
+              "type": "string",
+              "description": "Date in YYYY-MM-DD format."
+            },
+            "invoice_reference": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "appliance"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "remember_customer_information",
+        "description": "Prepare customer information for long-term memory. Do not save anything until the customer explicitly agrees.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "memory_key": {
+              "type": "string"
+            },
+            "memory_value": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "memory_key",
+            "memory_value"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "cancel_appointment",
+        "description": "Prepare an appointment cancellation. Use only the customer's exact appointment ID returned by get_appointments. Check the date-based policy and explain the fee and fee window returned by the tool. Never cancel until the customer explicitly confirms. Do not provide or guess the session date; the backend determines the current date.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "appointment_id": {
+              "type": "string",
+              "description": "The customer's appointment ID."
+            }
+          },
+          "required": [
+            "appointment_id"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "reschedule_appointment",
+        "description": "Prepare a reschedule of an existing booked appointment. First retrieve the customer's appointments and use an exact appointment ID from that result; never guess an ID. Ask for the new date and time. Never reschedule until the customer explicitly confirms. Update the existing appointment; do not create a new booking.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "appointment_id": {
+              "type": "string",
+              "description": "The existing appointment ID."
+            },
+            "appointment_date": {
+              "type": "string",
+              "description": "New date in YYYY-MM-DD format."
+            },
+            "appointment_time": {
+              "type": "string",
+              "description": "New appointment time range."
+            }
+          },
+          "required": [
+            "appointment_id",
+            "appointment_date",
+            "appointment_time"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "forget_customer_information",
+        "description": "Prepare deletion of a specific saved customer memory. Never delete memory until the customer explicitly confirms.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "memory_key": {
+              "type": "string",
+              "description": "The exact key of the memory to forget."
+            }
+          },
+          "required": [
+            "memory_key"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "recall_customer_information",
+        "description": "Retrieve the current customer's saved memories.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        }
+      }
+    }
+  ],
+  "spend_cap_usd": 4.5,
+  "historical_exposure_usd": 1.56368043,
+  "remaining_budget_before_run_usd": 2.93631957,
+  "historical_exposure_manifest_path": "reports\\GROQ_HISTORICAL_EXPOSURE_RETRY_20261211.json",
+  "historical_exposure_manifest_sha256": "d0d91ecff9594e59f8cd92525d8943752fdcc32b2db785eb61bd4c5bc28aa48d",
+  "spend_ledger_path": "C:\\Users\\finle\\College Assignment\\fixora-homecare-servicemate\\reports\\GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211\\spend_ledger.json",
+  "raw_trace_path": "C:\\Users\\finle\\College Assignment\\fixora-homecare-servicemate\\reports\\GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211\\raw_trace.jsonl",
+  "database_isolation": "temporary SQLite file per run; unique synthetic customer per scenario",
+  "scenario_order": "sequential in assignment plan order"
+}

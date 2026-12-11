@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "currency": "USD",
+  "as_of": "2026-12-11",
+  "model_for_new_run": "openai/gpt-oss-20b",
+  "policy": "Carry forward recorded Groq token charges and unknown exposure. For earlier unledgered failed requests and 429s, reserve the full 131072-token input context plus the 768-token application completion limit at that model's recorded standard rates. For the earlier Task 2/5 ledger, add the same full reservation for 429s that the old ledger recorded as zero. Historical source files are read-only and hash-verified.",
+  "total_historical_exposure_usd": "0.729007790",
+  "sources": [
+    {
+      "id": "corrected_20b_spend_ledger",
+      "description": "The corrected-rate 17-call Groq evaluation ledger; includes its two full unknown-usage reservations.",
+      "components_usd": {
+        "reported_usage_usd": "0.004530010",
+        "unknown_usage_reservations_usd": "0.045117440"
+      },
+      "exposure_usd": "0.049647450",
+      "artifacts": [
+        {
+          "path": "reports/GROQ_EVAL_SPEND_LEDGER_20261211.json",
+          "sha256": "411d9328d6bc707488169a69994e200154e50a7a19c43ac2726ed900822d803e"
+        }
+      ]
+    },
+    {
+      "id": "task2_task5_20b_spend_ledger",
+      "description": "Measured token charges from the retained Task 2/5 ledger plus full current maximum reservations for its seven HTTP 429 calls, which the historical ledger recorded at zero charge.",
+      "components_usd": {
+        "reported_usage_usd": "0.005961390",
+        "seven_429_full_reservations_usd": "0.157911040"
+      },
+      "exposure_usd": "0.163872430",
+      "artifacts": [
+        {
+          "path": "reports/GROQ_TASK2_TASK5_SPEND_LEDGER.json",
+          "sha256": "e74daf234867a2c458c37f6e53bebda2b70510c3f4551d64baecb71a774214d5"
+        }
+      ]
+    },
+    {
+      "id": "120b_initial_provider_pilot",
+      "description": "Reported GPT-OSS-120B usage plus one full reservation for its 429 request; this pilot had no spend ledger.",
+      "components_usd": {
+        "reported_usage_usd": "0.003290480",
+        "one_failed_request_reservation_usd": "0.043799040"
+      },
+      "exposure_usd": "0.047089520",
+      "artifacts": [
+        {
+          "path": "reports/SCENARIO_EVALUATION_Groq_provider-pilot_20261211T011013.json",
+          "sha256": "288e3ac68a4a26936580ec7aeb64a0457c17a9233ed2570e26baa46513e05e02"
+        },
+        {
+          "path": "evidence/scenario_trace_Groq_provider-pilot_20261211T011013.jsonl",
+          "sha256": "9a4d545559ad9acf1c3a20dc3f4069360f6a6b49b730d686c88ddbcfff91b407"
+        }
+      ]
+    },
+    {
+      "id": "120b_boundary_retest",
+      "description": "Reported GPT-OSS-120B usage from the isolated exact-boundary retest; all three requests reported usage.",
+      "components_usd": {
+        "reported_usage_usd": "0.001692670"
+      },
+      "exposure_usd": "0.001692670",
+      "artifacts": [
+        {
+          "path": "reports/SCENARIO_EVALUATION_Groq_isolated-boundary-retest_20261211T011123.json",
+          "sha256": "c57f4121bd6488ec39709a48ad20f7a6c6deaf1f24473a0c2f98979fdcacb955"
+        },
+        {
+          "path": "evidence/scenario_trace_Groq_isolated-boundary-retest_20261211T011123.jsonl",
+          "sha256": "b036790860c287b3f8a2a2c6c2df2c6ffeaacc2ff6d1d237461c0b84274eb476"
+        }
+      ]
+    },
+    {
+      "id": "120b_matched_phase3_pilot",
+      "description": "Reported GPT-OSS-120B usage plus full reservations for its two HTTP 429 requests; this pilot had no spend ledger.",
+      "components_usd": {
+        "reported_usage_usd": "0.003090740",
+        "two_failed_request_reservations_usd": "0.087598080"
+      },
+      "exposure_usd": "0.090688820",
+      "artifacts": [
+        {
+          "path": "reports/SCENARIO_EVALUATION_Groq_phase3_groq_gpt_oss_120b_20261211T042141.json",
+          "sha256": "4d891be3a53186b655696672c92ae8194ead1630e8dcb1a69e75fb5be225c77b"
+        },
+        {
+          "path": "evidence/scenario_trace_Groq_phase3_groq_gpt_oss_120b_20261211T042141.jsonl",
+          "sha256": "1dec31ba1265bc8edc3e48c7b24a30f02e2c75a4583be287021b9585bef3edb8"
+        }
+      ]
+    },
+    {
+      "id": "20b_matched_phase3_pilot",
+      "description": "Reported GPT-OSS-20B usage plus full reservations for its two HTTP 429 requests; this pilot had no spend ledger.",
+      "components_usd": {
+        "reported_usage_usd": "0.001645060",
+        "two_failed_request_reservations_usd": "0.045117440"
+      },
+      "exposure_usd": "0.046762500",
+      "artifacts": [
+        {
+          "path": "reports/SCENARIO_EVALUATION_Groq_phase3_groq_gpt_oss_20b_20261211T042225.json",
+          "sha256": "291562505b102fe493159ca395c90ff421385a42cc429e636a99dc289122913c"
+        },
+        {
+          "path": "evidence/scenario_trace_Groq_phase3_groq_gpt_oss_20b_20261211T042225.jsonl",
+          "sha256": "929c447bddfe5c1ee26293aeb32ba1d48daf083dba76043ec91dd21143dac1fc"
+        }
+      ]
+    },
+    {
+      "id": "qwen_matched_phase3_pilot",
+      "description": "Reported Qwen 3.8 27B usage plus full reservations for its three HTTP 429 requests; this pilot had no spend ledger.",
+      "components_usd": {
+        "reported_usage_usd": "0.005465600",
+        "three_failed_request_reservations_usd": "0.323788800"
+      },
+      "exposure_usd": "0.329254400",
+      "artifacts": [
+        {
+          "path": "reports/SCENARIO_EVALUATION_Groq_phase3_groq_qwen_3_8_27b_20261211T042247.json",
+          "sha256": "c5578b6391e563dea51af59b5cd154cdd1db725619d0b83c3b9ec95d95815c66"
+        },
+        {
+          "path": "evidence/scenario_trace_Groq_phase3_groq_qwen_3_8_27b_20261211T042247.jsonl",
+          "sha256": "c3116cd843a879dd91fbbe2f39faf8aeef9aa15a11f04e659df1dd92dff7aee1"
+        }
+      ]
+    }
+  ],
+  "excluded_duplicate_sources": [
+    {
+      "reason": "This 13-call initial-rate file shares its start time and call timestamps with the first 13 entries in the corrected 17-call ledger above. The corrected-rate ledger supersedes it; adding both would double-count the same requests. The original file remains unchanged.",
+      "artifacts": [
+        {
+          "path": "reports/GROQ_EVAL_SPEND_LEDGER_20261211_initial_rate_assumption.json",
+          "sha256": "222c8e55d80cf4ea7d02f5fcf52fae8ddbf5c921e4e3871c9665979b2ad3382d"
+        }
+      ]
+    }
+  ]
+}

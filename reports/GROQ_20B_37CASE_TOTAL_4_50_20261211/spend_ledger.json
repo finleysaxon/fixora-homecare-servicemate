@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "model": "openai/gpt-oss-20b",
+  "cap_usd": 4.5,
+  "rates_usd_per_million": {
+    "input": 0.17,
+    "output": 0.36
+  },
+  "context_window_tokens": 131072,
+  "maximum_completion_tokens": 65536,
+  "input_reservation_strategy": "full_context_window",
+  "pricing_basis": "standard rates on direct model card checked 2026-12-11",
+  "pricing_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+  "started_at": "2026-12-11T09:07:21.981022+00:00",
+  "reported_spend_usd": 0.0,
+  "unknown_exposure_usd": 0.83467264,
+  "historical_exposure_usd": 0.72900779,
+  "historical_manifest_sha256": "de01d18b83c88753fcceef2c9af225ad9d9b8001eec19aeb14f519d1afaa9285",
+  "calls": [
+    {
+      "timestamp": "2026-12-11T09:07:22.060959+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.105282+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.147034+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.187140+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.229235+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.270077+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.311124+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.351173+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.396168+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.435128+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.473880+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.519919+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.557909+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.597130+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.642600+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.686441+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.729775+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.796489+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.845038+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.893631+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.931812+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:22.976261+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.022709+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.061130+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.107079+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.151145+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.201701+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.253823+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.302651+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.341051+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.375289+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.418804+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.463339+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.519501+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.565178+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.604517+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    },
+    {
+      "timestamp": "2026-12-11T09:07:23.650014+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768
+    }
+  ],
+  "in_flight": null,
+  "updated_at": "2026-12-11T09:07:23.650014+00:00"
+}

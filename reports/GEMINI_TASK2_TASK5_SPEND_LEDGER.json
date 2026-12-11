@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "model": "gemini-3.5-flash-lite",
+  "cap_usd": 0.05,
+  "rates_usd_per_million": {
+    "input": 0.3,
+    "output": 2.5
+  },
+  "context_window_tokens": 1048576,
+  "pricing_basis": "standard rates on direct model card checked 2026-12-11",
+  "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing",
+  "started_at": "2026-12-11T07:28:46.062050+00:00",
+  "reported_spend_usd": 0.0098258,
+  "unknown_exposure_usd": 0.0244693,
+  "calls": [
+    {
+      "timestamp": "2026-12-11T07:28:48.083017+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0058762,
+      "charged_or_reserved_usd": 0.0005154,
+      "input_tokens": 1493,
+      "output_tokens": 27
+    },
+    {
+      "timestamp": "2026-12-11T07:28:48.883969+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0058795,
+      "charged_or_reserved_usd": 0.0005582,
+      "input_tokens": 1494,
+      "output_tokens": 44
+    },
+    {
+      "timestamp": "2026-12-11T07:28:49.564682+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0063484,
+      "charged_or_reserved_usd": 0.0005954,
+      "input_tokens": 1693,
+      "output_tokens": 35
+    },
+    {
+      "timestamp": "2026-12-11T07:28:50.738313+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0058762,
+      "charged_or_reserved_usd": 0.0004729,
+      "input_tokens": 1493,
+      "output_tokens": 10
+    },
+    {
+      "timestamp": "2026-12-11T07:28:51.551444+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0062533,
+      "charged_or_reserved_usd": 0.000583,
+      "input_tokens": 1685,
+      "output_tokens": 31
+    },
+    {
+      "timestamp": "2026-12-11T07:28:52.356591+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0067408,
+      "charged_or_reserved_usd": 0.0006829,
+      "input_tokens": 1943,
+      "output_tokens": 40
+    },
+    {
+      "timestamp": "2026-12-11T07:28:53.030568+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0071536,
+      "charged_or_reserved_usd": 0.000902,
+      "input_tokens": 2140,
+      "output_tokens": 104
+    },
+    {
+      "timestamp": "2026-12-11T07:28:54.046582+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0058783,
+      "charged_or_reserved_usd": 0.0005604,
+      "input_tokens": 1493,
+      "output_tokens": 45
+    },
+    {
+      "timestamp": "2026-12-11T07:28:54.849799+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0063574,
+      "charged_or_reserved_usd": 0.0005935,
+      "input_tokens": 1695,
+      "output_tokens": 34
+    },
+    {
+      "timestamp": "2026-12-11T07:28:55.585802+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0059668,
+      "charged_or_reserved_usd": 0.0004995,
+      "input_tokens": 1565,
+      "output_tokens": 12
+    },
+    {
+      "timestamp": "2026-12-11T07:28:56.193689+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0063478,
+      "charged_or_reserved_usd": 0.0006818,
+      "input_tokens": 1731,
+      "output_tokens": 65
+    },
+    {
+      "timestamp": "2026-12-11T07:28:56.951268+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0068158,
+      "charged_or_reserved_usd": 0.000717,
+      "input_tokens": 1965,
+      "output_tokens": 51
+    },
+    {
+      "timestamp": "2026-12-11T07:28:57.632184+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0058765,
+      "charged_or_reserved_usd": 0.0004729,
+      "input_tokens": 1493,
+      "output_tokens": 10
+    },
+    {
+      "timestamp": "2026-12-11T07:28:58.356512+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0062629,
+      "charged_or_reserved_usd": 0.0005833,
+      "input_tokens": 1686,
+      "output_tokens": 31
+    },
+    {
+      "timestamp": "2026-12-11T07:28:59.369718+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.006748,
+      "charged_or_reserved_usd": 0.000851,
+      "input_tokens": 1945,
+      "output_tokens": 107
+    },
+    {
+      "timestamp": "2026-12-11T07:29:17.290879+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.0061159,
+      "charged_or_reserved_usd": 0.0005566,
+      "input_tokens": 1647,
+      "output_tokens": 25
+    },
+    {
+      "timestamp": "2026-12-11T07:29:17.706521+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.0061192,
+      "charged_or_reserved_usd": 0.0061192
+    },
+    {
+      "timestamp": "2026-12-11T07:29:18.309421+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.0061159,
+      "charged_or_reserved_usd": 0.0061159
+    },
+    {
+      "timestamp": "2026-12-11T07:29:18.701842+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.006118,
+      "charged_or_reserved_usd": 0.006118
+    },
+    {
+      "timestamp": "2026-12-11T07:29:19.137119+00:00",
+      "status": "settled",
+      "status_code": null,
+      "usage_source": "unknown_usage_max_reservation",
+      "reserved_usd": 0.0061162,
+      "charged_or_reserved_usd": 0.0061162
+    }
+  ],
+  "in_flight": null,
+  "updated_at": "2026-12-11T07:29:19.137119+00:00"
+}

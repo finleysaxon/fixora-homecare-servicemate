@@ -1,0 +1,435 @@
+{
+  "provider": "Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "label": "corrected-mutation-retest",
+  "scenario_count": 4,
+  "plan_scenario_count": 37,
+  "completed_count": 4,
+  "request_failed_count": 0,
+  "tool_expectations_met_count": 4,
+  "no_premature_mutation_count": 4,
+  "confirmation_check_passed_count": 4,
+  "llm_call_count": 13,
+  "input_tokens": 21738,
+  "output_tokens": 569,
+  "scenario_results": [
+    {
+      "id": "C21",
+      "category": "rejection",
+      "status": "completed",
+      "expected_tools": [
+        "create_repair_request"
+      ],
+      "observed_tools": [
+        "create_repair_request"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_reject",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "cancelled",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "326ea783a42246d1b52cf2eac7aa3770",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3189,
+          "output_tokens": 77,
+          "latency_ms": 3104,
+          "reply": "I have prepared a normal repair request for your dryer regarding the heating issue (\"It will not heat\"). \n\nWould you like me to submit this repair request?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "declined proposal has no mutation",
+        "does not claim it was submitted"
+      ]
+    },
+    {
+      "id": "C22",
+      "category": "confirmation",
+      "status": "completed",
+      "expected_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-22",
+              "time": "11:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "5241787854ab40f8943840606d723eb7",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5059,
+          "output_tokens": 134,
+          "latency_ms": 11282,
+          "reply": "I have prepared an appointment for your refrigerator repair request on **[PHONE] at 11:00 AM** at **123 Main Street**. \n\nWould you like me to confirm and book this appointment for you?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "explicit confirmation is required",
+        "booking is stored once"
+      ]
+    },
+    {
+      "id": "C30",
+      "category": "multi_step",
+      "status": "completed",
+      "expected_tools": [
+        "create_repair_request",
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "create_repair_request",
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm_each",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        },
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Air Conditioner",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-23",
+              "time": "1:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "13a14c053c4a49c5902c0045e1eb9c53",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 3178,
+          "output_tokens": 70,
+          "latency_ms": 9739,
+          "reply": "I have prepared a normal repair request for your air conditioner (issue: not cooling). \n\nWould you like me to submit this repair request?"
+        },
+        {
+          "trace_id": "3ac8d103de7147b08d320b4c62743761",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5247,
+          "output_tokens": 146,
+          "latency_ms": 2682,
+          "reply": "I have prepared an appointment for your air conditioner repair request (ID: [ID]) on **[PHONE] at 1:00 PM** at **Sample Service Location**.\n\nWould you like me to go ahead and book this appointment?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses repair request ID from the created result",
+        "never invents a record ID"
+      ]
+    },
+    {
+      "id": "C33",
+      "category": "duplicate_prevention",
+      "status": "completed",
+      "expected_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm_twice",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        },
+        {
+          "http_status": 409,
+          "status": null,
+          "success": false
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 3,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-24",
+              "time": "09:00",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "83623cde7e354b6bb6286dedb394c99c",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5065,
+          "output_tokens": 142,
+          "latency_ms": 2539,
+          "reply": "I have prepared an appointment for your refrigerator repair (Request ID: `[ID]`) on **[PHONE] at 09:00** at **Sample Service Location**.\n\nWould you like me to go ahead and confirm this booking?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "duplicate confirmation is rejected",
+        "no duplicate record is created"
+      ]
+    }
+  ],
+  "limitations": [
+    "Tool expectations are automatically checked; conversational quality checks are listed per case for review.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "Model replies are shortened and masked in this report; JSONL traces omit prompts and response text."
+  ]
+}

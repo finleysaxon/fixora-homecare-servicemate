@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "model": "openai/gpt-oss-20b",
+  "cap_usd": 4.5,
+  "rates_usd_per_million": {
+    "input": 0.17,
+    "output": 0.36
+  },
+  "context_window_tokens": 131072,
+  "maximum_completion_tokens": 65536,
+  "input_reservation_strategy": "full_context_window",
+  "pricing_basis": "standard rates on direct model card checked 2026-12-11",
+  "pricing_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+  "started_at": "2026-12-11T09:12:35.788195+00:00",
+  "reported_spend_usd": 0.00199366,
+  "unknown_exposure_usd": 0.69932032,
+  "historical_exposure_usd": 1.56368043,
+  "historical_manifest_sha256": "d0d91ecff9594e59f8cd92525d8943752fdcc32b2db785eb61bd4c5bc28aa48d",
+  "calls": [
+    {
+      "timestamp": "2026-12-11T09:12:36.609160+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00022827,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "input_tokens": 1131,
+      "output_tokens": 100
+    },
+    {
+      "timestamp": "2026-12-11T09:12:37.535865+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00025224,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "input_tokens": 1128,
+      "output_tokens": 168
+    },
+    {
+      "timestamp": "2026-12-11T09:12:38.488078+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00027168,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "input_tokens": 1128,
+      "output_tokens": 222
+    },
+    {
+      "timestamp": "2026-12-11T09:12:39.414583+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00026863,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "input_tokens": 1127,
+      "output_tokens": 214
+    },
+    {
+      "timestamp": "2026-12-11T09:12:40.234920+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00024091,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "input_tokens": 1127,
+      "output_tokens": 137
+    },
+    {
+      "timestamp": "2026-12-11T09:12:41.091591+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00024333,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "input_tokens": 1137,
+      "output_tokens": 139
+    },
+    {
+      "timestamp": "2026-12-11T09:12:41.668906+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00028475,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "input_tokens": 1423,
+      "output_tokens": 119
+    },
+    {
+      "timestamp": "2026-12-11T09:12:42.035437+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7497, Requested 1303. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:42.375622+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7452, Requested 1266. Please try again in 5.385s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:42.736108+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7404, Requested 1260. Please try again in 4.98s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:43.067272+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7359, Requested 1261. Please try again in 4.65s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:43.427496+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7312, Requested 1307. Please try again in 4.6425s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:43.744542+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7270, Requested 1264. Please try again in 4.005s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:44.077714+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7223, Requested 1302. Please try again in 3.9375s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:44.427626+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7177, Requested 1268. Please try again in 3.3375s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:44.795080+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7129, Requested 1267. Please try again in 2.97s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:45.127978+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7084, Requested 1348. Please try again in 3.24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:45.476593+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7038, Requested 1296. Please try again in 2.505s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:45.808744+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6993, Requested 1299. Please try again in 2.19s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:46.156108+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6947, Requested 1272. Please try again in 1.6425s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:46.491892+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6903, Requested 1350. Please try again in 1.8975s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:46.810903+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6860, Requested 1303. Please try again in 1.2225s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:47.159101+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6814, Requested 1309. Please try again in 922.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:47.521714+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6766, Requested 1409. Please try again in 1.3125s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:47.866977+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6720, Requested 1297. Please try again in 127.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:48.220377+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6673, Requested 1333. Please try again in 45ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:48.553452+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6628, Requested 1408. Please try again in 269.999999ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:49.174046+00:00",
+      "status": "settled",
+      "status_code": 200,
+      "usage_source": "provider_usage",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.00020385,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "input_tokens": 1125,
+      "output_tokens": 35
+    },
+    {
+      "timestamp": "2026-12-11T09:12:49.475481+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7666, Requested 1341. Please try again in 7.552499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:49.823207+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7617, Requested 1298. Please try again in 6.8625s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:50.174267+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7572, Requested 1268. Please try again in 6.3s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:50.490020+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7529, Requested 1166. Please try again in 5.212499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:50.827844+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7485, Requested 1267. Please try again in 5.64s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:51.144748+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7443, Requested 1264. Please try again in 5.302499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:51.482540+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7398, Requested 1279. Please try again in 5.0775s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:51.847315+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7350, Requested 1157. Please try again in 3.8025s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:52.192424+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7302, Requested 1343. Please try again in 4.8375s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:52.545476+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7256, Requested 1162. Please try again in 3.135s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:12:52.890968+00:00",
+      "status": "settled",
+      "status_code": 429,
+      "usage_source": "rate_limited_full_reservation",
+      "reserved_usd": 0.02255872,
+      "charged_or_reserved_usd": 0.02255872,
+      "max_input_tokens": 131072,
+      "max_completion_tokens": 768,
+      "provider_error": {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7209, Requested 1348. Please try again in 4.1775s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    }
+  ],
+  "in_flight": null,
+  "updated_at": "2026-12-11T09:12:52.890968+00:00"
+}

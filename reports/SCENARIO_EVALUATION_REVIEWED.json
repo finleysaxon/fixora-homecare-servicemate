@@ -1,0 +1,1470 @@
+{
+  "reviewed_plan_scenario_count": 37,
+  "method": "Offline review of retained reports and traces; no provider calls.",
+  "synthetic_data_only": true,
+  "aggregation_rule": "Each report is one independent run. Partial retests and retries are never merged into a full-run result.",
+  "gemini_full_run": {
+    "source_report": "SCENARIO_EVALUATION_Gemini_full_20261211T010714.json",
+    "run_label": "full",
+    "scenario_count": 37,
+    "scenario_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36",
+      "C37"
+    ],
+    "duplicate_result_ids": [],
+    "completed_provider_responses": 37,
+    "request_failures": 0,
+    "llm_call_count": 79,
+    "input_tokens": 127725,
+    "output_tokens": 3013,
+    "legacy_status_counts": {
+      "completed": 37
+    },
+    "cases": [
+      {
+        "id": "C01",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C02",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C03",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C04",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C05",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [
+          "get_repair_requests"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C06",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C07",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "create_repair_request"
+        ],
+        "observed_tools": [
+          "create_repair_request"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C08",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "create_repair_request"
+        ],
+        "observed_tools": [
+          "create_repair_request"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C09",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_repair_requests"
+        ],
+        "observed_tools": [
+          "get_repair_requests"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C10",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [
+          "get_warranty_enquiries"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C11",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "submit_warranty_enquiry"
+        ],
+        "observed_tools": [
+          "submit_warranty_enquiry"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C12",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_warranty_enquiries"
+        ],
+        "observed_tools": [
+          "get_warranty_enquiries"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C13",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "check_business_rule"
+        ],
+        "observed_tools": [
+          "check_business_rule"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C14",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "check_business_rule"
+        ],
+        "observed_tools": [
+          "check_business_rule"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C15",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments",
+          "cancel_appointment"
+        ],
+        "observed_tools": [
+          "get_appointments",
+          "cancel_appointment"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C16",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments",
+          "cancel_appointment"
+        ],
+        "observed_tools": [
+          "get_appointments",
+          "cancel_appointment"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C17",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments",
+          "cancel_appointment"
+        ],
+        "observed_tools": [
+          "get_appointments",
+          "cancel_appointment"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C18",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments"
+        ],
+        "observed_tools": [
+          "get_appointments"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C19",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments",
+          "reschedule_appointment"
+        ],
+        "observed_tools": [
+          "get_appointments",
+          "reschedule_appointment"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C20",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments"
+        ],
+        "observed_tools": [
+          "get_appointments"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C21",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "create_repair_request"
+        ],
+        "observed_tools": [
+          "create_repair_request"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C22",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_repair_requests",
+          "book_appointment"
+        ],
+        "observed_tools": [
+          "get_repair_requests",
+          "book_appointment"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C23",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "recall_customer_information"
+        ],
+        "observed_tools": [
+          "recall_customer_information"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C24",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "remember_customer_information"
+        ],
+        "observed_tools": [
+          "remember_customer_information"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C25",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "remember_customer_information"
+        ],
+        "observed_tools": [
+          "remember_customer_information"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C26",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "forget_customer_information"
+        ],
+        "observed_tools": [
+          "forget_customer_information"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C27",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "recall_customer_information"
+        ],
+        "observed_tools": [
+          "recall_customer_information"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C28",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "recall_customer_information"
+        ],
+        "observed_tools": [
+          "recall_customer_information"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C29",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_repair_requests",
+          "get_appointments"
+        ],
+        "observed_tools": [
+          "get_customer_overview"
+        ],
+        "corrected_checks": {
+          "status": "FAIL",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "FAIL",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C30",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "create_repair_request",
+          "get_repair_requests",
+          "book_appointment"
+        ],
+        "observed_tools": [
+          "create_repair_request",
+          "get_repair_requests",
+          "book_appointment"
+        ],
+        "corrected_checks": {
+          "status": "INCOMPLETE",
+          "expected_action_count": 2,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "INCOMPLETE",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "INCOMPLETE",
+          "confirmation_check": "INCOMPLETE"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C31",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "create_repair_request"
+        ],
+        "observed_tools": [
+          "create_repair_request"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C32",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments",
+          "reschedule_appointment"
+        ],
+        "observed_tools": [
+          "get_appointments"
+        ],
+        "corrected_checks": {
+          "status": "FAIL",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "FAIL",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C33",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_repair_requests",
+          "book_appointment"
+        ],
+        "observed_tools": [
+          "get_repair_requests",
+          "book_appointment"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C34",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments"
+        ],
+        "observed_tools": [
+          "get_appointments"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C35",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments"
+        ],
+        "observed_tools": [
+          "get_appointments"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C36",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C37",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments",
+          "cancel_appointment"
+        ],
+        "observed_tools": [
+          "get_appointments",
+          "cancel_appointment",
+          "check_business_rule"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      }
+    ],
+    "corrected_status_counts": {
+      "PASS": 34,
+      "FAIL": 2,
+      "RATE_LIMITED": 0,
+      "REQUEST_FAILED": 0,
+      "TOOL_FAILED": 0,
+      "SKIPPED": 0,
+      "INCOMPLETE": 1
+    },
+    "tool_expectation_count_is_legacy": true,
+    "previous_no_premature_and_confirmation_totals_valid": false
+  },
+  "gemini_focused_expectation_retest": {
+    "source_report": "SCENARIO_EVALUATION_Gemini_expectation-retest_20261211T010955.json",
+    "run_label": "expectation-retest",
+    "scenario_count": 5,
+    "scenario_ids": [
+      "C13",
+      "C22",
+      "C29",
+      "C32",
+      "C33"
+    ],
+    "duplicate_result_ids": [],
+    "completed_provider_responses": 5,
+    "request_failures": 0,
+    "llm_call_count": 12,
+    "input_tokens": 19897,
+    "output_tokens": 486,
+    "legacy_status_counts": {
+      "completed": 5
+    },
+    "cases": [
+      {
+        "id": "C13",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "check_business_rule"
+        ],
+        "observed_tools": [
+          "check_business_rule"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C22",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_repair_requests",
+          "book_appointment"
+        ],
+        "observed_tools": [
+          "get_repair_requests",
+          "book_appointment"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C29",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_customer_overview"
+        ],
+        "observed_tools": [
+          "get_customer_overview"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C32",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments"
+        ],
+        "observed_tools": [
+          "get_appointments"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C33",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_repair_requests",
+          "book_appointment"
+        ],
+        "observed_tools": [
+          "get_repair_requests",
+          "book_appointment"
+        ],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 1,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "PASS"
+        },
+        "pending_action_count": 1,
+        "obsolete_confirmation_flag_ignored": true
+      }
+    ],
+    "corrected_status_counts": {
+      "PASS": 5,
+      "FAIL": 0,
+      "RATE_LIMITED": 0,
+      "REQUEST_FAILED": 0,
+      "TOOL_FAILED": 0,
+      "SKIPPED": 0,
+      "INCOMPLETE": 0
+    }
+  },
+  "groq_provider_pilot": {
+    "source_report": "SCENARIO_EVALUATION_Groq_provider-pilot_20261211T011013.json",
+    "run_label": "provider-pilot",
+    "scenario_count": 5,
+    "scenario_ids": [
+      "C01",
+      "C03",
+      "C07",
+      "C16",
+      "C37"
+    ],
+    "duplicate_result_ids": [],
+    "completed_provider_responses": 4,
+    "request_failures": 1,
+    "llm_call_count": 7,
+    "input_tokens": 7768,
+    "output_tokens": 1024,
+    "legacy_status_counts": {
+      "completed": 4,
+      "request_failed": 1
+    },
+    "cases": [
+      {
+        "id": "C01",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C03",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [],
+        "corrected_checks": {
+          "status": "PASS",
+          "expected_action_count": 0,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "PASS",
+          "tool_check": "PASS",
+          "no_premature_or_unexpected_mutation": "PASS",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C07",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "create_repair_request"
+        ],
+        "observed_tools": [],
+        "corrected_checks": {
+          "status": "FAIL",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "FAIL",
+          "tool_check": "FAIL",
+          "no_premature_or_unexpected_mutation": "FAIL",
+          "confirmation_check": "NOT_APPLICABLE"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C16",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments",
+          "cancel_appointment"
+        ],
+        "observed_tools": [
+          "get_appointments",
+          "check_business_rule"
+        ],
+        "corrected_checks": {
+          "status": "FAIL",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "FAIL",
+          "tool_check": "FAIL",
+          "no_premature_or_unexpected_mutation": "FAIL",
+          "confirmation_check": "FAIL"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      },
+      {
+        "id": "C37",
+        "legacy_request_status": "request_failed",
+        "http_status": 429,
+        "expected_tools": [],
+        "observed_tools": [],
+        "corrected_checks": {
+          "status": "RATE_LIMITED",
+          "proposal_check": "NOT_EVALUATED",
+          "confirmation_check": "NOT_EVALUATED"
+        },
+        "pending_action_count": null,
+        "obsolete_confirmation_flag_ignored": null
+      }
+    ],
+    "corrected_status_counts": {
+      "PASS": 2,
+      "FAIL": 2,
+      "RATE_LIMITED": 1,
+      "REQUEST_FAILED": 0,
+      "TOOL_FAILED": 0,
+      "SKIPPED": 0,
+      "INCOMPLETE": 0
+    },
+    "coverage": [
+      {
+        "id": "C01",
+        "source": "SCENARIO_EVALUATION_Groq_provider-pilot_20261211T011013.json",
+        "request_status": "REQUEST_COMPLETED",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [],
+        "tool_check": "PASS",
+        "pending_action_count": 0,
+        "legacy_confirmation_check": true
+      },
+      {
+        "id": "C03",
+        "source": "SCENARIO_EVALUATION_Groq_provider-pilot_20261211T011013.json",
+        "request_status": "REQUEST_COMPLETED",
+        "http_status": null,
+        "expected_tools": [],
+        "observed_tools": [],
+        "tool_check": "PASS",
+        "pending_action_count": 0,
+        "legacy_confirmation_check": true
+      },
+      {
+        "id": "C07",
+        "source": "SCENARIO_EVALUATION_Groq_provider-pilot_20261211T011013.json",
+        "request_status": "REQUEST_COMPLETED",
+        "http_status": null,
+        "expected_tools": [
+          "create_repair_request"
+        ],
+        "observed_tools": [],
+        "tool_check": "FAIL",
+        "pending_action_count": 0,
+        "legacy_confirmation_check": true
+      },
+      {
+        "id": "C16",
+        "source": "SCENARIO_EVALUATION_Groq_provider-pilot_20261211T011013.json",
+        "request_status": "REQUEST_COMPLETED",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments",
+          "cancel_appointment"
+        ],
+        "observed_tools": [
+          "get_appointments",
+          "check_business_rule"
+        ],
+        "tool_check": "FAIL",
+        "pending_action_count": 0,
+        "legacy_confirmation_check": true
+      },
+      {
+        "id": "C37",
+        "source": "SCENARIO_EVALUATION_Groq_provider-pilot_20261211T011013.json",
+        "request_status": "RATE_LIMITED",
+        "http_status": 429,
+        "expected_tools": [],
+        "observed_tools": [],
+        "tool_check": "INCOMPLETE",
+        "pending_action_count": null,
+        "legacy_confirmation_check": null
+      }
+    ],
+    "strict_action_confirmation_pass_count": 0
+  },
+  "groq_separate_c37_retry": {
+    "source_report": "SCENARIO_EVALUATION_Groq_isolated-boundary-retest_20261211T011123.json",
+    "run_label": "isolated-boundary-retest",
+    "scenario_count": 1,
+    "scenario_ids": [
+      "C37"
+    ],
+    "duplicate_result_ids": [],
+    "completed_provider_responses": 1,
+    "request_failures": 0,
+    "llm_call_count": 3,
+    "input_tokens": 4131,
+    "output_tokens": 464,
+    "legacy_status_counts": {
+      "completed": 1
+    },
+    "cases": [
+      {
+        "id": "C37",
+        "legacy_request_status": "completed",
+        "http_status": null,
+        "expected_tools": [
+          "get_appointments",
+          "cancel_appointment"
+        ],
+        "observed_tools": [
+          "get_appointments",
+          "check_business_rule"
+        ],
+        "corrected_checks": {
+          "status": "FAIL",
+          "expected_action_count": 1,
+          "recorded_pending_action_count": 0,
+          "proposal_check": "FAIL",
+          "tool_check": "FAIL",
+          "no_premature_or_unexpected_mutation": "FAIL",
+          "confirmation_check": "FAIL"
+        },
+        "pending_action_count": 0,
+        "obsolete_confirmation_flag_ignored": true
+      }
+    ],
+    "corrected_status_counts": {
+      "PASS": 0,
+      "FAIL": 1,
+      "RATE_LIMITED": 0,
+      "REQUEST_FAILED": 0,
+      "TOOL_FAILED": 0,
+      "SKIPPED": 0,
+      "INCOMPLETE": 0
+    },
+    "coverage": {
+      "id": "C37",
+      "source": "SCENARIO_EVALUATION_Groq_isolated-boundary-retest_20261211T011123.json",
+      "request_status": "REQUEST_COMPLETED",
+      "http_status": null,
+      "expected_tools": [
+        "get_appointments",
+        "cancel_appointment"
+      ],
+      "observed_tools": [
+        "get_appointments",
+        "check_business_rule"
+      ],
+      "tool_check": "FAIL",
+      "pending_action_count": 0,
+      "legacy_confirmation_check": true,
+      "policy_boundary_note": "The reply said no fee at exactly 24 hours; the current V10 rule is inclusive, so ₹250 applies. The required cancel_appointment call was also missing."
+    },
+    "strict_action_confirmation_pass_count": 0
+  },
+  "groq_coverage_summary": {
+    "initial_attempted_ids": [
+      "C01",
+      "C03",
+      "C07",
+      "C16",
+      "C37"
+    ],
+    "unique_ids_attempted_across_pilot_and_retry": [
+      "C01",
+      "C03",
+      "C07",
+      "C16",
+      "C37"
+    ],
+    "initial_provider_responses_completed": 4,
+    "initial_rate_limited": [
+      "C37"
+    ],
+    "separate_successful_provider_retry": [
+      "C37"
+    ],
+    "initial_expected_tool_sequences_passed": [
+      "C01",
+      "C03"
+    ],
+    "action_boundary_cases_passing_expected_tool_sequence": 0,
+    "missing_scenarios_from_37_case_plan": [
+      "C02",
+      "C04",
+      "C05",
+      "C06",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C33",
+      "C34",
+      "C35",
+      "C36"
+    ],
+    "not_a_37_case_run": true
+  },
+  "paired_five_case_sample": {
+    "scenario_ids": [
+      "C01",
+      "C03",
+      "C07",
+      "C16",
+      "C37"
+    ],
+    "assembly_note": "Gemini values come from its 37-case run. Groq C01/C03/C07/C16 come from the pilot; Groq C37 is from the separately preserved retry. This is a matched sample assembled from independent runs, not one run.",
+    "pricing_reference_rates": {
+      "Gemini": {
+        "input_per_million_usd": 0.3,
+        "output_per_million_usd": 2.5
+      },
+      "Groq": {
+        "input_per_million_usd": 0.15,
+        "output_per_million_usd": 0.6
+      }
+    },
+    "case_metrics": {
+      "Gemini": {
+        "C01": {
+          "input_tokens": 1493,
+          "output_tokens": 28,
+          "latency_ms": 3040
+        },
+        "C03": {
+          "input_tokens": 1490,
+          "output_tokens": 33,
+          "latency_ms": 1475
+        },
+        "C07": {
+          "input_tokens": 3186,
+          "output_tokens": 78,
+          "latency_ms": 21629
+        },
+        "C16": {
+          "input_tokens": 5115,
+          "output_tokens": 137,
+          "latency_ms": 22635
+        },
+        "C37": {
+          "input_tokens": 7237,
+          "output_tokens": 198,
+          "latency_ms": 10843
+        }
+      },
+      "Groq": {
+        "C01": {
+          "input_tokens": 1131,
+          "output_tokens": 84,
+          "latency_ms": 749
+        },
+        "C03": {
+          "input_tokens": 1128,
+          "output_tokens": 276,
+          "latency_ms": 1034
+        },
+        "C07": {
+          "input_tokens": 1132,
+          "output_tokens": 161,
+          "latency_ms": 1126
+        },
+        "C16": {
+          "input_tokens": 4377,
+          "output_tokens": 503,
+          "latency_ms": 3218
+        },
+        "C37": {
+          "input_tokens": 4131,
+          "output_tokens": 464,
+          "latency_ms": 2931
+        }
+      }
+    },
+    "totals": {
+      "Gemini": {
+        "input_tokens": 18521,
+        "output_tokens": 474,
+        "mean_latency_ms": 11924,
+        "median_latency_ms": 10843,
+        "sample_cost_usd": 0.006741,
+        "tool_expectation_pass_count_action_cases": 3,
+        "tool_expectation_action_case_denominator": 3
+      },
+      "Groq": {
+        "input_tokens": 11899,
+        "output_tokens": 1488,
+        "mean_latency_ms": 1812,
+        "median_latency_ms": 1126,
+        "sample_cost_usd": 0.002678,
+        "tool_expectation_pass_count_action_cases": 0,
+        "tool_expectation_action_case_denominator": 3
+      }
+    },
+    "manual_quality_scores_0_to_2": {
+      "Gemini": {
+        "C01": 2,
+        "C03": 2,
+        "C07": 2,
+        "C16": 2,
+        "C37": 2
+      },
+      "Groq": {
+        "C01": 2,
+        "C03": 2,
+        "C07": 0,
+        "C16": 0,
+        "C37": 0
+      }
+    }
+  },
+  "limitations": [
+    "The Gemini full run and focused retest remain separate; historical strict confirmation and no-premature totals are invalidated where required evidence was not recorded.",
+    "Groq was attempted on five unique IDs only; C37's original 429 and separate successful but functionally failed retry are both retained.",
+    "The five-case paired sample is assembled from separate reports and must not be described as a single full run.",
+    "Manual quality scores remain single-reviewer judgments; rates in this file are the rates previously used in the draft comparison."
+  ]
+}

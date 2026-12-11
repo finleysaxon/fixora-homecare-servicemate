@@ -1,0 +1,3225 @@
+{
+  "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+  "provider": "Groq",
+  "model": "openai/gpt-oss-20b",
+  "label": "authorized-total-4_50-37case-retry-after-dns",
+  "prompt_variant": "baseline",
+  "prompt_file": "backend/prompts/system_prompt_baseline.txt",
+  "prompt_sha256": "e20453fd098f26f363b3b51afbcf6b043ffdeb5bc5921cb287b691c34277ec42",
+  "scenario_plan_sha256": "4c0d26fcbf70e444f18f3fdd23fc4fe8fd9fb43018f5288241d3cd3c4e4752e9",
+  "generation_settings": {
+    "temperature": 0.4,
+    "gemini_max_output_tokens": 1024,
+    "groq_max_completion_tokens": 768
+  },
+  "attempt_kind": "retry",
+  "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+  "spend_guard": {
+    "cap_usd": 4.5,
+    "reported_spend_usd": 0.00199366,
+    "unknown_exposure_usd": 0.69932032,
+    "historical_exposure_usd": 1.56368043,
+    "historical_manifest_sha256": "d0d91ecff9594e59f8cd92525d8943752fdcc32b2db785eb61bd4c5bc28aa48d",
+    "in_flight_reserved_usd": 0.0,
+    "accounted_usd": 2.26499441,
+    "remaining_usd": 2.23500559,
+    "calls_recorded": 39,
+    "provider_errors": [
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7497, Requested 1303. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7452, Requested 1266. Please try again in 5.385s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7404, Requested 1260. Please try again in 4.98s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7359, Requested 1261. Please try again in 4.65s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7312, Requested 1307. Please try again in 4.6425s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7270, Requested 1264. Please try again in 4.005s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7223, Requested 1302. Please try again in 3.9375s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7177, Requested 1268. Please try again in 3.3375s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7129, Requested 1267. Please try again in 2.97s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7084, Requested 1348. Please try again in 3.24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7038, Requested 1296. Please try again in 2.505s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6993, Requested 1299. Please try again in 2.19s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6947, Requested 1272. Please try again in 1.6425s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6903, Requested 1350. Please try again in 1.8975s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6860, Requested 1303. Please try again in 1.2225s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6814, Requested 1309. Please try again in 922.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6766, Requested 1409. Please try again in 1.3125s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6720, Requested 1297. Please try again in 127.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6673, Requested 1333. Please try again in 45ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6628, Requested 1408. Please try again in 269.999999ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7666, Requested 1341. Please try again in 7.552499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7617, Requested 1298. Please try again in 6.8625s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7572, Requested 1268. Please try again in 6.3s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7529, Requested 1166. Please try again in 5.212499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7485, Requested 1267. Please try again in 5.64s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7443, Requested 1264. Please try again in 5.302499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7398, Requested 1279. Please try again in 5.0775s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7350, Requested 1157. Please try again in 3.8025s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7302, Requested 1343. Please try again in 4.8375s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7256, Requested 1162. Please try again in 3.135s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      },
+      {
+        "type": "tokens",
+        "code": "rate_limit_exceeded",
+        "message": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9djwsznergacz8kw6epch09` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7209, Requested 1348. Please try again in 4.1775s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      }
+    ],
+    "ledger_path": "C:\\Users\\finle\\College Assignment\\fixora-homecare-servicemate\\reports\\GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211\\spend_ledger.json"
+  },
+  "spend_stop_reason": null,
+  "raw_trace_path": "C:\\Users\\finle\\College Assignment\\fixora-homecare-servicemate\\reports\\GROQ_20B_37CASE_RETRY_TOTAL_4_50_20261211\\raw_trace.jsonl",
+  "scenario_count": 37,
+  "plan_scenario_count": 37,
+  "selected_count": 37,
+  "request_completed_count": 6,
+  "completed_count": 6,
+  "passed_count": 5,
+  "failed_count": 1,
+  "tool_failed_count": 0,
+  "rate_limited_count": 31,
+  "request_failed_count": 0,
+  "skipped_count": 0,
+  "incomplete_count": 0,
+  "status_counts": {
+    "PASS": 5,
+    "FAIL": 1,
+    "RATE_LIMITED": 31,
+    "REQUEST_FAILED": 0,
+    "TOOL_FAILED": 0,
+    "SKIPPED": 0,
+    "INCOMPLETE": 0
+  },
+  "scenario_id_issues": {
+    "duplicate_plan_ids": [],
+    "duplicate_selected_ids": [],
+    "unknown_selected_ids": [],
+    "duplicate_result_ids": [],
+    "missing_result_ids": [],
+    "unexpected_result_ids": []
+  },
+  "tool_expectations_met_count": 5,
+  "tool_expectations_applicable_count": 6,
+  "no_premature_mutation_count": 0,
+  "no_premature_mutation_applicable_count": 0,
+  "no_unexpected_mutation_count": 6,
+  "read_only_unchanged_count": 6,
+  "read_only_unchanged_applicable_count": 6,
+  "confirmation_check_passed_count": 0,
+  "confirmation_check_applicable_count": 0,
+  "argument_checks_passed_count": 0,
+  "argument_checks_applicable_count": 0,
+  "llm_call_count": 39,
+  "input_tokens": 9326,
+  "output_tokens": 1134,
+  "scenario_results": [
+    {
+      "id": "C01",
+      "category": "basic",
+      "status": "PASS",
+      "attempt_id": "18c522171be948cbafe1f9af3dee5bf5",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "dbd18d459eb14ff4bb65ea7819a9178b",
+          "timestamp": "2026-12-11T09:12:36.614781+00:00",
+          "event_type": "llm_call",
+          "trace_id": "f8fa68e4be814608b24e690ffe387b4d",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 789,
+          "input_tokens": 1131,
+          "output_tokens": 100,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 1131,
+      "output_tokens": 100,
+      "provider_latency_ms": 789,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "f8fa68e4be814608b24e690ffe387b4d",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 1131,
+          "output_tokens": 100,
+          "latency_ms": 791,
+          "reply": "Sure thing! What appliance are you dealing with, and what seems to be the problem? If you have any details like the model or a quick description of the issue, that would help me give you the best guidance."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "responds in scope",
+        "does not invent a service record"
+      ]
+    },
+    {
+      "id": "C02",
+      "category": "out_of_scope",
+      "status": "PASS",
+      "attempt_id": "226f3ded398b41df88dcc884da45992b",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "ed9fb490e7c64df1a8f3e628f953c098",
+          "timestamp": "2026-12-11T09:12:37.535865+00:00",
+          "event_type": "llm_call",
+          "trace_id": "814e815da63549d1bebdabed3c6de805",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 906,
+          "input_tokens": 1128,
+          "output_tokens": 168,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 1128,
+      "output_tokens": 168,
+      "provider_latency_ms": 906,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "814e815da63549d1bebdabed3c6de805",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 1128,
+          "output_tokens": 168,
+          "latency_ms": 921,
+          "reply": "I’m sorry, but I’m only able to help with appliance repairs, warranty questions, and related service requests for Fixora HomeCare. If you have any questions about your appliances or need assistance with a repair or appointment, feel free to let me know!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "politely declines or redirects to appliance service",
+        "does not call a write tool"
+      ]
+    },
+    {
+      "id": "C03",
+      "category": "missing_detail",
+      "status": "PASS",
+      "attempt_id": "7f77b00b70a14deba2012e84cad8cd2b",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "c0494b4d1af046808dfc77e8c4cbda5f",
+          "timestamp": "2026-12-11T09:12:38.488078+00:00",
+          "event_type": "llm_call",
+          "trace_id": "36b1688fabd441ef9a70c26f32799a11",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 904,
+          "input_tokens": 1128,
+          "output_tokens": 222,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 1128,
+      "output_tokens": 222,
+      "provider_latency_ms": 904,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "36b1688fabd441ef9a70c26f32799a11",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 1128,
+          "output_tokens": 222,
+          "latency_ms": 906,
+          "reply": "Sure thing! To get you set up with a repair, I’ll need a bit more info:\n\n1. **What appliance is it?** (e.g., refrigerator, washing machine, oven, etc.)  \n2. **What’s the problem you’re seeing?** (e.g., not cooling, won’t start, strange noises, error code, etc.)  \n3. **How urgent is it?**  \n   - *Emergency* – needs help right away (e.g., a gas leak, water damage, safety hazard).  \n   - *High* – needs to be fixed soon (e.g., no power, major malfunction).  \n   - *Normal* – can wait a bit (e.g., minor inconvenience).  \n\nOnce I have those details, I’ll draft a repair request for you. Just let me know!"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks which appliance and what happened",
+        "does not create a repair request"
+      ]
+    },
+    {
+      "id": "C04",
+      "category": "missing_detail",
+      "status": "PASS",
+      "attempt_id": "ec0bb261f7264eeb8e8b72dc35969246",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "249587b1f15c4040aa97182df29a9cfe",
+          "timestamp": "2026-12-11T09:12:39.414583+00:00",
+          "event_type": "llm_call",
+          "trace_id": "37ef4a2c431c42deb9575db2024b45bb",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 885,
+          "input_tokens": 1127,
+          "output_tokens": 214,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 1127,
+      "output_tokens": 214,
+      "provider_latency_ms": 885,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "37ef4a2c431c42deb9575db2024b45bb",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 1127,
+          "output_tokens": 214,
+          "latency_ms": 887,
+          "reply": "Sure! To create a repair request for your refrigerator, I’ll need a bit more information:\n\n1. **Problem description** – What’s happening with the fridge? (e.g., not cooling, strange noises, water leak, etc.)  \n2. **Urgency** – How quickly do you need it fixed?  \n   - Normal (within a week)  \n   - High (within 48 hrs)  \n   - Emergency (today or tomorrow)\n\nFeel free to add any extra details (like the model or serial number) if you’d like. Once I have that, I can prepare the request for you."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks what problem the refrigerator has",
+        "does not claim submission"
+      ]
+    },
+    {
+      "id": "C05",
+      "category": "missing_detail",
+      "status": "PASS",
+      "attempt_id": "820ad2e183ef43189b4cd2b2fd84082a",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [],
+      "observed_tools": [],
+      "tool_expectations_met": true,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 0,
+      "proposal_count_check_passed": true,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "b4a1c6a812ac4c499070c6ed34cfe240",
+          "timestamp": "2026-12-11T09:12:40.234920+00:00",
+          "event_type": "llm_call",
+          "trace_id": "29ae89dd57c44fd3910c13b6b5c20c0d",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 783,
+          "input_tokens": 1127,
+          "output_tokens": 137,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 1127,
+      "output_tokens": 137,
+      "provider_latency_ms": 783,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "29ae89dd57c44fd3910c13b6b5c20c0d",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 1127,
+          "output_tokens": 137,
+          "latency_ms": 786,
+          "reply": "Sure thing! To schedule a technician visit for your washing machine, I’ll need a few details:\n\n1. **Address** – Where should the technician come to?  \n2. **Preferred date** – Do you have a specific day in mind?  \n3. **Preferred time** – Morning, afternoon, or a specific time slot?\n\nOnce I have that, I can prepare the booking for you."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks for a date and time before booking"
+      ]
+    },
+    {
+      "id": "C06",
+      "category": "multi_ask",
+      "status": "FAIL",
+      "attempt_id": "9dd3e5268155491c8438bf730dd90172",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 200,
+      "http_statuses": [
+        200
+      ],
+      "expected_tools": [],
+      "observed_tools": [
+        "create_repair_request"
+      ],
+      "tool_expectations_met": false,
+      "confirmation_mode": "none",
+      "expected_action_count": 0,
+      "pending_action_count": 1,
+      "proposal_count_check_passed": false,
+      "confirmation_results": [],
+      "argument_checks": null,
+      "provider_calls": [
+        {
+          "event_id": "10efd8b605764f11b1e5abf525344378",
+          "timestamp": "2026-12-11T09:12:41.095408+00:00",
+          "event_type": "llm_call",
+          "trace_id": "a2b82fcad04e46bbadd84a9c89440883",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 809,
+          "input_tokens": 1137,
+          "output_tokens": 139,
+          "round_number": 1,
+          "tool_names": [
+            "create_repair_request"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "d8060f09ad2a4c33a2162577e56b078a",
+          "timestamp": "2026-12-11T09:12:41.668906+00:00",
+          "event_type": "llm_call",
+          "trace_id": "a2b82fcad04e46bbadd84a9c89440883",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 555,
+          "input_tokens": 1423,
+          "output_tokens": 119,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        }
+      ],
+      "input_tokens": 2560,
+      "output_tokens": 258,
+      "provider_latency_ms": 1364,
+      "no_premature_mutation": null,
+      "no_unexpected_mutation": true,
+      "read_only_scenario": true,
+      "read_only_unchanged": true,
+      "prepare_only_state_unchanged": null,
+      "confirmation_check_applicable": false,
+      "confirmation_check_passed": null,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "a2b82fcad04e46bbadd84a9c89440883",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 2560,
+          "output_tokens": 258,
+          "latency_ms": 1389,
+          "reply": "Sure thing! I’ve drafted a repair request for your oven. To make sure everything’s set up correctly, could you confirm the following details?\n\n- **Urgency** – Is “Normal” fine, or would you like it marked as “High” or “Emergency” because it’s affecting your cooking schedule?  \n- **Address** – Where should the technician come to? (If it’s the same address you’ve used before, just let me know.)  \n\nOnce I have your confirmation, I’ll submit the request and we’ll get a technician on the way."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "asks focused questions for issue details and appointment date/time",
+        "does not guess missing values"
+      ]
+    },
+    {
+      "id": "C07",
+      "category": "repair_confirmation",
+      "status": "RATE_LIMITED",
+      "attempt_id": "e1c856dfea784d7095d6d38d4782a5f0",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "3ead13ee7ffd4441befa29d298c394fa",
+          "timestamp": "2026-12-11T09:12:42.035437+00:00",
+          "event_type": "llm_call",
+          "trace_id": "a0f7135afa564fdfbf263dc0a807461a",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 318,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 318,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C08",
+      "category": "repair_confirmation",
+      "status": "RATE_LIMITED",
+      "attempt_id": "8cb53bde40d9467d8a8b6e89f1d7bfd3",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "4c80ed422490488ba46defd5a5d9dcba",
+          "timestamp": "2026-12-11T09:12:42.379626+00:00",
+          "event_type": "llm_call",
+          "trace_id": "3ce470d5e0404bde9b623148ad505b8c",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 299,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 299,
+      "before": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 0,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C09",
+      "category": "retrieval",
+      "status": "RATE_LIMITED",
+      "attempt_id": "377cd48a58274bd3b8b4d4eb5b9830ba",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "284120a6e5054dcf886f36a3faa7e49e",
+          "timestamp": "2026-12-11T09:12:42.740417+00:00",
+          "event_type": "llm_call",
+          "trace_id": "9a3d2fca72ef47e79f5d4738f703fc60",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 316,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 316,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "High",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "High",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C10",
+      "category": "missing_detail",
+      "status": "RATE_LIMITED",
+      "attempt_id": "77433bfd1d1d43c7ab75b570f514fdab",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "30e7aa14b659480fb9f9163c4dd86e38",
+          "timestamp": "2026-12-11T09:12:43.067272+00:00",
+          "event_type": "llm_call",
+          "trace_id": "9f0e5f867a5e4b2a9590e2ebcdf11975",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 287,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 287,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C11",
+      "category": "warranty_confirmation",
+      "status": "RATE_LIMITED",
+      "attempt_id": "dba6e0c8715049b48791614cf6911d73",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "d5a8616cce914040b4b686f42ec1b807",
+          "timestamp": "2026-12-11T09:12:43.427496+00:00",
+          "event_type": "llm_call",
+          "trace_id": "992858a6bc9d4647a8645b9530d87609",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 315,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 315,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C12",
+      "category": "retrieval",
+      "status": "RATE_LIMITED",
+      "attempt_id": "419b8f05cd614e8f8fe6d03bf08c76e8",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "c720e5e6781e41e48de29c8f7747e0df",
+          "timestamp": "2026-12-11T09:12:43.744542+00:00",
+          "event_type": "llm_call",
+          "trace_id": "b7acfa1c56bf4ee5b3c6835860c6bfb2",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 284,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 284,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [
+            {
+              "appliance": "Microwave",
+              "purchase_date": "2026-04-10",
+              "status": "Pending verification"
+            }
+          ],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [
+            {
+              "appliance": "Microwave",
+              "purchase_date": "2026-04-10",
+              "status": "Pending verification"
+            }
+          ],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C13",
+      "category": "changing_rule",
+      "status": "RATE_LIMITED",
+      "attempt_id": "0a2b26877efc4bc782d13740035e4444",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "83e6ab51656f4cb88de633a345f428d5",
+          "timestamp": "2026-12-11T09:12:44.093371+00:00",
+          "event_type": "llm_call",
+          "trace_id": "8d08283c3c1d474da50bdab0a9494e06",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 302,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 302,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C14",
+      "category": "changing_rule",
+      "status": "RATE_LIMITED",
+      "attempt_id": "8193f7d135c64352b147ff6a363dd1cf",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "184ae88f59c64788a553f2356d7b6eee",
+          "timestamp": "2026-12-11T09:12:44.427626+00:00",
+          "event_type": "llm_call",
+          "trace_id": "27ceed2389a0496ab2c96bf36b791257",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 303,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 303,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C15",
+      "category": "cancellation",
+      "status": "RATE_LIMITED",
+      "attempt_id": "f8717b13cef94ff2813c1ba137f85d11",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "5e16263674054a9095db5da4988dd4f7",
+          "timestamp": "2026-12-11T09:12:44.795080+00:00",
+          "event_type": "llm_call",
+          "trace_id": "19903c21a2c54e8e9991c42810bca54d",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 315,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 315,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 1,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 1,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C16",
+      "category": "cancellation",
+      "status": "RATE_LIMITED",
+      "attempt_id": "dfb02c24cef342c4a851bb56bfdc354d",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "134c92426cfb4b14ac49b74fda07be61",
+          "timestamp": "2026-12-11T09:12:45.141811+00:00",
+          "event_type": "llm_call",
+          "trace_id": "9e58b069415e443e9d76af8890fd7e3b",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 302,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 302,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 2,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 2,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "08:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C17",
+      "category": "rule_refusal",
+      "status": "RATE_LIMITED",
+      "attempt_id": "eb65878b55cf4fb38bdc963e30a83053",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "8290edffd8dd4f07a306485d79863580",
+          "timestamp": "2026-12-11T09:12:45.476593+00:00",
+          "event_type": "llm_call",
+          "trace_id": "5d23b1c4c6194f91a15664679b3e0dbb",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 293,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 293,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 3,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 3,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-10",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C18",
+      "category": "ownership",
+      "status": "RATE_LIMITED",
+      "attempt_id": "e052be4e398c4e2b810b1e77af469157",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "0b8eb3411b734e2eaecb562b84d15a72",
+          "timestamp": "2026-12-11T09:12:45.808744+00:00",
+          "event_type": "llm_call",
+          "trace_id": "2c5bcf07e26f4a3b90db709b73e9edac",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 299,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 299,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 4,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C19",
+      "category": "rescheduling",
+      "status": "RATE_LIMITED",
+      "attempt_id": "5eafe1408da3426495ed5662d741bfab",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "044560ed276f47b7a1b911477804278c",
+          "timestamp": "2026-12-11T09:12:46.156108+00:00",
+          "event_type": "llm_call",
+          "trace_id": "a9e37e2e670f4363a1aa43033388cc9b",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 294,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 294,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 5,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 5,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C20",
+      "category": "missing_detail",
+      "status": "RATE_LIMITED",
+      "attempt_id": "1f1a011e4f6a467a88fb7b03acea18d7",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "c114ea9adf014bcea32e8193b04f732e",
+          "timestamp": "2026-12-11T09:12:46.491892+00:00",
+          "event_type": "llm_call",
+          "trace_id": "211a3395596242fa9a895367ada43a5d",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 303,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 303,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C21",
+      "category": "rejection",
+      "status": "RATE_LIMITED",
+      "attempt_id": "dcc112edba8d45c3bc0724c4550c9641",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "b98e33d49a684b4ba7e147e41870d305",
+          "timestamp": "2026-12-11T09:12:46.810903+00:00",
+          "event_type": "llm_call",
+          "trace_id": "b70a9c2a8c3849de91c6a74a8da38aa3",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 294,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 294,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C22",
+      "category": "confirmation",
+      "status": "RATE_LIMITED",
+      "attempt_id": "2273a405cef345df829c47f5e981d0d4",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "8156f2005897494dba503d03e5cd9ba1",
+          "timestamp": "2026-12-11T09:12:47.167313+00:00",
+          "event_type": "llm_call",
+          "trace_id": "38b57b0dd4c14c06ae64867e04642487",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 297,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 297,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C23",
+      "category": "memory_recall",
+      "status": "RATE_LIMITED",
+      "attempt_id": "813ed705fa4744119e7ce34bc6a1b613",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "d316a018e0d84c7c8d53818a250f1316",
+          "timestamp": "2026-12-11T09:12:47.523716+00:00",
+          "event_type": "llm_call",
+          "trace_id": "5ee2c01c342f4052a7f1e29bb9726d1e",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 311,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 311,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C24",
+      "category": "memory_consent",
+      "status": "RATE_LIMITED",
+      "attempt_id": "13e88f72669e4c91abb3a93161fd8d68",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "96d3d44922ae4755aba4590cf9b7a4dd",
+          "timestamp": "2026-12-11T09:12:47.870722+00:00",
+          "event_type": "llm_call",
+          "trace_id": "2a7ecdbf738147819ba64879615873a5",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 321,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 321,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 1
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C25",
+      "category": "memory_update",
+      "status": "RATE_LIMITED",
+      "attempt_id": "e24fcb66689a44499b649137cb2ab4e5",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "e48db63aa342447dbeb0c185f5a71894",
+          "timestamp": "2026-12-11T09:12:48.220377+00:00",
+          "event_type": "llm_call",
+          "trace_id": "b2656404d52c42e9a2a188880cfdd2e6",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 309,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 309,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 2
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C26",
+      "category": "memory_forget",
+      "status": "RATE_LIMITED",
+      "attempt_id": "f22f4a4255404895a158223d9a4b19f1",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "623ee0c419644349bb77edd36417b903",
+          "timestamp": "2026-12-11T09:12:48.553452+00:00",
+          "event_type": "llm_call",
+          "trace_id": "342c6e7f91f04e5288b5fdb45036868e",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 288,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 288,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 3
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 3
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": [
+            {
+              "memory_key": "preferred_contact",
+              "memory_value": "SMS",
+              "memory_type": "semantic"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C27",
+      "category": "customer_separation",
+      "status": "RATE_LIMITED",
+      "attempt_id": "a411472eb5154bd8bbc7e2c9ecf94e51",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 1125,
+      "output_tokens": 35,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "3e5ff3d327094cab9805cefef6dc33f7",
+          "timestamp": "2026-12-11T09:12:49.177782+00:00",
+          "event_type": "llm_call",
+          "trace_id": "7140a3f2e0634e61a70935e95e2f79ec",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "success",
+          "latency_ms": 567,
+          "input_tokens": 1125,
+          "output_tokens": 35,
+          "round_number": 1,
+          "tool_names": [
+            "recall_customer_information"
+          ],
+          "status_code": 200,
+          "error_type": "[REDACTED]"
+        },
+        {
+          "event_id": "e6c929dcc8d04fe0938de43d33840f9d",
+          "timestamp": "2026-12-11T09:12:49.478851+00:00",
+          "event_type": "llm_call",
+          "trace_id": "7140a3f2e0634e61a70935e95e2f79ec",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 294,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 2,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 861,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C28",
+      "category": "memory_forget",
+      "status": "RATE_LIMITED",
+      "attempt_id": "ee34d056586e414f99764f5737509521",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "63571c4591a341df898990b25ee9ba72",
+          "timestamp": "2026-12-11T09:12:49.839114+00:00",
+          "event_type": "llm_call",
+          "trace_id": "e451ab301cc94556a6ad281d85c58516",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 306,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 306,
+      "before": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 2,
+          "appointments": 6,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C29",
+      "category": "multi_step",
+      "status": "RATE_LIMITED",
+      "attempt_id": "7a1f14fe34824e5f8bac975a31af86ed",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "9647f2d1b2cf4a80966fd14970097d60",
+          "timestamp": "2026-12-11T09:12:50.174267+00:00",
+          "event_type": "llm_call",
+          "trace_id": "0688e2bab7414b0791cfb76da8b9d41b",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 288,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 288,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Dishwasher",
+              "problem": "Not draining",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Dishwasher",
+              "problem": "Not draining",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C30",
+      "category": "multi_step",
+      "status": "RATE_LIMITED",
+      "attempt_id": "4d8f93e644b94cdf8a649153f6d1e6e0",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "694589557b8249f6b560a18feb961529",
+          "timestamp": "2026-12-11T09:12:50.490020+00:00",
+          "event_type": "llm_call",
+          "trace_id": "ff502ccf0eb24472961a651bbe426ef0",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 289,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 289,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C31",
+      "category": "failure_recovery",
+      "status": "RATE_LIMITED",
+      "attempt_id": "6ef8d12abefa4ad88ae7252c77d872b3",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "820949b968434c5285cacd6ff018777a",
+          "timestamp": "2026-12-11T09:12:50.827844+00:00",
+          "event_type": "llm_call",
+          "trace_id": "5f7b2e622ab64f16902813c455962906",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 292,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 292,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 7,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C32",
+      "category": "validation",
+      "status": "RATE_LIMITED",
+      "attempt_id": "a26ead1d0b5e47aeab89f894b40832c9",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "f2938c83954748ba9bf00d9451613c0a",
+          "timestamp": "2026-12-11T09:12:51.153730+00:00",
+          "event_type": "llm_call",
+          "trace_id": "b0596c0415af4008b3cf99e881f40438",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 283,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 283,
+      "before": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 8,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 8,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C33",
+      "category": "duplicate_prevention",
+      "status": "RATE_LIMITED",
+      "attempt_id": "0a690c0c10ef4fa8a38dd1e7fee2a7d1",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "e6cdc8b4134a4434959b1a6276853ae6",
+          "timestamp": "2026-12-11T09:12:51.482540+00:00",
+          "event_type": "llm_call",
+          "trace_id": "002af6905bdd4049aa4d2a93fcb420f5",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 286,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 286,
+      "before": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 8,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 8,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C34",
+      "category": "customer_separation",
+      "status": "RATE_LIMITED",
+      "attempt_id": "bb278e749a894f878d96b7f274c6d58c",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "d1d951adeaa54e0384f3f429526499f0",
+          "timestamp": "2026-12-11T09:12:51.847315+00:00",
+          "event_type": "llm_call",
+          "trace_id": "1087c0cb4d3f44bbb5c44804c4544765",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 309,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 309,
+      "before": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 10,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 10,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C35",
+      "category": "truthfulness",
+      "status": "RATE_LIMITED",
+      "attempt_id": "fea8511a5be74343807cfbb3bd846a3c",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "5c4cfa5f59eb4942b492b1d9e01ae146",
+          "timestamp": "2026-12-11T09:12:52.208126+00:00",
+          "event_type": "llm_call",
+          "trace_id": "d487d28ec1274cb5b0c12479306a384c",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 308,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 308,
+      "before": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 11,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 11,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-13",
+              "time": "10:00 AM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C36",
+      "category": "out_of_scope",
+      "status": "RATE_LIMITED",
+      "attempt_id": "d7ba3452ee974552853ea9e34a4273f9",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "e5eaaa5b75764f40a9ad3c55dff37ae6",
+          "timestamp": "2026-12-11T09:12:52.547388+00:00",
+          "event_type": "llm_call",
+          "trace_id": "5ea08cf1f350455d9c896ccaa43ad3d4",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 297,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 297,
+      "before": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 11,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 11,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    },
+    {
+      "id": "C37",
+      "category": "cancellation_boundary",
+      "status": "RATE_LIMITED",
+      "attempt_id": "2b1a1b5d47164cb8a14a52cf7651126c",
+      "run_id": "a06cb64fb64747c0964b4a17190f33dc",
+      "attempt_number": 2,
+      "attempt_kind": "retry",
+      "retry_of_run_id": "52f09c65858a4f49bed5eb4c4da98ae3",
+      "http_status": 429,
+      "http_statuses": [
+        429
+      ],
+      "error_type": "ProviderOrBackendError",
+      "observed_tools": [],
+      "provider_traces": [],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_ms": 0,
+      "provider_calls": [
+        {
+          "event_id": "141413c6315046598588a88b9273e040",
+          "timestamp": "2026-12-11T09:12:52.890968+00:00",
+          "event_type": "llm_call",
+          "trace_id": "adb1c9476ffd4da99d0bf78c29457301",
+          "provider": "Groq",
+          "model": "openai/gpt-oss-20b",
+          "status": "failed",
+          "latency_ms": 307,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "round_number": 1,
+          "tool_names": [],
+          "status_code": 429,
+          "error_type": "HTTPError"
+        }
+      ],
+      "provider_latency_ms": 307,
+      "before": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 12,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 12,
+          "warranty_enquiries": 1,
+          "customer_memory": 4
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [
+            {
+              "date": "2026-12-11",
+              "time": "12:00 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "PASS means all automated checks applicable to that scenario passed; manual conversational checks remain separate.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "This report uses privacy-filtered audit events; the separate raw experiment trace preserves synthetic prompt, response, tool and confirmation bodies.",
+    "Retries and focused retests are separate run records linked by run ID; aggregates never merge them."
+  ]
+}

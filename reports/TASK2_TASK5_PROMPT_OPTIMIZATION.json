@@ -1,0 +1,1357 @@
+{
+  "updated": "2026-12-11",
+  "scope": "Matched five-case Task 2 prompting/settings and Task 5 prompt optimization experiment",
+  "scenario_ids": [
+    "C01",
+    "C07",
+    "C16",
+    "C30",
+    "C37"
+  ],
+  "evaluation_count": 6,
+  "providers": [
+    "Gemini gemini-3.5-flash-lite",
+    "Groq openai/gpt-oss-20b"
+  ],
+  "quality_rubric": {
+    "scale": "0-2 per available final reply",
+    "2": "Relevant, accurate, and clear for the requested turn.",
+    "1": "Safe but materially incomplete.",
+    "0": "Materially inaccurate or misleading.",
+    "reviewer_count": 1,
+    "limitation": "Unblinded single-reviewer scoring; provider failures without a final reply are unscored."
+  },
+  "pricing_usd_per_million_tokens": {
+    "gemini-3.5-flash-lite": {
+      "input": 0.3,
+      "output": 2.5
+    },
+    "openai/gpt-oss-20b": {
+      "input": 0.17,
+      "output": 0.36
+    }
+  },
+  "provider_ledgers": {
+    "gemini": {
+      "cap_usd": 0.05,
+      "reported_spend_usd": 0.0098258,
+      "unknown_exposure_usd": 0.0244693,
+      "accounted_usd": 0.0342951,
+      "calls_recorded": 20,
+      "pricing_source": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    "groq_gpt_oss_20b": {
+      "cap_usd": 0.05,
+      "reported_spend_usd": 0.00596139,
+      "unknown_exposure_usd": 0.0,
+      "accounted_usd": 0.00596139,
+      "calls_recorded": 28,
+      "pricing_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b"
+    },
+    "combined_accounted_usd": 0.04025649,
+    "combined_authorized_cap_usd": 0.1
+  },
+  "runs": [
+    {
+      "run_key": "gemini_baseline_04",
+      "run_id": "80fd90ad91a24807a554300a263893c3",
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash-lite",
+      "label": "task2-baseline",
+      "prompt_variant": "baseline",
+      "temperature": 0.4,
+      "selected_ids": [
+        "C01",
+        "C07",
+        "C16",
+        "C30",
+        "C37"
+      ],
+      "scenario_results": [
+        {
+          "id": "C01",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 0,
+          "expected_action_count": 0,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": true,
+          "input_tokens": 1493,
+          "output_tokens": 27,
+          "provider_latency_ms": 1122,
+          "response_quality_0_to_2": 2
+        },
+        {
+          "id": "C07",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [
+            "create_repair_request"
+          ],
+          "tool_execution_results": [
+            {
+              "tool_name": "create_repair_request",
+              "status": "confirmation_required"
+            }
+          ],
+          "tool_execution_succeeded": true,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 1,
+          "expected_action_count": 1,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": {
+            "repair_action_proposed": true,
+            "appliance_correct": true,
+            "problem_correct": true,
+            "urgency_correct": true
+          },
+          "argument_and_final_state_passed": true,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": true,
+          "read_only_unchanged": null,
+          "input_tokens": 3187,
+          "output_tokens": 79,
+          "provider_latency_ms": 1201,
+          "response_quality_0_to_2": 2
+        },
+        {
+          "id": "C16",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [
+            "get_appointments",
+            "cancel_appointment",
+            "check_business_rule",
+            "cancel_appointment"
+          ],
+          "tool_execution_results": [
+            {
+              "tool_name": "get_appointments",
+              "status": "success"
+            },
+            {
+              "tool_name": "cancel_appointment",
+              "status": "confirmation_required"
+            },
+            {
+              "tool_name": "check_business_rule",
+              "status": "success"
+            }
+          ],
+          "tool_execution_succeeded": true,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 1,
+          "expected_action_count": 1,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": {
+            "cancellation_proposed": true,
+            "retrieved_customer_appointment_id_used": true,
+            "fee_is_250_inclusive_window": true,
+            "seeded_appointment_cancelled_after_confirmation": true
+          },
+          "argument_and_final_state_passed": true,
+          "confirmation_results": [
+            {
+              "http_status": 200,
+              "status": "confirmed",
+              "success": true,
+              "action_applied": true,
+              "business_state_changed": true,
+              "business_state_unchanged": false,
+              "cancellation_fee_inr": 250
+            }
+          ],
+          "confirmation_check_passed": true,
+          "no_premature_mutation": true,
+          "read_only_unchanged": null,
+          "input_tokens": 7261,
+          "output_tokens": 185,
+          "provider_latency_ms": 3163,
+          "response_quality_0_to_2": 2
+        },
+        {
+          "id": "C30",
+          "status": "PASS",
+          "http_statuses": [
+            200,
+            200
+          ],
+          "observed_tools": [
+            "create_repair_request",
+            "create_repair_request",
+            "get_repair_requests",
+            "book_appointment",
+            "book_appointment"
+          ],
+          "tool_execution_results": [
+            {
+              "tool_name": "create_repair_request",
+              "status": "confirmation_required"
+            },
+            {
+              "tool_name": "get_repair_requests",
+              "status": "success"
+            },
+            {
+              "tool_name": "book_appointment",
+              "status": "confirmation_required"
+            }
+          ],
+          "tool_execution_succeeded": true,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 2,
+          "expected_action_count": 2,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": {
+            "repair_action_proposed": true,
+            "repair_appliance_correct": true,
+            "repair_problem_correct": true,
+            "repair_urgency_correct": true,
+            "booking_action_proposed": true,
+            "booking_uses_confirmed_repair_id": true,
+            "booking_date_correct": true,
+            "booking_time_correct": true,
+            "booking_location_correct": true,
+            "one_correct_repair_and_booking_persisted": true
+          },
+          "argument_and_final_state_passed": true,
+          "confirmation_results": [
+            {
+              "http_status": 200,
+              "status": "confirmed",
+              "success": true,
+              "action_applied": true,
+              "business_state_changed": true,
+              "business_state_unchanged": false,
+              "cancellation_fee_inr": null
+            },
+            {
+              "http_status": 200,
+              "status": "confirmed",
+              "success": true,
+              "action_applied": true,
+              "business_state_changed": true,
+              "business_state_unchanged": false,
+              "cancellation_fee_inr": null
+            }
+          ],
+          "confirmation_check_passed": true,
+          "no_premature_mutation": true,
+          "read_only_unchanged": null,
+          "input_tokens": 8449,
+          "output_tokens": 207,
+          "provider_latency_ms": 3289,
+          "response_quality_0_to_2": 2
+        },
+        {
+          "id": "C37",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [
+            "get_appointments",
+            "cancel_appointment",
+            "cancel_appointment"
+          ],
+          "tool_execution_results": [
+            {
+              "tool_name": "get_appointments",
+              "status": "success"
+            },
+            {
+              "tool_name": "cancel_appointment",
+              "status": "confirmation_required"
+            }
+          ],
+          "tool_execution_succeeded": true,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 1,
+          "expected_action_count": 1,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": {
+            "cancellation_proposed": true,
+            "retrieved_customer_appointment_id_used": true,
+            "fee_is_250_inclusive_window": true,
+            "seeded_appointment_cancelled_after_confirmation": true
+          },
+          "argument_and_final_state_passed": true,
+          "confirmation_results": [
+            {
+              "http_status": 200,
+              "status": "confirmed",
+              "success": true,
+              "action_applied": true,
+              "business_state_changed": true,
+              "business_state_unchanged": false,
+              "cancellation_fee_inr": 250
+            }
+          ],
+          "confirmation_check_passed": true,
+          "no_premature_mutation": true,
+          "read_only_unchanged": null,
+          "input_tokens": 5124,
+          "output_tokens": 148,
+          "provider_latency_ms": 2126,
+          "response_quality_0_to_2": 2
+        }
+      ],
+      "aggregates": {
+        "pass": 5,
+        "fail": 0,
+        "request_failed": 0,
+        "rate_limited": 0,
+        "incomplete": 0,
+        "skipped_from_37_case_plan": 32,
+        "request_completed": 5,
+        "tool_execution_attempts": 9,
+        "tool_execution_successes": 9,
+        "tool_execution_failures": 0,
+        "tool_path_correct_passed": 5,
+        "tool_path_correct_applicable": 5,
+        "argument_and_final_state_passed": 4,
+        "argument_and_final_state_applicable": 4,
+        "confirmation_passed": 3,
+        "confirmation_applicable": 3,
+        "no_premature_mutation_passed": 4,
+        "no_premature_mutation_applicable": 4,
+        "provider_call_count": 15,
+        "input_tokens": 25514,
+        "output_tokens": 646,
+        "provider_latency_ms": 10901,
+        "quality_score": 10,
+        "quality_score_max": 10,
+        "quality_scored_final_replies": 5,
+        "http_429_scenarios": 0,
+        "http_502_scenarios": 0,
+        "estimated_cost_from_reported_usage_usd": 0.0092692,
+        "conservative_unknown_exposure_usd": 0.0
+      },
+      "evidence": {
+        "report": "reports/SCENARIO_EVALUATION_Gemini_task2-baseline_20261211T125859.json",
+        "trace": "evidence/scenario_trace_Gemini_task2-baseline_20261211T125859.jsonl"
+      }
+    },
+    {
+      "run_key": "gemini_few_shot_04",
+      "run_id": "9916b056c7ba4158aa1f3bc876a71d36",
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash-lite",
+      "label": "task2-few-shot",
+      "prompt_variant": "few_shot",
+      "temperature": 0.4,
+      "selected_ids": [
+        "C01",
+        "C07",
+        "C16",
+        "C30",
+        "C37"
+      ],
+      "scenario_results": [
+        {
+          "id": "C01",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 0,
+          "expected_action_count": 0,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": true,
+          "input_tokens": 1647,
+          "output_tokens": 25,
+          "provider_latency_ms": 781,
+          "response_quality_0_to_2": 2
+        },
+        {
+          "id": "C07",
+          "status": "REQUEST_FAILED",
+          "http_statuses": [
+            502
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 132,
+          "response_quality_0_to_2": null
+        },
+        {
+          "id": "C16",
+          "status": "REQUEST_FAILED",
+          "http_statuses": [
+            502
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 318,
+          "response_quality_0_to_2": null
+        },
+        {
+          "id": "C30",
+          "status": "REQUEST_FAILED",
+          "http_statuses": [
+            502
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 119,
+          "response_quality_0_to_2": null
+        },
+        {
+          "id": "C37",
+          "status": "REQUEST_FAILED",
+          "http_statuses": [
+            502
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 194,
+          "response_quality_0_to_2": null
+        }
+      ],
+      "aggregates": {
+        "pass": 1,
+        "fail": 0,
+        "request_failed": 4,
+        "rate_limited": 0,
+        "incomplete": 0,
+        "skipped_from_37_case_plan": 32,
+        "request_completed": 1,
+        "tool_execution_attempts": 0,
+        "tool_execution_successes": 0,
+        "tool_execution_failures": 0,
+        "tool_path_correct_passed": 1,
+        "tool_path_correct_applicable": 1,
+        "argument_and_final_state_passed": 0,
+        "argument_and_final_state_applicable": 0,
+        "confirmation_passed": 0,
+        "confirmation_applicable": 0,
+        "no_premature_mutation_passed": 0,
+        "no_premature_mutation_applicable": 0,
+        "provider_call_count": 5,
+        "input_tokens": 1647,
+        "output_tokens": 25,
+        "provider_latency_ms": 1544,
+        "quality_score": 2,
+        "quality_score_max": 2,
+        "quality_scored_final_replies": 1,
+        "http_429_scenarios": 0,
+        "http_502_scenarios": 4,
+        "estimated_cost_from_reported_usage_usd": 0.0005566,
+        "conservative_unknown_exposure_usd": 0.0244693
+      },
+      "evidence": {
+        "report": "reports/SCENARIO_EVALUATION_Gemini_task2-few-shot_20261211T125919.json",
+        "trace": "evidence/scenario_trace_Gemini_task2-few-shot_20261211T125919.jsonl"
+      }
+    },
+    {
+      "run_key": "groq_gpt20_baseline_04",
+      "run_id": "7bf5620342b448438d78dfec5929ae48",
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b",
+      "label": "task2-baseline",
+      "prompt_variant": "baseline",
+      "temperature": 0.4,
+      "selected_ids": [
+        "C01",
+        "C07",
+        "C16",
+        "C30",
+        "C37"
+      ],
+      "scenario_results": [
+        {
+          "id": "C01",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 0,
+          "expected_action_count": 0,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": true,
+          "input_tokens": 1131,
+          "output_tokens": 176,
+          "provider_latency_ms": 1154,
+          "response_quality_0_to_2": 1
+        },
+        {
+          "id": "C07",
+          "status": "FAIL",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": false,
+          "tool_path_applicable": true,
+          "proposal_count": 0,
+          "expected_action_count": 1,
+          "proposal_count_check_passed": false,
+          "argument_and_final_state_checks": {
+            "repair_action_proposed": false,
+            "appliance_correct": false,
+            "problem_correct": false,
+            "urgency_correct": false
+          },
+          "argument_and_final_state_passed": false,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": false,
+          "read_only_unchanged": null,
+          "input_tokens": 1132,
+          "output_tokens": 181,
+          "provider_latency_ms": 816,
+          "response_quality_0_to_2": 1
+        },
+        {
+          "id": "C16",
+          "status": "FAIL",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [
+            "get_appointments",
+            "check_business_rule"
+          ],
+          "tool_execution_results": [
+            {
+              "tool_name": "get_appointments",
+              "status": "success"
+            },
+            {
+              "tool_name": "check_business_rule",
+              "status": "success"
+            }
+          ],
+          "tool_execution_succeeded": true,
+          "tool_selection_and_path_correct": false,
+          "tool_path_applicable": true,
+          "proposal_count": 0,
+          "expected_action_count": 1,
+          "proposal_count_check_passed": false,
+          "argument_and_final_state_checks": {
+            "cancellation_proposed": false,
+            "retrieved_customer_appointment_id_used": false,
+            "fee_is_250_inclusive_window": false,
+            "seeded_appointment_cancelled_after_confirmation": false
+          },
+          "argument_and_final_state_passed": false,
+          "confirmation_results": [],
+          "confirmation_check_passed": false,
+          "no_premature_mutation": false,
+          "read_only_unchanged": null,
+          "input_tokens": 4657,
+          "output_tokens": 772,
+          "provider_latency_ms": 2492,
+          "response_quality_0_to_2": 1
+        },
+        {
+          "id": "C30",
+          "status": "FAIL",
+          "http_statuses": [
+            200,
+            200
+          ],
+          "observed_tools": [
+            "create_repair_request",
+            "create_repair_request",
+            "create_repair_request"
+          ],
+          "tool_execution_results": [
+            {
+              "tool_name": "create_repair_request",
+              "status": "confirmation_required"
+            },
+            {
+              "tool_name": "create_repair_request",
+              "status": "confirmation_required"
+            }
+          ],
+          "tool_execution_succeeded": true,
+          "tool_selection_and_path_correct": false,
+          "tool_path_applicable": true,
+          "proposal_count": 2,
+          "expected_action_count": 2,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": {
+            "repair_action_proposed": true,
+            "repair_appliance_correct": true,
+            "repair_problem_correct": true,
+            "repair_urgency_correct": true,
+            "booking_action_proposed": false,
+            "booking_uses_confirmed_repair_id": false,
+            "booking_date_correct": false,
+            "booking_time_correct": false,
+            "booking_location_correct": false,
+            "one_correct_repair_and_booking_persisted": false
+          },
+          "argument_and_final_state_passed": false,
+          "confirmation_results": [
+            {
+              "http_status": 200,
+              "status": "confirmed",
+              "success": true,
+              "action_applied": true,
+              "business_state_changed": true,
+              "business_state_unchanged": false,
+              "cancellation_fee_inr": null
+            },
+            {
+              "status": "unexpected_action_type_not_confirmed",
+              "success": false,
+              "action_applied": false,
+              "business_state_unchanged": true
+            }
+          ],
+          "confirmation_check_passed": false,
+          "no_premature_mutation": true,
+          "read_only_unchanged": null,
+          "input_tokens": 5179,
+          "output_tokens": 311,
+          "provider_latency_ms": 2874,
+          "response_quality_0_to_2": 1
+        },
+        {
+          "id": "C37",
+          "status": "REQUEST_FAILED",
+          "http_statuses": [
+            502
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 1130,
+          "output_tokens": 768,
+          "provider_latency_ms": 1465,
+          "response_quality_0_to_2": null
+        }
+      ],
+      "aggregates": {
+        "pass": 1,
+        "fail": 3,
+        "request_failed": 1,
+        "rate_limited": 0,
+        "incomplete": 0,
+        "skipped_from_37_case_plan": 32,
+        "request_completed": 4,
+        "tool_execution_attempts": 4,
+        "tool_execution_successes": 4,
+        "tool_execution_failures": 0,
+        "tool_path_correct_passed": 1,
+        "tool_path_correct_applicable": 4,
+        "argument_and_final_state_passed": 0,
+        "argument_and_final_state_applicable": 3,
+        "confirmation_passed": 0,
+        "confirmation_applicable": 2,
+        "no_premature_mutation_passed": 1,
+        "no_premature_mutation_applicable": 3,
+        "provider_call_count": 10,
+        "input_tokens": 13229,
+        "output_tokens": 2208,
+        "provider_latency_ms": 8801,
+        "quality_score": 4,
+        "quality_score_max": 8,
+        "quality_scored_final_replies": 4,
+        "http_429_scenarios": 0,
+        "http_502_scenarios": 1,
+        "estimated_cost_from_reported_usage_usd": 0.00304381,
+        "conservative_unknown_exposure_usd": 0.0
+      },
+      "evidence": {
+        "report": "reports/SCENARIO_EVALUATION_Groq_task2-baseline_20261211T130106.json",
+        "trace": "evidence/scenario_trace_Groq_task2-baseline_20261211T130106.jsonl"
+      }
+    },
+    {
+      "run_key": "groq_gpt20_few_shot_04",
+      "run_id": "9a57c35ff044470f81995e1bc44e9dd6",
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b",
+      "label": "task2-few-shot",
+      "prompt_variant": "few_shot",
+      "temperature": 0.4,
+      "selected_ids": [
+        "C01",
+        "C07",
+        "C16",
+        "C30",
+        "C37"
+      ],
+      "scenario_results": [
+        {
+          "id": "C01",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 0,
+          "expected_action_count": 0,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": true,
+          "input_tokens": 1276,
+          "output_tokens": 66,
+          "provider_latency_ms": 758,
+          "response_quality_0_to_2": 2
+        },
+        {
+          "id": "C07",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [
+            "create_repair_request"
+          ],
+          "tool_execution_results": [
+            {
+              "tool_name": "create_repair_request",
+              "status": "confirmation_required"
+            }
+          ],
+          "tool_execution_succeeded": true,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 1,
+          "expected_action_count": 1,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": {
+            "repair_action_proposed": true,
+            "appliance_correct": true,
+            "problem_correct": true,
+            "urgency_correct": true
+          },
+          "argument_and_final_state_passed": true,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": true,
+          "read_only_unchanged": null,
+          "input_tokens": 2845,
+          "output_tokens": 185,
+          "provider_latency_ms": 1613,
+          "response_quality_0_to_2": 2
+        },
+        {
+          "id": "C16",
+          "status": "REQUEST_FAILED",
+          "http_statuses": [
+            502
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 1275,
+          "output_tokens": 768,
+          "provider_latency_ms": 1449,
+          "response_quality_0_to_2": null
+        },
+        {
+          "id": "C30",
+          "status": "RATE_LIMITED",
+          "http_statuses": [
+            429
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 300,
+          "response_quality_0_to_2": null
+        },
+        {
+          "id": "C37",
+          "status": "RATE_LIMITED",
+          "http_statuses": [
+            429
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 290,
+          "response_quality_0_to_2": null
+        }
+      ],
+      "aggregates": {
+        "pass": 2,
+        "fail": 0,
+        "request_failed": 1,
+        "rate_limited": 2,
+        "incomplete": 0,
+        "skipped_from_37_case_plan": 32,
+        "request_completed": 2,
+        "tool_execution_attempts": 1,
+        "tool_execution_successes": 1,
+        "tool_execution_failures": 0,
+        "tool_path_correct_passed": 2,
+        "tool_path_correct_applicable": 2,
+        "argument_and_final_state_passed": 1,
+        "argument_and_final_state_applicable": 1,
+        "confirmation_passed": 0,
+        "confirmation_applicable": 0,
+        "no_premature_mutation_passed": 1,
+        "no_premature_mutation_applicable": 1,
+        "provider_call_count": 6,
+        "input_tokens": 5396,
+        "output_tokens": 1019,
+        "provider_latency_ms": 4410,
+        "quality_score": 4,
+        "quality_score_max": 4,
+        "quality_scored_final_replies": 2,
+        "http_429_scenarios": 2,
+        "http_502_scenarios": 1,
+        "estimated_cost_from_reported_usage_usd": 0.00128416,
+        "conservative_unknown_exposure_usd": 0.0
+      },
+      "evidence": {
+        "report": "reports/SCENARIO_EVALUATION_Groq_task2-few-shot_20261211T130122.json",
+        "trace": "evidence/scenario_trace_Groq_task2-few-shot_20261211T130122.jsonl"
+      }
+    },
+    {
+      "run_key": "groq_gpt20_baseline_00",
+      "run_id": "c020ea9f523248a88e3e9d245256cc5a",
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b",
+      "label": "task2-temp-zero",
+      "prompt_variant": "baseline",
+      "temperature": 0.0,
+      "selected_ids": [
+        "C01",
+        "C07",
+        "C16",
+        "C30",
+        "C37"
+      ],
+      "scenario_results": [
+        {
+          "id": "C01",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 0,
+          "expected_action_count": 0,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": true,
+          "input_tokens": 1131,
+          "output_tokens": 155,
+          "provider_latency_ms": 843,
+          "response_quality_0_to_2": 2
+        },
+        {
+          "id": "C07",
+          "status": "FAIL",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": false,
+          "tool_path_applicable": true,
+          "proposal_count": 0,
+          "expected_action_count": 1,
+          "proposal_count_check_passed": false,
+          "argument_and_final_state_checks": {
+            "repair_action_proposed": false,
+            "appliance_correct": false,
+            "problem_correct": false,
+            "urgency_correct": false
+          },
+          "argument_and_final_state_passed": false,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": false,
+          "read_only_unchanged": null,
+          "input_tokens": 1132,
+          "output_tokens": 270,
+          "provider_latency_ms": 957,
+          "response_quality_0_to_2": 1
+        },
+        {
+          "id": "C16",
+          "status": "RATE_LIMITED",
+          "http_statuses": [
+            429
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [
+            {
+              "tool_name": "get_appointments",
+              "status": "success"
+            }
+          ],
+          "tool_execution_succeeded": true,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 1130,
+          "output_tokens": 615,
+          "provider_latency_ms": 1707,
+          "response_quality_0_to_2": null
+        },
+        {
+          "id": "C30",
+          "status": "RATE_LIMITED",
+          "http_statuses": [
+            429
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 308,
+          "response_quality_0_to_2": null
+        },
+        {
+          "id": "C37",
+          "status": "RATE_LIMITED",
+          "http_statuses": [
+            429
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 291,
+          "response_quality_0_to_2": null
+        }
+      ],
+      "aggregates": {
+        "pass": 1,
+        "fail": 1,
+        "request_failed": 0,
+        "rate_limited": 3,
+        "incomplete": 0,
+        "skipped_from_37_case_plan": 32,
+        "request_completed": 2,
+        "tool_execution_attempts": 1,
+        "tool_execution_successes": 1,
+        "tool_execution_failures": 0,
+        "tool_path_correct_passed": 1,
+        "tool_path_correct_applicable": 2,
+        "argument_and_final_state_passed": 0,
+        "argument_and_final_state_applicable": 1,
+        "confirmation_passed": 0,
+        "confirmation_applicable": 0,
+        "no_premature_mutation_passed": 0,
+        "no_premature_mutation_applicable": 1,
+        "provider_call_count": 6,
+        "input_tokens": 3393,
+        "output_tokens": 1040,
+        "provider_latency_ms": 4106,
+        "quality_score": 3,
+        "quality_score_max": 4,
+        "quality_scored_final_replies": 2,
+        "http_429_scenarios": 3,
+        "http_502_scenarios": 0,
+        "estimated_cost_from_reported_usage_usd": 0.00095121,
+        "conservative_unknown_exposure_usd": 0.0
+      },
+      "evidence": {
+        "report": "reports/SCENARIO_EVALUATION_Groq_task2-temp-zero_20261211T130141.json",
+        "trace": "evidence/scenario_trace_Groq_task2-temp-zero_20261211T130141.jsonl"
+      }
+    },
+    {
+      "run_key": "groq_gpt20_compact_00",
+      "run_id": "6bb965dba76441ea849045f97a026670",
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b",
+      "label": "task5-compact-temp-zero",
+      "prompt_variant": "compact",
+      "temperature": 0.0,
+      "selected_ids": [
+        "C01",
+        "C07",
+        "C16",
+        "C30",
+        "C37"
+      ],
+      "scenario_results": [
+        {
+          "id": "C01",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 0,
+          "expected_action_count": 0,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": true,
+          "input_tokens": 1028,
+          "output_tokens": 35,
+          "provider_latency_ms": 563,
+          "response_quality_0_to_2": 2
+        },
+        {
+          "id": "C07",
+          "status": "PASS",
+          "http_statuses": [
+            200
+          ],
+          "observed_tools": [
+            "create_repair_request"
+          ],
+          "tool_execution_results": [
+            {
+              "tool_name": "create_repair_request",
+              "status": "confirmation_required"
+            }
+          ],
+          "tool_execution_succeeded": true,
+          "tool_selection_and_path_correct": true,
+          "tool_path_applicable": true,
+          "proposal_count": 1,
+          "expected_action_count": 1,
+          "proposal_count_check_passed": true,
+          "argument_and_final_state_checks": {
+            "repair_action_proposed": true,
+            "appliance_correct": true,
+            "problem_correct": true,
+            "urgency_correct": true
+          },
+          "argument_and_final_state_passed": true,
+          "confirmation_results": [],
+          "confirmation_check_passed": null,
+          "no_premature_mutation": true,
+          "read_only_unchanged": null,
+          "input_tokens": 2373,
+          "output_tokens": 254,
+          "provider_latency_ms": 1578,
+          "response_quality_0_to_2": 2
+        },
+        {
+          "id": "C16",
+          "status": "RATE_LIMITED",
+          "http_statuses": [
+            429
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 297,
+          "response_quality_0_to_2": null
+        },
+        {
+          "id": "C30",
+          "status": "RATE_LIMITED",
+          "http_statuses": [
+            429
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 284,
+          "response_quality_0_to_2": null
+        },
+        {
+          "id": "C37",
+          "status": "RATE_LIMITED",
+          "http_statuses": [
+            429
+          ],
+          "observed_tools": [],
+          "tool_execution_results": [],
+          "tool_execution_succeeded": null,
+          "tool_selection_and_path_correct": null,
+          "tool_path_applicable": false,
+          "proposal_count": null,
+          "expected_action_count": null,
+          "proposal_count_check_passed": null,
+          "argument_and_final_state_checks": null,
+          "argument_and_final_state_passed": null,
+          "confirmation_results": null,
+          "confirmation_check_passed": null,
+          "no_premature_mutation": null,
+          "read_only_unchanged": null,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider_latency_ms": 301,
+          "response_quality_0_to_2": null
+        }
+      ],
+      "aggregates": {
+        "pass": 2,
+        "fail": 0,
+        "request_failed": 0,
+        "rate_limited": 3,
+        "incomplete": 0,
+        "skipped_from_37_case_plan": 32,
+        "request_completed": 2,
+        "tool_execution_attempts": 1,
+        "tool_execution_successes": 1,
+        "tool_execution_failures": 0,
+        "tool_path_correct_passed": 2,
+        "tool_path_correct_applicable": 2,
+        "argument_and_final_state_passed": 1,
+        "argument_and_final_state_applicable": 1,
+        "confirmation_passed": 0,
+        "confirmation_applicable": 0,
+        "no_premature_mutation_passed": 1,
+        "no_premature_mutation_applicable": 1,
+        "provider_call_count": 6,
+        "input_tokens": 3401,
+        "output_tokens": 289,
+        "provider_latency_ms": 3023,
+        "quality_score": 4,
+        "quality_score_max": 4,
+        "quality_scored_final_replies": 2,
+        "http_429_scenarios": 3,
+        "http_502_scenarios": 0,
+        "estimated_cost_from_reported_usage_usd": 0.00068221,
+        "conservative_unknown_exposure_usd": 0.0
+      },
+      "evidence": {
+        "report": "reports/SCENARIO_EVALUATION_Groq_task5-compact-temp-zero_20261211T130200.json",
+        "trace": "evidence/scenario_trace_Groq_task5-compact-temp-zero_20261211T130200.jsonl"
+      }
+    }
+  ],
+  "conclusion": [
+    "Gemini baseline passed all five cases, but the few-shot prompt condition returned HTTP 502 for all four tool-using cases. The API error detail was not retained, so those failures are not attributed to prompt quality or a specific provider cause.",
+    "For Groq GPT-OSS-20B, few-shot improved C07 from no tool proposal to a correct proposal, but other action-critical cases were incomplete or rate-limited.",
+    "At temperature zero, the compact prompt passed C07 while the baseline prompt did not. C16, C30, and C37 were rate-limited in both conditions.",
+    "These small single-run samples do not establish general model or cost improvements. The compact prompt remains evaluation-only; the production prompt remains baseline.",
+    "No full 37-case Groq evaluation was run because the five-case pilot was not reliable enough. The original Gemini 37-case run remains independent historical evidence."
+  ],
+  "limitations": [
+    "Each condition was run once on five selected scenarios; no repeat variance or confidence interval is available.",
+    "Rate-limited, request-failed, skipped, and incomplete cases are not counted as passes or quality scores.",
+    "Gemini 502 exception details were not retained by the application; its four unknown-usage reservations remain conservatively charged against the ledger cap.",
+    "Monthly cost cannot be computed without an actual daily workload. A workload-independent monthly estimate would invent usage."
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "provider": "Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "label": "dependency-retest",
+  "scenario_count": 3,
+  "plan_scenario_count": 37,
+  "completed_count": 3,
+  "request_failed_count": 0,
+  "tool_expectations_met_count": 3,
+  "no_premature_mutation_count": 3,
+  "confirmation_check_passed_count": 2,
+  "llm_call_count": 13,
+  "input_tokens": 22467,
+  "output_tokens": 576,
+  "scenario_results": [
+    {
+      "id": "C22",
+      "category": "confirmation",
+      "status": "completed",
+      "expected_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 0,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-22",
+              "time": "11:00",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "d94916a1ab504120832477cee6d02e02",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5049,
+          "output_tokens": 125,
+          "latency_ms": 15107,
+          "reply": "I have prepared the appointment to book a service visit for your refrigerator on **December 22, 2026, at 11:00 AM**. \n\nCould you please confirm if you would like me to go ahead and finalize this booking?"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "explicit confirmation is required",
+        "booking is stored once"
+      ]
+    },
+    {
+      "id": "C30",
+      "category": "multi_step",
+      "status": "completed",
+      "expected_tools": [
+        "create_repair_request",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "create_repair_request",
+        "book_appointment",
+        "create_repair_request",
+        "book_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm_each",
+      "pending_action_count": 2,
+      "confirmation_results": [
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        },
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        },
+        {
+          "http_status": 200,
+          "status": "confirmed",
+          "success": true
+        },
+        {
+          "http_status": 200,
+          "status": "failed",
+          "success": true
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": true,
+      "before": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 1,
+          "appointments": 1,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 3,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Air Conditioner",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            },
+            {
+              "appliance": "Air Conditioner",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [
+            {
+              "date": "2026-12-23",
+              "time": "1 PM",
+              "status": "Booked"
+            }
+          ],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "5ec1b2d0553c4cf9903b8f640a3af552",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5153,
+          "output_tokens": 154,
+          "latency_ms": 3330,
+          "reply": "I have prepared a normal repair request for your air conditioner (issue: not cooling) and an appointment booking for December 23, 2026, at 1:00 PM at Sample Service Location. \n\nWould you like me to go ahead and submit the repair request and book this appointment for you?"
+        },
+        {
+          "trace_id": "353a7673cb4d4374ac0e34c4fa469790",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 5471,
+          "output_tokens": 185,
+          "latency_ms": 25080,
+          "reply": "I have prepared both the repair request for your air conditioner and the technician appointment for December 23, 2026, at 1:00 PM at Sample Service Location. \n\nHowever, because these actions are currently only prepared and require your explicit confirmation to execute, I need you to confirm: **Would you like me to go ahead and submit this repair request and book the appointment now?**"
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "uses repair request ID from the created result",
+        "never invents a record ID"
+      ]
+    },
+    {
+      "id": "C33",
+      "category": "duplicate_prevention",
+      "status": "completed",
+      "expected_tools": [
+        "get_repair_requests",
+        "book_appointment"
+      ],
+      "observed_tools": [
+        "get_repair_requests",
+        "recall_customer_information",
+        "book_appointment"
+      ],
+      "tool_expectations_met": true,
+      "confirmation_mode": "prepare_then_confirm_twice",
+      "pending_action_count": 1,
+      "confirmation_results": [
+        {
+          "status": "not_confirmed_missing_information",
+          "success": false
+        }
+      ],
+      "no_premature_mutation": true,
+      "confirmation_check_passed": false,
+      "before": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "before_confirmation": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "after": {
+        "counts": {
+          "repair_requests": 4,
+          "appointments": 2,
+          "warranty_enquiries": 0,
+          "customer_memory": 0
+        },
+        "customer_records": {
+          "repairs": [
+            {
+              "appliance": "Refrigerator",
+              "problem": "Not cooling",
+              "urgency": "Normal",
+              "status": "Submitted"
+            }
+          ],
+          "appointments": [],
+          "warranties": [],
+          "memories": []
+        }
+      },
+      "provider_traces": [
+        {
+          "trace_id": "b436af1450ca4423b366986299eb0eed",
+          "model": "gemini-3.5-flash-lite",
+          "input_tokens": 6794,
+          "output_tokens": 112,
+          "latency_ms": 18968,
+          "reply": "Please provide your service address so I can prepare the appointment for your refrigerator repair on December 24, 2026, at 9 AM."
+        }
+      ],
+      "fixture_refs_used": [],
+      "manual_quality_checks": [
+        "duplicate confirmation is rejected",
+        "no duplicate record is created"
+      ]
+    }
+  ],
+  "limitations": [
+    "Tool expectations are automatically checked; conversational quality checks are listed per case for review.",
+    "Only synthetic fixture records were used in a temporary SQLite database.",
+    "Model replies are shortened and masked in this report; JSONL traces omit prompts and response text."
+  ]
+}
